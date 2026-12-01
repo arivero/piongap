@@ -1,0 +1,416 @@
+[
+  {
+    "sites": 2,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 6,
+    "vacuum": [
+      -0.035106,
+      -0.035096
+    ],
+    "abs_B_at_least_two_floor": 11.953125,
+    "matrix_bounds": [
+      {
+        "core_states": 4,
+        "one_hop_exterior_states": 0,
+        "exterior_floor": 17.583,
+        "exterior_floor_milli": 17583,
+        "lower_matrix_radius": 4.268979530327476e-06,
+        "upper_matrix_radius": 4.268979530327476e-06
+      },
+      {
+        "core_states": 1,
+        "one_hop_exterior_states": 0,
+        "exterior_floor": 17.583,
+        "exterior_floor_milli": 17583,
+        "lower_matrix_radius": 9.5367431640625e-07,
+        "upper_matrix_radius": 9.5367431640625e-07
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 1,
+        "per_abs_one_sign": 1,
+        "total_excited": 3,
+        "last_low_at_most": 6.035107,
+        "next_at_least": 9.361231
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 2,
+        "per_abs_one_sign": 1,
+        "total_excited": 4,
+        "last_low_at_most": 9.361249,
+        "next_at_least": 11.035096
+      }
+    ],
+    "global_gap": [
+      5.341248,
+      5.341266
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "3983812136534055309315072512801725398255299031735546141880174757949340377",
+        "upper_numerator": "3983957282465355440154274463261389020175103824193545732653000857170707018"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "68543929873790562131047899221662888117194509226431020960741464795218",
+        "upper_numerator": "68548417843851708423782901764403939459385743057656938911928913311729"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "1441766783011774711872213673464908840168337683708077583171950843",
+        "upper_numerator": "1441913123919504766424099260747829130277794337712889162925370634"
+      }
+    ]
+  },
+  {
+    "sites": 4,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 92,
+    "vacuum": [
+      -0.105035,
+      -0.10497
+    ],
+    "abs_B_at_least_two_floor": 11.859375,
+    "matrix_bounds": [
+      {
+        "core_states": 38,
+        "one_hop_exterior_states": 10,
+        "exterior_floor": 16.496,
+        "exterior_floor_milli": 16496,
+        "lower_matrix_radius": 3.726420784748799e-05,
+        "upper_matrix_radius": 2.688171140140375e-05
+      },
+      {
+        "core_states": 18,
+        "one_hop_exterior_states": 2,
+        "exterior_floor": 16.496,
+        "exterior_floor_milli": 16496,
+        "lower_matrix_radius": 2.216459009095536e-05,
+        "upper_matrix_radius": 1.5458351434619605e-05
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 3,
+        "per_abs_one_sign": 2,
+        "total_excited": 7,
+        "last_low_at_most": 6.069795,
+        "next_at_least": 8.00597
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 10,
+        "per_abs_one_sign": 4,
+        "total_excited": 18,
+        "last_low_at_most": 10.741318,
+        "next_at_least": 11.10497
+      }
+    ],
+    "global_gap": [
+      5.341167,
+      5.341312
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "10320364446298267819561084099731016135314480213566806947663428777707642700",
+        "upper_numerator": "10324418009361002893089701676179974439520741283768372009065692552668946218"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "186256298490473511022613407589772295248393641216254831757527730223128",
+        "upper_numerator": "186359144804832973654475911159786231205637014467537774929240200948815"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "3912225260412339323709994157136369482673106785553955897524106131",
+        "upper_numerator": "3915514200155083912823091651194417692331861186364104542440751640"
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 2074,
+    "vacuum": [
+      -0.175006,
+      -0.174818
+    ],
+    "abs_B_at_least_two_floor": 11.765625,
+    "matrix_bounds": [
+      {
+        "core_states": 178,
+        "one_hop_exterior_states": 249,
+        "exterior_floor": 15.428,
+        "exterior_floor_milli": 15428,
+        "lower_matrix_radius": 0.00010809673240000314,
+        "upper_matrix_radius": 7.648338376525946e-05
+      },
+      {
+        "core_states": 107,
+        "one_hop_exterior_states": 146,
+        "exterior_floor": 15.572,
+        "exterior_floor_milli": 15572,
+        "lower_matrix_radius": 7.933954686916677e-05,
+        "upper_matrix_radius": 6.088256075107725e-05
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 5,
+        "per_abs_one_sign": 3,
+        "total_excited": 11,
+        "last_low_at_most": 6.069923,
+        "next_at_least": 8.016181
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 24,
+        "per_abs_one_sign": 7,
+        "total_excited": 38,
+        "last_low_at_most": 10.769153,
+        "next_at_least": 11.174818
+      }
+    ],
+    "global_gap": [
+      5.34089,
+      5.341422
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "16666129611311998315848623576770620088590235168078611216032345938650267685",
+        "upper_numerator": "16691032234436389571735955706524126302933075558003068601304658700111439476"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "303952447455563895694456138068878713824169669510048714365008605956402",
+        "upper_numerator": "304583949046457234011614365832160453174676561297537500188470798484345"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "6384310922378100157297738900837026546455883106754043129855146295",
+        "upper_numerator": "6404468906245282889813436034198579595106485364286831631899461080"
+      }
+    ]
+  },
+  {
+    "sites": 8,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 58202,
+    "vacuum": [
+      -0.245042,
+      -0.244607
+    ],
+    "abs_B_at_least_two_floor": 11.671875,
+    "matrix_bounds": [
+      {
+        "core_states": 472,
+        "one_hop_exterior_states": 1308,
+        "exterior_floor": 14.471,
+        "exterior_floor_milli": 14471,
+        "lower_matrix_radius": 0.00023894881904423194,
+        "upper_matrix_radius": 0.00018462288476379842
+      },
+      {
+        "core_states": 307,
+        "one_hop_exterior_states": 887,
+        "exterior_floor": 14.865,
+        "exterior_floor_milli": 14865,
+        "lower_matrix_radius": 0.0001913327208991514,
+        "upper_matrix_radius": 0.00015810645830021145
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 7,
+        "per_abs_one_sign": 4,
+        "total_excited": 15,
+        "last_low_at_most": 6.070204,
+        "next_at_least": 8.01005
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 43,
+        "per_abs_one_sign": 10,
+        "total_excited": 63,
+        "last_low_at_most": 10.792706,
+        "next_at_least": 11.244607
+      }
+    ],
+    "global_gap": [
+      5.340174,
+      5.341757
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "22999205060874493557519930933434815452372649644309222394790596854979538753",
+        "upper_numerator": "23115529611830921968257992475172670922367098464257711484685247727093065417"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "421168022840605805029306399544495067411217861673733899903184971497819",
+        "upper_numerator": "423808991671495615111123885851348129677062047738165261638802479816248"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "8841148595764036240113915682923745921282164263082565473770538150",
+        "upper_numerator": "8925540713520282511246542596398556777630664697276649746429261170"
+      }
+    ]
+  },
+  {
+    "sites": 10,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 1882960,
+    "vacuum": [
+      -0.315172,
+      -0.3143
+    ],
+    "abs_B_at_least_two_floor": 11.578125,
+    "matrix_bounds": [
+      {
+        "core_states": 934,
+        "one_hop_exterior_states": 3796,
+        "exterior_floor": 13.693,
+        "exterior_floor_milli": 13693,
+        "lower_matrix_radius": 0.0004401189689522097,
+        "upper_matrix_radius": 0.0003852745553107269
+      },
+      {
+        "core_states": 625,
+        "one_hop_exterior_states": 2693,
+        "exterior_floor": 14.266,
+        "exterior_floor_milli": 14266,
+        "lower_matrix_radius": 0.0003611174308882602,
+        "upper_matrix_radius": 0.00031422688829781695
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 9,
+        "per_abs_one_sign": 5,
+        "total_excited": 19,
+        "last_low_at_most": 6.070705,
+        "next_at_least": 7.992562
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 66,
+        "per_abs_one_sign": 13,
+        "total_excited": 92,
+        "last_low_at_most": 10.820797,
+        "next_at_least": 11.296039
+      }
+    ],
+    "global_gap": [
+      5.338344,
+      5.342386
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "29306974877359575070779239068973024049464411680172849052502445841470849885",
+        "upper_numerator": "30832680135117421712089631649042899087827098419693042869274348120530069041"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "537437333127748753816490913121236287288722276635274904566383386938950",
+        "upper_numerator": "546123355753528254063383649594155915308698163762154386397048008669846"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "11267968402598451251869022641438348604586787646627718308344009557",
+        "upper_numerator": "11546451942370737618558074316280661752908521890019008183746485341"
+      }
+    ]
+  },
+  {
+    "sites": 12,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "18",
+    "schur_energy": 11.0,
+    "physical_dimension": 67329992,
+    "vacuum": [
+      -0.385474,
+      -0.383914
+    ],
+    "abs_B_at_least_two_floor": 11.484375,
+    "matrix_bounds": [
+      {
+        "core_states": 1573,
+        "one_hop_exterior_states": 8247,
+        "exterior_floor": 13.024,
+        "exterior_floor_milli": 13024,
+        "lower_matrix_radius": 0.0007321601965190839,
+        "upper_matrix_radius": 0.0006617141304342595
+      },
+      {
+        "core_states": 1071,
+        "one_hop_exterior_states": 6010,
+        "exterior_floor": 13.738,
+        "exterior_floor_milli": 13738,
+        "lower_matrix_radius": 0.0005773430509611655,
+        "upper_matrix_radius": 0.0005652886798595997
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 11,
+        "per_abs_one_sign": 6,
+        "total_excited": 23,
+        "last_low_at_most": 6.071568,
+        "next_at_least": 7.947771
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 93,
+        "per_abs_one_sign": 16,
+        "total_excited": 125,
+        "last_low_at_most": 10.854505,
+        "next_at_least": 11.251714
+      }
+    ],
+    "global_gap": [
+      5.333578,
+      5.343392
+    ],
+    "excited_heat_dyadic_256": [
+      {
+        "time": 2,
+        "lower_numerator": "35571737377699584160799522397832294299520876377040372035544992443601701340",
+        "upper_numerator": "98425982119114322837986377964300155154157747421053494423753352531034067850"
+      },
+      {
+        "time": 4,
+        "lower_numerator": "652130790914702670859112980714062713733958448648749728766729264102792",
+        "upper_numerator": "677823110348666734045399398632259357242722066153434670471146187215797"
+      },
+      {
+        "time": 6,
+        "lower_numerator": "13645187401093597231572701447828214190723197731876084683601851949",
+        "upper_numerator": "14475567589492784455577331914874405706587174320350760189642627372"
+      }
+    ]
+  }
+]

@@ -31,6 +31,10 @@ A candidate hadron theory must predict more than matching correlators for a few 
 
 The pion question here uses positive quark masses. Exact isospin, a two-flavour specialization, a chiral limit, electromagnetism and lepton–colour unification each change a hypothesis of the six-flavour theorem. The corresponding models are identified explicitly in each calculation.
 
+## Finite-volume experiments
+
+The [open staggered colour chain](lattice/staggered-hadrons/README.md) counts the whole low band across baryon sectors. At twelve sites its physical Hilbert space has 67,329,992 states, of which 23 excitations are below the first specified cutoff and 125 below the second. The [four-dimensional Wilson box](wilson-determinant-box.md) compares matched charged and neutral probes on the quenched and exactly two-flavour determinant-reweighted ensembles. Temporal images and fluctuations in the determinant weights enter the quoted limits. [Wilson-box PDF](papers/wilson-determinant-box.pdf)
+
 ## Companion calculations
 
 - [Open slabs and a periodic heat trace](https://github.com/arivero/chatpublic/blob/f99c6d0/discussions/2026-11-27-fixed-time-yang-mills-gap/open-slab-heat-trace.md) use the total trace to bound the states missing from an arbitrary trial space. On a two-link Wilson circle the ground-state vector and first excitation can both lie outside the trial span.
