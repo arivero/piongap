@@ -12,6 +12,12 @@ The pure Yang–Mills release constructs a separate Wilson history and a physica
 
 [Printable release interface](papers/openai-wilson-interface.pdf) · [Spectral matching PDF](papers/spectral-matching.pdf) · [Gauge extensions PDF](papers/gauge-extensions.pdf) · [Charged-sector PDF](papers/wilson-charged-sectors.pdf)
 
+## A spectral consequence for the released density fields
+
+The calibrated off-diagonal pseudoscalar satisfies a smeared real-time operator identity with the axial current and a strictly positive fitted mass sum. Combining this identity with Wightman positivity and Lorentz covariance excludes a massless atom in the pseudoscalar invariant-mass measure and gives $\int_{0<s<s_0}s^{-2}\,d\rho_P(s)<\infty$. The zero-spatial-momentum correlation consequently decays faster than $t^{-3}$. A local counterexample satisfying this spectral and Ward structure has arbitrarily small positive invariant masses. The construction thus distinguishes **suppression of soft weight** from a positive gap on the full physical space. [Written proof and counterexample](ward-spectral-weight.md) · [PDF](papers/ward-spectral-weight.pdf) · [Compiled Ward identity](lean/WardProbe.lean)
+
+There is a second way to reuse the vacuum decomposition. A common exponential bound on positive, vacuum-filtered mixed correlators for a phasewise total family would exclude an open soft band even in zero-measure phases. The proof uses continuity and full support of the phase measure; a single averaged signed inequality for one hadron cannot do this. [Quantitative phase-transfer argument](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reports/qcd-phase-gap-transfer.md) · [Lean components](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reader/checks/QCDPhaseTransfer.lean)
+
 ## The matching test
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. The target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
