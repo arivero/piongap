@@ -1,0 +1,130 @@
+[
+  {
+    "sites": 4,
+    "cell_length": 8.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 12.104998278463889,
+    "local": {
+      "states": 2,
+      "trials": 2,
+      "frame": 0.9999400670429376
+    },
+    "local_and_split": {
+      "states": 2,
+      "trials": 4,
+      "frame": 0.9999995658710108
+    }
+  },
+  {
+    "sites": 4,
+    "cell_length": 12.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 12.041604671977032,
+    "local": {
+      "states": 2,
+      "trials": 2,
+      "frame": 0.9999959338108885
+    },
+    "local_and_split": {
+      "states": 2,
+      "trials": 4,
+      "frame": 0.9999999873165759
+    }
+  },
+  {
+    "sites": 6,
+    "cell_length": 8.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 12.092340349972336,
+    "local": {
+      "states": 3,
+      "trials": 3,
+      "frame": 0.9983897851950148
+    },
+    "local_and_split": {
+      "states": 3,
+      "trials": 7,
+      "frame": 0.9999733446836806
+    }
+  },
+  {
+    "sites": 6,
+    "cell_length": 12.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 12.024577151830252,
+    "local": {
+      "states": 3,
+      "trials": 3,
+      "frame": 0.9998832156595606
+    },
+    "local_and_split": {
+      "states": 3,
+      "trials": 7,
+      "frame": 0.9999991456343056
+    }
+  },
+  {
+    "sites": 8,
+    "cell_length": 8.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 12.039519515222358,
+    "local": {
+      "states": 4,
+      "trials": 4,
+      "frame": 0.989078031896493
+    },
+    "local_and_split": {
+      "states": 4,
+      "trials": 10,
+      "frame": 0.999676851015104
+    }
+  },
+  {
+    "sites": 8,
+    "cell_length": 12.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 11.981638612968267,
+    "local": {
+      "states": 4,
+      "trials": 4,
+      "frame": 0.9992296036037421
+    },
+    "local_and_split": {
+      "states": 4,
+      "trials": 10,
+      "frame": 0.9999897917690416
+    }
+  },
+  {
+    "sites": 10,
+    "cell_length": 8.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 11.962328643244243,
+    "local": {
+      "states": 9,
+      "trials": 5,
+      "frame": 0.0
+    },
+    "local_and_split": {
+      "states": 9,
+      "trials": 13,
+      "frame": 0.9334519828318018
+    }
+  },
+  {
+    "sites": 10,
+    "cell_length": 12.0,
+    "charge": 1,
+    "abs_B_at_least_two_floor": 11.919211240051586,
+    "local": {
+      "states": 5,
+      "trials": 5,
+      "frame": 0.9966598812902435
+    },
+    "local_and_split": {
+      "states": 5,
+      "trials": 13,
+      "frame": 0.9999309999228636
+    }
+  }
+]

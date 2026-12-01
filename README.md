@@ -33,7 +33,7 @@ The pion question here uses positive quark masses. Exact isospin, a two-flavour 
 
 ## Finite-volume experiments
 
-The [open staggered colour chain](lattice/staggered-hadrons/README.md) counts the whole low band across baryon sectors. At twelve sites its physical Hilbert space has 67,329,992 states, of which 23 excitations are below the first specified cutoff and 125 below the second. The [four-dimensional Wilson box](wilson-determinant-box.md) compares matched charged and neutral probes on the quenched and exactly two-flavour determinant-reweighted ensembles. Temporal images and fluctuations in the determinant weights enter the quoted limits. [Wilson-box PDF](papers/wilson-determinant-box.pdf)
+The [open staggered colour chain](lattice/staggered-hadrons/README.md) counts the whole low band across baryon sectors. At twelve sites its physical Hilbert space has 67,329,992 states, of which 23 excitations are below the first specified cutoff and 125 below the second. On the fixed-length refinement the [operator-coverage test](staggered-hadron-coverage.md) identifies precisely when the one-string family first spans the measured low band. [Coverage PDF](papers/staggered-hadron-coverage.pdf) · The [four-dimensional Wilson box](wilson-determinant-box.md) compares matched charged and neutral probes on the quenched and exactly two-flavour determinant-reweighted ensembles. Temporal images and fluctuations in the determinant weights enter the quoted limits. [Wilson-box PDF](papers/wilson-determinant-box.pdf)
 
 ## Companion calculations
 

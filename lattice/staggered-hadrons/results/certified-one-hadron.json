@@ -1,0 +1,128 @@
+[
+  {
+    "sites": 18,
+    "bare_energy_cap": "16",
+    "charged_bare_energy_cap": "16",
+    "schur_energy": 6.857,
+    "physical_dimension": 4517543071924,
+    "vacuum": [
+      -0.595939,
+      -0.593161
+    ],
+    "abs_B_at_least_two_floor": 11.203125,
+    "matrix_bounds": [
+      {
+        "core_states": 2105,
+        "one_hop_exterior_states": 16435,
+        "exterior_floor": 9.678,
+        "lower_matrix_radius": 0.0009223814618877391,
+        "upper_matrix_radius": 0.0010346407409261298
+      },
+      {
+        "core_states": 723,
+        "one_hop_exterior_states": 7828,
+        "exterior_floor": 10.869,
+        "lower_matrix_radius": 0.0003971309234388034,
+        "upper_matrix_radius": 0.00029764784537585504
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 17,
+        "per_abs_one_sign": 9,
+        "total_excited": 35,
+        "last_low_at_most": 6.110652,
+        "next_at_least": 7.450161
+      }
+    ],
+    "global_gap": [
+      5.314895,
+      5.346558
+    ]
+  },
+  {
+    "sites": 20,
+    "bare_energy_cap": "16",
+    "charged_bare_energy_cap": "16",
+    "schur_energy": 6.788,
+    "physical_dimension": 200234184620736,
+    "vacuum": [
+      -0.666876,
+      -0.662664
+    ],
+    "abs_B_at_least_two_floor": 11.109375,
+    "matrix_bounds": [
+      {
+        "core_states": 2763,
+        "one_hop_exterior_states": 23827,
+        "exterior_floor": 9.242,
+        "lower_matrix_radius": 0.0011796567669905501,
+        "upper_matrix_radius": 0.0013795328890250358
+      },
+      {
+        "core_states": 905,
+        "one_hop_exterior_states": 11068,
+        "exterior_floor": 10.532,
+        "lower_matrix_radius": 0.0005070153767614473,
+        "upper_matrix_radius": 0.00036074019166356156
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 19,
+        "per_abs_one_sign": 10,
+        "total_excited": 39,
+        "last_low_at_most": 6.122502,
+        "next_at_least": 7.450664
+      }
+    ],
+    "global_gap": [
+      5.256461,
+      5.348993
+    ]
+  },
+  {
+    "sites": 22,
+    "bare_energy_cap": "16",
+    "charged_bare_energy_cap": "16",
+    "schur_energy": 6.719,
+    "physical_dimension": 9154276618636016,
+    "vacuum": [
+      -0.738743,
+      -0.731955
+    ],
+    "abs_B_at_least_two_floor": 11.015625,
+    "matrix_bounds": [
+      {
+        "core_states": 3535,
+        "one_hop_exterior_states": 33270,
+        "exterior_floor": 8.82,
+        "lower_matrix_radius": 0.0014848728447502686,
+        "upper_matrix_radius": 0.001917660400500989
+      },
+      {
+        "core_states": 1107,
+        "one_hop_exterior_states": 15090,
+        "exterior_floor": 10.206,
+        "lower_matrix_radius": 0.0006166371229408017,
+        "upper_matrix_radius": 0.0004392651778071404
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 21,
+        "per_abs_one_sign": 11,
+        "total_excited": 43,
+        "last_low_at_most": 6.136374,
+        "next_at_least": 7.450955
+      }
+    ],
+    "global_gap": [
+      5.113227,
+      5.352775
+    ]
+  }
+]

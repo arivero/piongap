@@ -1,0 +1,44 @@
+[
+  {
+    "sites": 24,
+    "bare_energy_cap": "17",
+    "charged_bare_energy_cap": "16",
+    "schur_energy": 6.649,
+    "physical_dimension": 429600060173571952,
+    "vacuum": [
+      -0.809287,
+      -0.801725
+    ],
+    "abs_B_at_least_two_floor": 10.921875,
+    "matrix_bounds": [
+      {
+        "core_states": 4506,
+        "one_hop_exterior_states": 45566,
+        "exterior_floor": 9.212,
+        "lower_matrix_radius": 0.0018517373904782866,
+        "upper_matrix_radius": 0.001955251344108185
+      },
+      {
+        "core_states": 1329,
+        "one_hop_exterior_states": 19978,
+        "exterior_floor": 9.9,
+        "lower_matrix_radius": 0.0007666679851016212,
+        "upper_matrix_radius": 0.0005285518928273758
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 23,
+        "per_abs_one_sign": 12,
+        "total_excited": 47,
+        "last_low_at_most": 6.149953,
+        "next_at_least": 7.450725
+      }
+    ],
+    "global_gap": [
+      5.140254,
+      5.35497
+    ]
+  }
+]

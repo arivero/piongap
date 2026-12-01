@@ -1,0 +1,162 @@
+[
+  {
+    "sites": 2,
+    "rows": [
+      {
+        "hopping": 0.03125,
+        "meson_coefficient_max_error": 2.82115333902766e-05,
+        "baryon_coefficient_max_error": 1.3793898688163608e-05,
+        "edge_baryon_coefficient": 0.5624862061013118,
+        "lightest_meson_coefficient": 0.12502821153339028
+      },
+      {
+        "hopping": 0.0625,
+        "meson_coefficient_max_error": 0.00011280252397227741,
+        "baryon_coefficient_max_error": 5.517181762115797e-05,
+        "edge_baryon_coefficient": 0.5624448281823788,
+        "lightest_meson_coefficient": 0.12511280252397228
+      },
+      {
+        "hopping": 0.125,
+        "meson_coefficient_max_error": 0.00045051325679423826,
+        "baryon_coefficient_max_error": 0.0002206265842232824,
+        "edge_baryon_coefficient": 0.5622793734157767,
+        "lightest_meson_coefficient": 0.12545051325679424
+      },
+      {
+        "hopping": 0.25,
+        "meson_coefficient_max_error": 0.001790877768328869,
+        "baryon_coefficient_max_error": 0.0008815319731922955,
+        "edge_baryon_coefficient": 0.5616184680268077,
+        "lightest_meson_coefficient": 0.12679087776832887
+      },
+      {
+        "hopping": 0.375,
+        "meson_coefficient_max_error": 0.003987407702305101,
+        "baryon_coefficient_max_error": 0.001979767013141176,
+        "edge_baryon_coefficient": 0.5605202329868588,
+        "lightest_meson_coefficient": 0.1289874077023051
+      }
+    ]
+  },
+  {
+    "sites": 4,
+    "rows": [
+      {
+        "hopping": 0.03125,
+        "meson_coefficient_max_error": 2.83031031358405e-05,
+        "baryon_coefficient_max_error": 0.00014344530154630775,
+        "edge_baryon_coefficient": 0.5624089751900101,
+        "lightest_meson_coefficient": 0.12502499685342627
+      },
+      {
+        "hopping": 0.0625,
+        "meson_coefficient_max_error": 0.00011304204826956266,
+        "baryon_coefficient_max_error": 0.0005736064160828391,
+        "edge_baryon_coefficient": 0.562136104930687,
+        "lightest_meson_coefficient": 0.1250997877143618
+      },
+      {
+        "hopping": 0.125,
+        "meson_coefficient_max_error": 0.0004494547617923672,
+        "baryon_coefficient_max_error": 0.002291637808298219,
+        "edge_baryon_coefficient": 0.56104767724878,
+        "lightest_meson_coefficient": 0.12539597229391575
+      },
+      {
+        "hopping": 0.25,
+        "meson_coefficient_max_error": 0.0017551827043433832,
+        "baryon_coefficient_max_error": 0.009122461708713558,
+        "edge_baryon_coefficient": 0.556742245794112,
+        "lightest_meson_coefficient": 0.1265340748826418
+      },
+      {
+        "hopping": 0.375,
+        "meson_coefficient_max_error": 0.0037953366767990437,
+        "baryon_coefficient_max_error": 0.020364261156986307,
+        "edge_baryon_coefficient": 0.5497337291254717,
+        "lightest_meson_coefficient": 0.1282729782749104
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "rows": [
+      {
+        "hopping": 0.03125,
+        "meson_coefficient_max_error": 4.6293153779686236e-05,
+        "baryon_coefficient_max_error": 0.00022067421832616674,
+        "edge_baryon_coefficient": 0.5624089752036525,
+        "lightest_meson_coefficient": 0.12501148616684077
+      },
+      {
+        "hopping": 0.0625,
+        "meson_coefficient_max_error": 0.0001853995805660702,
+        "baryon_coefficient_max_error": 0.0008822980253171409,
+        "edge_baryon_coefficient": 0.5621361048529252,
+        "lightest_meson_coefficient": 0.12504579613596434
+      },
+      {
+        "hopping": 0.125,
+        "meson_coefficient_max_error": 0.0007451993837364057,
+        "baryon_coefficient_max_error": 0.003522836201170776,
+        "edge_baryon_coefficient": 0.5610476727481455,
+        "lightest_meson_coefficient": 0.12518082397804164
+      },
+      {
+        "hopping": 0.25,
+        "meson_coefficient_max_error": 0.00303647392161821,
+        "baryon_coefficient_max_error": 0.01399124795489115,
+        "edge_baryon_coefficient": 0.5567419648085234,
+        "lightest_meson_coefficient": 0.12568658431817425
+      },
+      {
+        "hopping": 0.375,
+        "meson_coefficient_max_error": 0.0070260955970845584,
+        "baryon_coefficient_max_error": 0.031117248115366314,
+        "edge_baryon_coefficient": 0.5497306544747352,
+        "lightest_meson_coefficient": 0.12641522991251955
+      }
+    ]
+  },
+  {
+    "sites": 8,
+    "rows": [
+      {
+        "hopping": 0.03125,
+        "meson_coefficient_max_error": 6.673308242466369e-05,
+        "baryon_coefficient_max_error": 0.0002206817434853292,
+        "edge_baryon_coefficient": 0.5624089752182044,
+        "lightest_meson_coefficient": 0.1250056948792917
+      },
+      {
+        "hopping": 0.0625,
+        "meson_coefficient_max_error": 0.0002671098212279066,
+        "baryon_coefficient_max_error": 0.0008824185747471347,
+        "edge_baryon_coefficient": 0.5621361048629296,
+        "lightest_meson_coefficient": 0.12502264075806124
+      },
+      {
+        "hopping": 0.125,
+        "meson_coefficient_max_error": 0.001071249124682483,
+        "baryon_coefficient_max_error": 0.0035247562075824135,
+        "edge_baryon_coefficient": 0.5610476727511013,
+        "lightest_meson_coefficient": 0.12508835974597332
+      },
+      {
+        "hopping": 0.25,
+        "meson_coefficient_max_error": 0.004328040139403244,
+        "baryon_coefficient_max_error": 0.01402140853497258,
+        "edge_baryon_coefficient": 0.5567419647949237,
+        "lightest_meson_coefficient": 0.125319270213609
+      },
+      {
+        "hopping": 0.375,
+        "meson_coefficient_max_error": 0.009885065123228176,
+        "baryon_coefficient_max_error": 0.031265334417683865,
+        "edge_baryon_coefficient": 0.5497306537862604,
+        "lightest_meson_coefficient": 0.1255985147273135
+      }
+    ]
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "sites": 4,
+    "cell_length": 8.0,
+    "spacing": 2.0,
+    "vacuum": -0.10499827846389521,
+    "bare_sea_fidelity": 0.9806274237346099,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 5.341241713013511,
+        "bands": {
+          "7.4": {
+            "states": 3,
+            "trials": 3,
+            "frame": 0.9990166833271247
+          },
+          "11.0": {
+            "states": 10,
+            "trials": 10,
+            "frame": 0.9938641572455946
+          }
+        },
+        "max_residual": 1.6211517584725679e-12,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 3,
+            "trials": 4,
+            "frame": 0.9990530005559184
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.034796390362142,
+        "bands": {
+          "7.4": {
+            "states": 2,
+            "trials": 2,
+            "frame": 0.9999400670429374
+          },
+          "11.0": {
+            "states": 4,
+            "trials": 4,
+            "frame": 0.9888512534185746
+          }
+        },
+        "max_residual": 9.854107212336296e-15
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 12.104998278463896
+      }
+    ]
+  },
+  {
+    "sites": 4,
+    "cell_length": 12.0,
+    "spacing": 3.0,
+    "vacuum": -0.041604671977024874,
+    "bare_sea_fidelity": 0.9931039656036428,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 6.000038744975206,
+        "bands": {
+          "7.4": {
+            "states": 3,
+            "trials": 3,
+            "frame": 0.9992336305097844
+          },
+          "11.0": {
+            "states": 7,
+            "trials": 10,
+            "frame": 0.9912562506118344
+          }
+        },
+        "max_residual": 1.9511735133814167e-12,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 3,
+            "trials": 4,
+            "frame": 0.9992359330449934
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.013845109006526,
+        "bands": {
+          "7.4": {
+            "states": 2,
+            "trials": 2,
+            "frame": 0.9999959338108884
+          },
+          "11.0": {
+            "states": 4,
+            "trials": 4,
+            "frame": 0.9919479039585525
+          }
+        },
+        "max_residual": 9.060650331143725e-15
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 12.041604671977025
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "cell_length": 8.0,
+    "spacing": 1.3333333333333333,
+    "vacuum": -0.4255432174758574,
+    "bare_sea_fidelity": 0.9182184152821594,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 4.920077172694745,
+        "bands": {
+          "7.4": {
+            "states": 8,
+            "trials": 5,
+            "frame": 0.0
+          },
+          "11.0": {
+            "states": 33,
+            "trials": 24,
+            "frame": 0.0
+          }
+        },
+        "max_residual": 1.5440710182673592e-12,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 8,
+            "trials": 8,
+            "frame": 0.9977507160204689
+          },
+          "5": {
+            "states": 8,
+            "trials": 9,
+            "frame": 0.998281767034293
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.083573224377343,
+        "bands": {
+          "7.4": {
+            "states": 3,
+            "trials": 3,
+            "frame": 0.9983897851950086
+          },
+          "11.0": {
+            "states": 10,
+            "trials": 7,
+            "frame": 0.0
+          }
+        },
+        "max_residual": 5.672960326883934e-14
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 12.092340349972332
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "cell_length": 12.0,
+    "spacing": 2.0,
+    "vacuum": -0.17489633274201252,
+    "bare_sea_fidelity": 0.9679666407125903,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 5.341188744853212,
+        "bands": {
+          "7.4": {
+            "states": 5,
+            "trials": 5,
+            "frame": 0.9990023359016779
+          },
+          "11.0": {
+            "states": 24,
+            "trials": 24,
+            "frame": 0.9938687145218981
+          }
+        },
+        "max_residual": 2.010473660117612e-12,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 5,
+            "trials": 8,
+            "frame": 0.9990539481066458
+          },
+          "5": {
+            "states": 5,
+            "trials": 9,
+            "frame": 0.9990539485191563
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.034796372800494,
+        "bands": {
+          "7.4": {
+            "states": 3,
+            "trials": 3,
+            "frame": 0.9998832156595602
+          },
+          "11.0": {
+            "states": 7,
+            "trials": 7,
+            "frame": 0.9885134427005371
+          }
+        },
+        "max_residual": 4.6676649878488947e-14
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 12.024577151830254
+      }
+    ]
+  },
+  {
+    "sites": 8,
+    "cell_length": 8.0,
+    "spacing": 1.0,
+    "vacuum": -1.0938495693757637,
+    "bare_sea_fidelity": 0.798490211713584,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 4.732184538191961,
+        "bands": {
+          "7.4": {
+            "states": 12,
+            "trials": 7,
+            "frame": 0.0
+          },
+          "11.0": {
+            "states": 71,
+            "trials": 43,
+            "frame": 0.0
+          }
+        },
+        "max_residual": 7.667105276149338e-14,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 12,
+            "trials": 12,
+            "frame": 0.9934625790613593
+          },
+          "5": {
+            "states": 12,
+            "trials": 15,
+            "frame": 0.9982950842089113
+          },
+          "7": {
+            "states": 12,
+            "trials": 16,
+            "frame": 0.9982973705863305
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.149838850908469,
+        "bands": {
+          "7.4": {
+            "states": 4,
+            "trials": 4,
+            "frame": 0.989078031896497
+          },
+          "11.0": {
+            "states": 23,
+            "trials": 10,
+            "frame": 0.0
+          }
+        },
+        "max_residual": 9.745363830023827e-14
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 12.03951951522236
+      }
+    ]
+  },
+  {
+    "sites": 8,
+    "cell_length": 12.0,
+    "spacing": 1.5,
+    "vacuum": -0.4616128811705469,
+    "bare_sea_fidelity": 0.9131262208130725,
+    "sectors": [
+      {
+        "baryon": 0,
+        "first_excitation": 5.0218117405148,
+        "bands": {
+          "7.4": {
+            "states": 12,
+            "trials": 7,
+            "frame": 0.0
+          },
+          "11.0": {
+            "states": 43,
+            "trials": 43,
+            "frame": 0.9940109211236035
+          }
+        },
+        "max_residual": 6.89666456923412e-14,
+        "neutral_7.4_one_string": {
+          "3": {
+            "states": 12,
+            "trials": 12,
+            "frame": 0.9979271135082834
+          },
+          "5": {
+            "states": 12,
+            "trials": 15,
+            "frame": 0.9982887586084115
+          },
+          "7": {
+            "states": 12,
+            "trials": 16,
+            "frame": 0.9982887711466092
+          }
+        }
+      },
+      {
+        "baryon": 1,
+        "first_excitation": 6.065143083780401,
+        "bands": {
+          "7.4": {
+            "states": 4,
+            "trials": 4,
+            "frame": 0.9992296036037341
+          },
+          "11.0": {
+            "states": 16,
+            "trials": 10,
+            "frame": 0.0
+          }
+        },
+        "max_residual": 1.6212074334365272e-12
+      },
+      {
+        "baryon": 2,
+        "free_floor_relative": 11.981638612968263
+      }
+    ]
+  }
+]

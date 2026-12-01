@@ -1,0 +1,581 @@
+[
+  {
+    "sites": 2,
+    "mass": 2.0,
+    "electric": 1.0,
+    "hopping": 0.25,
+    "dimension": 6,
+    "ground": -0.03510115425167548,
+    "neutral_gap": 5.341257763193854,
+    "charged_gap": 6.0351011542516755,
+    "sea_fidelity": 0.9934531868500283,
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "trials": 3,
+        "states": 3,
+        "edge_below": 6.0351011542516755,
+        "edge_above": 9.361240631241062,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.9990451234134533,
+            "scaled_missing_at_twice_tau": 2.0,
+            "optimized_closed_trace": {
+              "time": 1.7227706549608606,
+              "minimum": 0.06749324088096306
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9998721030231029,
+            "scaled_missing_at_twice_tau": 0.47053978047891576,
+            "optimized_closed_trace": {
+              "time": 2.2191813268997387,
+              "minimum": 0.025236053160954706
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.999982866398568,
+            "scaled_missing_at_twice_tau": 0.149869406837729,
+            "optimized_closed_trace": {
+              "time": 2.718249869818721,
+              "minimum": 0.009456944673173274
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999996924202441,
+            "scaled_missing_at_twice_tau": 0.019892776465240413,
+            "optimized_closed_trace": {
+              "time": 3.717951745354562,
+              "minimum": 0.0013300305520611943
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.9999999999008615,
+            "scaled_missing_at_twice_tau": 0.00039210081068105797,
+            "optimized_closed_trace": {
+              "time": 5.717931290610297,
+              "minimum": 2.632328878452123e-05
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.999999999999968,
+            "scaled_missing_at_twice_tau": 7.760297326664652e-06,
+            "optimized_closed_trace": {
+              "time": 7.717931205884707,
+              "minimum": 5.209885044855832e-07
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 1.0,
+            "scaled_missing_at_twice_tau": 1.535912103162332e-07,
+            "optimized_closed_trace": {
+              "time": 9.717931205534112,
+              "minimum": 1.0311365302355747e-08
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 1.0,
+            "scaled_missing_at_twice_tau": 3.039865684761003e-09,
+            "optimized_closed_trace": {
+              "time": 11.717931205532661,
+              "minimum": 2.0408176672516275e-10
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 1.0,
+            "scaled_missing_at_twice_tau": 6.0164793057202e-11,
+            "optimized_closed_trace": {
+              "time": 13.717931205532654,
+              "minimum": 4.039170981578329e-12
+            }
+          }
+        ]
+      },
+      {
+        "cutoff": 11.0,
+        "trials": 4,
+        "states": 4,
+        "edge_below": 9.361240631241062,
+        "edge_above": 12.104572889238481,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.9938253396331046,
+            "scaled_missing_at_twice_tau": 1.0,
+            "optimized_closed_trace": {
+              "time": 1.5737922833270683,
+              "minimum": 0.26664846728395
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9984266508180546,
+            "scaled_missing_at_twice_tau": 0.5782972724100685,
+            "optimized_closed_trace": {
+              "time": 2.073792283327363,
+              "minimum": 0.15420208132263366
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.9996004080911176,
+            "scaled_missing_at_twice_tau": 0.3332778479793296,
+            "optimized_closed_trace": {
+              "time": 2.573792283327426,
+              "minimum": 0.08886802734338153
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999742745337372,
+            "scaled_missing_at_twice_tau": 0.11047371033466458,
+            "optimized_closed_trace": {
+              "time": 3.5737922833274256,
+              "minimum": 0.02945764553590939
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.9999998934517733,
+            "scaled_missing_at_twice_tau": 0.012129705183253955,
+            "optimized_closed_trace": {
+              "time": 5.573792283327426,
+              "minimum": 0.0032343672957208516
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.9999999995587161,
+            "scaled_missing_at_twice_tau": 0.0013317738101915623,
+            "optimized_closed_trace": {
+              "time": 7.573792283327576,
+              "minimum": 0.00035511544525648644
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 0.9999999999981724,
+            "scaled_missing_at_twice_tau": 0.00014622130276889633,
+            "optimized_closed_trace": {
+              "time": 9.573792283327423,
+              "minimum": 3.898968626758863e-05
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 0.9999999999999925,
+            "scaled_missing_at_twice_tau": 1.6054279796207212e-05,
+            "optimized_closed_trace": {
+              "time": 11.573792283327423,
+              "minimum": 4.2808491010063365e-06
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 1.0,
+            "scaled_missing_at_twice_tau": 1.7626699728000603e-06,
+            "optimized_closed_trace": {
+              "time": 13.573792283327426,
+              "minimum": 4.7001324657457785e-07
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sites": 4,
+    "mass": 2.0,
+    "electric": 1.0,
+    "hopping": 0.25,
+    "dimension": 92,
+    "ground": -0.10499827846387788,
+    "neutral_gap": 5.341241713013475,
+    "charged_gap": 6.034796390362127,
+    "sea_fidelity": 0.9806274237346105,
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "trials": 7,
+        "states": 7,
+        "edge_below": 6.069742346143199,
+        "edge_above": 8.006049895923347,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.999016683327124,
+            "scaled_missing_at_twice_tau": 84.0,
+            "optimized_closed_trace": {
+              "time": 2.2082872776981803,
+              "minimum": 0.7942242505696797
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9998636930851461,
+            "scaled_missing_at_twice_tau": 7.002725350771925,
+            "optimized_closed_trace": {
+              "time": 2.8345571669264102,
+              "minimum": 0.4200811589962168
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.9999804625907718,
+            "scaled_missing_at_twice_tau": 2.370756425369102,
+            "optimized_closed_trace": {
+              "time": 3.484793269722684,
+              "minimum": 0.2341359178675137
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999995087530942,
+            "scaled_missing_at_twice_tau": 0.6576892051836273,
+            "optimized_closed_trace": {
+              "time": 4.822014055597843,
+              "minimum": 0.08292790220120252
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.9999999982824808,
+            "scaled_missing_at_twice_tau": 0.11181677719441277,
+            "optimized_closed_trace": {
+              "time": 7.289066508021968,
+              "minimum": 0.016188577953460424
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.9999999999908011,
+            "scaled_missing_at_twice_tau": 0.028035649181540383,
+            "optimized_closed_trace": {
+              "time": 9.365130021587264,
+              "minimum": 0.004480912929000526
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 0.9999999999999507,
+            "scaled_missing_at_twice_tau": 0.007966922820738364,
+            "optimized_closed_trace": {
+              "time": 11.369173167807817,
+              "minimum": 0.0013216602878672126
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 0.9999999999999998,
+            "scaled_missing_at_twice_tau": 0.0023428009342329743,
+            "optimized_closed_trace": {
+              "time": 13.369035643250935,
+              "minimum": 0.0003926844191187218
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 1.0,
+            "scaled_missing_at_twice_tau": 0.0006950500710901122,
+            "optimized_closed_trace": {
+              "time": 15.368925740191688,
+              "minimum": 0.00011681128207600438
+            }
+          }
+        ]
+      },
+      {
+        "cutoff": 11.0,
+        "trials": 18,
+        "states": 18,
+        "edge_below": 10.739639028223149,
+        "edge_above": 11.382999571689204,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.9888512534185738,
+            "scaled_missing_at_twice_tau": 73.0,
+            "optimized_closed_trace": {
+              "time": 1.5151782085630663,
+              "minimum": 6.815917316766131
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9976090882402117,
+            "scaled_missing_at_twice_tau": 15.143288751145496,
+            "optimized_closed_trace": {
+              "time": 1.9758121446198877,
+              "minimum": 4.850718247135442
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.9994108428083478,
+            "scaled_missing_at_twice_tau": 7.979545015597351,
+            "optimized_closed_trace": {
+              "time": 2.4388166671666274,
+              "minimum": 3.5981628931843237
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999602834100412,
+            "scaled_missing_at_twice_tau": 3.762750867177772,
+            "optimized_closed_trace": {
+              "time": 3.3779500794319928,
+              "minimum": 2.1187372615475226
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.999998802273201,
+            "scaled_missing_at_twice_tau": 1.2905407046981532,
+            "optimized_closed_trace": {
+              "time": 5.315055995068369,
+              "minimum": 0.8430785977779716
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.999999913242668,
+            "scaled_missing_at_twice_tau": 0.5307467843155604,
+            "optimized_closed_trace": {
+              "time": 7.300286691113855,
+              "minimum": 0.36109088737973166
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 0.9999999936791497,
+            "scaled_missing_at_twice_tau": 0.23033228860812086,
+            "optimized_closed_trace": {
+              "time": 9.302720337333918,
+              "minimum": 0.15812738489069297
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 0.9999999995373119,
+            "scaled_missing_at_twice_tau": 0.10156593186618759,
+            "optimized_closed_trace": {
+              "time": 11.310311874143386,
+              "minimum": 0.06974900800373282
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 0.9999999999659752,
+            "scaled_missing_at_twice_tau": 0.04503740480290548,
+            "optimized_closed_trace": {
+              "time": 13.319524179360407,
+              "minimum": 0.030864017540513992
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "mass": 2.0,
+    "electric": 1.0,
+    "hopping": 0.25,
+    "dimension": 2074,
+    "ground": -0.17489633274204408,
+    "neutral_gap": 5.3411887448533175,
+    "charged_gap": 6.034796372800538,
+    "sea_fidelity": 0.9679666407125912,
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "trials": 11,
+        "states": 11,
+        "edge_below": 6.069744980680076,
+        "edge_above": 8.017658842739788,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.9990023359016792,
+            "scaled_missing_at_twice_tau": 2062.0,
+            "optimized_closed_trace": {
+              "time": 2.3034259064653697,
+              "minimum": 1.7060026583095795
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9998593176889237,
+            "scaled_missing_at_twice_tau": 21.795283093707592,
+            "optimized_closed_trace": {
+              "time": 2.9462300286459366,
+              "minimum": 0.937658301627555
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.9999792264638918,
+            "scaled_missing_at_twice_tau": 5.6711757147655835,
+            "optimized_closed_trace": {
+              "time": 3.6112008709505283,
+              "minimum": 0.5406384803104134
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999994020961251,
+            "scaled_missing_at_twice_tau": 1.5676282209437868,
+            "optimized_closed_trace": {
+              "time": 4.9508516863231815,
+              "minimum": 0.2018715794634831
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.999999996908828,
+            "scaled_missing_at_twice_tau": 0.29436478943433675,
+            "optimized_closed_trace": {
+              "time": 7.324521000147791,
+              "minimum": 0.04227215500258068
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.9999999999838971,
+            "scaled_missing_at_twice_tau": 0.07524894384730485,
+            "optimized_closed_trace": {
+              "time": 9.371550915454765,
+              "minimum": 0.011637920180961351
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 0.9999999999999156,
+            "scaled_missing_at_twice_tau": 0.021027905485745752,
+            "optimized_closed_trace": {
+              "time": 11.373784801879156,
+              "minimum": 0.0033394009502634705
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 0.9999999999999989,
+            "scaled_missing_at_twice_tau": 0.006018678890644878,
+            "optimized_closed_trace": {
+              "time": 13.37363462738413,
+              "minimum": 0.0009629572127169517
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 0.9999999999999989,
+            "scaled_missing_at_twice_tau": 0.0017335834822689647,
+            "optimized_closed_trace": {
+              "time": 15.373536380882976,
+              "minimum": 0.0002779429936522847
+            }
+          }
+        ]
+      },
+      {
+        "cutoff": 11.0,
+        "trials": 38,
+        "states": 38,
+        "edge_below": 10.759833723806988,
+        "edge_above": 11.331674580087677,
+        "thermal": [
+          {
+            "tau": 0.0,
+            "frame": 0.988513442700536,
+            "scaled_missing_at_twice_tau": 2035.0,
+            "optimized_closed_trace": {
+              "time": 1.6658375719287255,
+              "minimum": 22.534155124458646
+            }
+          },
+          {
+            "tau": 0.25,
+            "frame": 0.9975844534726134,
+            "scaled_missing_at_twice_tau": 69.66832917793076,
+            "optimized_closed_trace": {
+              "time": 2.149143306419578,
+              "minimum": 16.46991243964411
+            }
+          },
+          {
+            "tau": 0.5,
+            "frame": 0.9994083352837002,
+            "scaled_missing_at_twice_tau": 30.138359441554883,
+            "optimized_closed_trace": {
+              "time": 2.6345374943429873,
+              "minimum": 12.568066985170605
+            }
+          },
+          {
+            "tau": 1.0,
+            "frame": 0.9999601395135048,
+            "scaled_missing_at_twice_tau": 14.534690180549376,
+            "optimized_closed_trace": {
+              "time": 3.61371034054366,
+              "minimum": 7.755159493223152
+            }
+          },
+          {
+            "tau": 2.0,
+            "frame": 0.9999988385881824,
+            "scaled_missing_at_twice_tau": 5.469147207798083,
+            "optimized_closed_trace": {
+              "time": 5.604664455453758,
+              "minimum": 3.2530027017032914
+            }
+          },
+          {
+            "tau": 3.0,
+            "frame": 0.9999999166620855,
+            "scaled_missing_at_twice_tau": 2.3492333351816335,
+            "optimized_closed_trace": {
+              "time": 7.617935895189877,
+              "minimum": 1.4296852321432727
+            }
+          },
+          {
+            "tau": 4.0,
+            "frame": 0.9999999939734976,
+            "scaled_missing_at_twice_tau": 1.047021684827444,
+            "optimized_closed_trace": {
+              "time": 9.638708326962295,
+              "minimum": 0.6381978616226394
+            }
+          },
+          {
+            "tau": 5.0,
+            "frame": 0.9999999995616162,
+            "scaled_missing_at_twice_tau": 0.47293149041249344,
+            "optimized_closed_trace": {
+              "time": 11.662399536069717,
+              "minimum": 0.2870678784512588
+            }
+          },
+          {
+            "tau": 6.0,
+            "frame": 0.9999999999679272,
+            "scaled_missing_at_twice_tau": 0.2152135229753939,
+            "optimized_closed_trace": {
+              "time": 13.68786618296184,
+              "minimum": 0.12986448449947155
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

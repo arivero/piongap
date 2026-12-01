@@ -1,0 +1,102 @@
+[
+  {
+    "sites": 14,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "20",
+    "schur_energy": 10.597,
+    "physical_dimension": 2593341586,
+    "vacuum": [
+      -0.456016,
+      -0.45346
+    ],
+    "abs_B_at_least_two_floor": 11.390625,
+    "matrix_bounds": [
+      {
+        "core_states": 2408,
+        "one_hop_exterior_states": 15311,
+        "exterior_floor": 12.417,
+        "lower_matrix_radius": 0.0011336161925607625,
+        "upper_matrix_radius": 0.0010000305430272476
+      },
+      {
+        "core_states": 3197,
+        "one_hop_exterior_states": 18129,
+        "exterior_floor": 14.947,
+        "lower_matrix_radius": 0.0016547916119801825,
+        "upper_matrix_radius": 0.0016814483366713942
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 13,
+        "per_abs_one_sign": 7,
+        "total_excited": 27,
+        "last_low_at_most": 6.073658,
+        "next_at_least": 7.882678
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 124,
+        "per_abs_one_sign": 19,
+        "total_excited": 162,
+        "last_low_at_most": 10.893577,
+        "next_at_least": 11.05046
+      }
+    ],
+    "global_gap": [
+      5.323045,
+      5.34485
+    ]
+  },
+  {
+    "sites": 16,
+    "bare_energy_cap": "18",
+    "charged_bare_energy_cap": "20",
+    "schur_energy": 10.528,
+    "physical_dimension": 105791986682,
+    "vacuum": [
+      -0.527401,
+      -0.522875
+    ],
+    "abs_B_at_least_two_floor": 11.296875,
+    "matrix_bounds": [
+      {
+        "core_states": 3459,
+        "one_hop_exterior_states": 25714,
+        "exterior_floor": 11.868,
+        "lower_matrix_radius": 0.0017008685644348705,
+        "upper_matrix_radius": 0.0014580829235093429
+      },
+      {
+        "core_states": 4936,
+        "one_hop_exterior_states": 32835,
+        "exterior_floor": 14.469,
+        "lower_matrix_radius": 0.0025199305917551216,
+        "upper_matrix_radius": 0.0026246342713682003
+      }
+    ],
+    "bands": [
+      {
+        "cutoff": 7.4,
+        "neutral": 15,
+        "per_abs_one_sign": 8,
+        "total_excited": 31,
+        "last_low_at_most": 6.076567,
+        "next_at_least": 7.667718
+      },
+      {
+        "cutoff": 11.0,
+        "neutral": 159,
+        "per_abs_one_sign": 22,
+        "total_excited": 203,
+        "last_low_at_most": 10.93818,
+        "next_at_least": 11.050875
+      }
+    ],
+    "global_gap": [
+      5.197071,
+      5.347444
+    ]
+  }
+]

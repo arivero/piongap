@@ -1,0 +1,20 @@
+[
+  {
+    "sites": 2,
+    "all_sector_spectra_max_error": 7.105427357601002e-15,
+    "probe_gram_max_error": 7.105427357601002e-15,
+    "probe_open_time_0.4_max_error": 1.0547118733938987e-15
+  },
+  {
+    "sites": 4,
+    "all_sector_spectra_max_error": 5.240252676230739e-14,
+    "probe_gram_max_error": 4.689582056016661e-13,
+    "probe_open_time_0.4_max_error": 4.296563105299356e-14
+  },
+  {
+    "sites": 6,
+    "all_sector_spectra_max_error": 2.6432189770275727e-12,
+    "probe_gram_max_error": 1.4921397450962104e-13,
+    "probe_open_time_0.4_max_error": 6.8833827526759706e-15
+  }
+]
