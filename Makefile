@@ -1,5 +1,5 @@
 PANDOC ?= pandoc
-NOTES = ward-spectral-weight openai-wilson-interface spectral-matching gauge-extensions wilson-charged-sectors
+NOTES = glue-trace-matching ward-spectral-weight openai-wilson-interface spectral-matching gauge-extensions wilson-charged-sectors
 PDFS = $(NOTES:%=papers/%.pdf)
 .PHONY: papers
 papers: $(PDFS)

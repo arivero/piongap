@@ -18,6 +18,8 @@ The calibrated off-diagonal pseudoscalar satisfies a smeared real-time operator 
 
 There is a second way to reuse the vacuum decomposition. A common exponential bound on positive, vacuum-filtered mixed correlators for a phasewise total family would exclude an open soft band even in zero-measure phases. The proof uses continuity and full support of the phase measure; a single averaged signed inequality for one hadron cannot do this. [Quantitative phase-transfer argument](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reports/qcd-phase-gap-transfer.md) · [Lean components](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reader/checks/QCDPhaseTransfer.lean)
 
+The [pure Yang–Mills trace calculation](glue-trace-matching.md) uses the conserved stress tensor and the release’s short-distance coefficient on a single volume refinement. It gives an infrared inverse moment and fixes the total hadronic scalar residue in high invariant-mass bins. A decoupled massless photon leaves this trace unchanged, illustrating why even exact agreement here cannot certify the full spectrum of an enlarged gauge theory. [PDF](papers/glue-trace-matching.pdf) · [Lean client of the pure-gauge theorem](lean/PureTrace.lean)
+
 ## The matching test
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. The target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
