@@ -1,0 +1,8 @@
+PANDOC ?= pandoc
+NOTES = openai-wilson-interface spectral-matching gauge-extensions wilson-charged-sectors
+PDFS = $(NOTES:%=papers/%.pdf)
+.PHONY: papers
+papers: $(PDFS)
+papers/%.pdf: %.md
+	@mkdir -p papers
+	$(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o "$@" "$<"
