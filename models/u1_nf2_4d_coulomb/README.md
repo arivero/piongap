@@ -1,0 +1,5 @@
+# Two charged flavours in four-dimensional Abelian theory
+
+Take vectorlike massive Dirac fields, charges $(1,1)$, and an unbroken photon in the $3+1$ dimensional Coulomb phase. Equal masses give exact vector isospin. The bilinear $\bar d i\gamma_5 u$ is electrically neutral and carries relative flavour. Pure photons carry zero relative flavour. A flavour-singlet fermion–antifermion source can also couple to photon states. Photon momenta approach zero in infinite volume, so the full gap is zero regardless of a positive mesonic threshold.
+
+This branch studies the lowest energy at fixed relative flavour and the separate neutral singlet correlator. A weakly bound fermion–antifermion state is a candidate here. Its mass, stability and possible width depend on its charges and available channels. Pure Maxwell theory has zero dynamical fermions. A pion-only effective description would require a specified sector and energy window. [Photon thresholds and flavour selection rules](../../gauge-extensions.md)

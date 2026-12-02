@@ -1,0 +1,5 @@
+# A source-free open staggered three-colour chain
+
+Use one staggered species in one spatial dimension, open ends, and zero exterior flux. Gauss's law and the global singlet constraint retain sectors of integer baryon number. The flavour-singlet meson, three-quark baryon, antibaryon and multiparticle states can compete for the lowest excitation. This model supplies the finite band counts in the coverage paper. The one-string operator test and the certified fixed-coupling series follow different parameter trajectories. [Hamiltonian, code and data](../../lattice/staggered-hadrons/) · [Range, baryon crossings and count enclosures](../../staggered-hadron-coverage.md)
+
+The next calculation is a fixed physical string radius under refinement with an independently constrained low-band dimension. The companion with static endpoint sources measures a different spectrum. [Static-source result](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/staggered-string-mixing.md)

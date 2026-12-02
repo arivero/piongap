@@ -1,0 +1,5 @@
+# One charged flavour in the Schwinger model
+
+Take unit charge, one Dirac field in $1+1$ dimensions, gauge coupling $e$, and the infinite line in the zero-background-charge vacuum. Bosonization of the massless model gives one neutral boson with $m_\gamma^2=e^2/\pi$. This supplies an exact mass in units set by the coupling. There is only one flavour density and the axial singlet is anomalous. At nonzero fermion mass the bosonized potential includes the mass interaction and depends on the vacuum angle.
+
+For local operators made from unit-charge fermions and the gauge field, Gauss's law equates neutrality to zero net fermion number. This rules out a local analogue of a three-quark baryon. The neutral boson and its multiparticle states give a clean test of spectral coverage. A quantitative first check is to compare the electric-field correlator with the exact single-boson pole before turning on the fermion mass. [Schwinger, *Gauge Invariance and Mass. II*](https://doi.org/10.1103/PhysRev.128.2425) · [Massive multiflavour construction](https://arxiv.org/abs/hep-th/9502113)
