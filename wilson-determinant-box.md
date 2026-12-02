@@ -45,6 +45,20 @@ The largest single sea weight accounts for 17.39% and 5.02% of its pure-gauge to
 
 At $t=2$ the direct quenched log slope changes from $1.8464 \pm 0.0004$ at $T=6$ to $2.5269 \pm 0.0003$ at $T=8$. The corresponding cosh readings are $2.5528 \pm 0.0003$ and $2.5531 \pm 0.0002$. A periodic single-energy term at $T=6$ has two equal contributions at the midpoint $t+1=3$, giving a downward shift of nearly $\log 2$ to the log slope at these energies. The measured extent effect on that slope exceeds its sampling error. The charged and glue observations probe specific channels of this spatial box. The low-energy complement and the thermodynamic and continuum limits remain open.
 
+## Replaying the saved measurements
+
+The [measurement archive](lattice/determinant-test/measurements.tar.gz) contains all 42,016 saved observation rows in their original order, separated by chain and proposal. Each row retains the plaquette, the spatial plaquette by time slice, the Polyakov loop, the logarithms of the determinant and proposal weights, and the charged correlator at each lag. The production tables use 39,936 rows: the first 2,560 and 2,816 rows per chain for the pure-gauge and hopping proposals at $T=6$, and 2,560 and 1,024 at $T=8$. Using all available rows instead changes the sampling prefixes. The archive is 4,862,626 bytes; its SHA-256 is `25fba2c365d60fb64c82acdfd2ddac444911ed96bce4afcf1b7e86d1a7cf5687`.
+
+From the repository root, replay a table row without regenerating the gauge fields:
+
+```sh
+data_dir=$(mktemp -d)
+tar -xzf lattice/determinant-test/measurements.tar.gz -C "$data_dir"
+OPENBLAS_NUM_THREADS=1 python3 lattice/determinant-test/analyze.py "$data_dir" L3T6-b1.6-m0.15-hop0.5 --block 32 --per-chain 2816
+```
+
+The other geometry names and all blocking choices are in [results.json](lattice/determinant-test/results.json). All four summaries and their block-size sensitivity checks reproduced exactly from the archive on the production software environment. The bundle contains measured observables only. To generate or continue a Markov chain, use the gauge-field checkpoint format described below in a separate directory.
+
 ## Reproduction
 
 From `lattice/determinant-test` build and run the fixed-seed chains in the results file. The examples below use one chain and one analysis prefix. Substitute the corresponding period, seed, start and sample count for each row, and add `--tilt .5` for the hopping proposal. Checkpoints every 16 samples support an exact continuation. [Heat bath](lattice/determinant-test/heatbath.cpp) · [Wilson measurement](lattice/determinant-test/wilson.py) · [Paired analysis](lattice/determinant-test/analyze.py) · [Numerical results](lattice/determinant-test/results.json)
