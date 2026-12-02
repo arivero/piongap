@@ -4,6 +4,8 @@ Can the low-energy spectrum of massive QCD be bounded from below by matching gau
 
 Choose a gauge group, number of dynamical flavours and dimension in the [model directory](models/). It covers Abelian mesons and mass mixing, one- and two-flavour two-colour theory, gauged electric charges on the colour doublets, and the three-colour chains and continuum targets.
 
+**From Dirac gauge theories to mesons and baryons** reviews the microscopic and low-energy Lagrangians in four dimensions, from positronium and muonium through two colours, general and infinite colour, QCD and QCD plus QED. It gives explicit tests for an all-orders low-energy expansion and for an exact dual, and a Lean-checked meson–baryon selection rule on the massive-QCD release. [Review](papers/gauge-to-hadrons/paper.md) · [PDF](papers/gauge-to-hadrons/paper.pdf) · [Formal result](lean/HadronSelection.lean)
+
 **Which states do hadronic operators miss?** combines a finite-time coverage theorem, a whole-band count, and measured meson and baryon overlaps on an open colour chain. [Manuscript](papers/hadron-coverage/paper.md) · [PDF](papers/hadron-coverage/paper.pdf)
 
 ## What has already been constructed
