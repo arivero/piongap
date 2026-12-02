@@ -2,6 +2,8 @@
 
 Can the low-energy spectrum of massive QCD be bounded from below by matching gauge-invariant quark and gluon operators to a hadronic theory of pions, baryons and their multiparticle states? We use the November 2026 OpenAI massive-QCD construction to specify the microscopic side of that question. The long-distance estimate needed for a positive physical mass gap is open.
 
+**Start here for students.** The teaching edition of *From Dirac gauge theories to mesons and baryons* develops the distinction between confinement, a spectral gap and completeness of the hadronic states. Its 35 solved exercises and five figures lead from positronium and diquarks to the nuclear tensor force. [A4 teaching PDF](papers/gauge-to-hadrons/teaching/paper-a4.pdf) · [Read online](papers/gauge-to-hadrons/teaching/paper.md) · [Editable source bundle](papers/gauge-to-hadrons/teaching/paper-a4-source.zip)
+
 Choose a gauge group, number of dynamical flavours and dimension in the [model directory](models/). It covers Abelian mesons and mass mixing, one- and two-flavour two-colour theory, gauged electric charges on the colour doublets, and the three-colour chains and continuum targets.
 
 **From Dirac gauge theories to mesons and baryons** reviews the microscopic and low-energy Lagrangians in four dimensions, from positronium and muonium through two colours, general and infinite colour, QCD and QCD plus QED. It gives explicit tests for an all-orders low-energy expansion and for an exact dual, and a Lean-checked meson–baryon selection rule on the massive-QCD release. [Review](papers/gauge-to-hadrons/paper.md) · [PDF](papers/gauge-to-hadrons/paper.pdf) · [Formal result](lean/HadronSelection.lean)

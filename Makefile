@@ -1,8 +1,14 @@
 PANDOC ?= pandoc
 NOTES = staggered-hadron-coverage wilson-determinant-box glue-trace-matching ward-spectral-weight openai-wilson-interface spectral-matching gauge-extensions wilson-charged-sectors
 PDFS = $(NOTES:%=papers/%.pdf)
+TEACHING = papers/gauge-to-hadrons/teaching
 .PHONY: papers
-papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/gauge-to-hadrons/paper.pdf
+papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf
+$(TEACHING)/paper-a4.pdf: $(TEACHING)/paper-a4.tex $(wildcard $(TEACHING)/figures/*.pdf)
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd "$(TEACHING)" && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" paper-a4.tex || exit 1; done && \
+	cp "$$build_dir/paper-a4.pdf" paper-a4.pdf
 papers/gauge-to-hadrons/paper.pdf: papers/gauge-to-hadrons/paper.md papers/gauge-to-hadrons/electron-threshold.png
 	cd papers/gauge-to-hadrons && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/gauge-to-hadrons/electron-threshold.png: papers/gauge-to-hadrons/vacuum_polarization.py
