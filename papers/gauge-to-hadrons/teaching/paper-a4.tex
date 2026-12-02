@@ -99,6 +99,8 @@ A label such as \(SU(2)\) specifies a gauge group. It leaves the spacetime dimen
 
 \subsection{Why a mass gap became a question}\label{why-a-mass-gap-became-a-question}
 
+The modern question grew out of several observations. In 1935 Yukawa inferred a massive exchange quantum from the finite range of the nuclear force, giving the static kernel \(e^{-mr}/(4\pi r)\). In 1954 Yang and Mills gauged isospin and explicitly raised the mass of the new field quanta as an unresolved issue. Both arguments predated the 1964 quark model. Once the gauge group became colour, the question changed. In 1973 asymptotic freedom explained why the strong coupling weakens at short distances. In 1974 Wilson formulated the area-law test for the energy of separated, static external colour sources. A physical state created by a gluonic colour singlet such as \(\mathrm{tr}\,F_{\mu\nu}F^{\mu\nu}\) supplied a third observable, a scalar glueball channel. Lattice pure-\(SU(3)\) spectroscopy finds its lightest observed level in \(0^{++}\). Identifying that level with the global continuum gap also requires excluding all lighter physical states. In QCD with dynamical quarks the scalar gluonic source can also couple to quark bilinears and two pions. In 2000 the Millennium problem explicitly paired existence of four-dimensional \textbf{pure} Yang--Mills theory with a positive mass gap. \href{https://doi.org/10.11429/ppmsj1919.17.0_48}{Yukawa (1935)} · \href{https://doi.org/10.1103/PhysRev.96.191}{Yang and Mills (1954)} · \href{https://doi.org/10.1103/PhysRevLett.30.1343}{Gross and Wilczek (1973)} · \href{https://doi.org/10.1103/PhysRevLett.30.1346}{Politzer (1973)} · \href{https://doi.org/10.1103/PhysRevD.10.2445}{Wilson (1974)} · \href{https://arxiv.org/abs/hep-lat/9901004}{Pure-gauge spectrum} · \href{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}{Millennium formulation}
+
 At short distance a quark current in QCD resolves quarks. With the convention \(\mu\,dg_s/d\mu=-b_0 g_s^3/(16\pi^2)+\cdots\), \(b_0>0\), integration at one loop gives \[
  \frac{1}{g_s^2(Q)}=\frac{b_0}{8\pi^2}\log\frac{Q}{\Lambda},
  \qquad Q\gg\Lambda .
@@ -145,6 +147,12 @@ The cases are listed below with their useful low-energy degrees of freedom, the 
 \exnum{1.2}\textbf{Momentum near zero.} A stable colour singlet of mass \(M\) and a free photon each carry spatial momentum \(|\mathbf p|=2\pi/L\). What tends to zero as \(L\to\infty\) in each case? Can a singlet mass gap be interpreted as a minimum gluon momentum?
 
 \sol{} Both spatial momenta tend to zero. The singlet energy is \(M+2\pi^2/(ML^2)+O(L^{-4})\), while the photon energy is \(2\pi/L\). A physical gap bounds energies above the vacuum, or invariant masses in a relativistic theory. An internal gluon momentum in a gauge-fixed calculation is an integration variable and can be arbitrarily small.
+
+\Needspace{5\baselineskip}
+
+\exnum{1.3}\textbf{Which theories have a three-field vertex?} Compare a photon, a gluon and a pion in a charge-conjugation-invariant QED vacuum and in isospin-symmetric strong interactions at \(\theta=0\). Which comparison gives information about the mass gap?
+
+\sol{} In ordinary QED, \(A_\mu\mapsto-A_\mu\) under charge conjugation. The pure-photon effective action is even, so the vacuum three-photon vertex vanishes to all orders. In Yang--Mills theory the commutator in \(F_{\mu\nu}\) produces three- and four-gluon interactions. For mesons, \(\rho\pi\pi\) is an allowed three-meson interaction which gives the observed \(\rho\to\pi\pi\) decay. Three pions alone have odd \(G\) parity, so an isospin-invariant pure three-pion vertex is forbidden in this vacuum. None of these vertex counts proves a spectral bound. For instance, the Abelian Schwinger model in Section 14 has a nonzero mass gap without a bare three-photon vertex. The non-Abelian vertex also persists at a perturbative massless Banks--Zaks fixed point. \href{https://web2.ph.utexas.edu/~vadim/Classes/2024f-qft/qedfr2.pdf}{QED charge conjugation} · \href{https://pdg.lbl.gov/2025/listings/contents_listings.html}{PDG meson listings} · \href{https://doi.org/10.1016/0550-3213(82)90035-9}{Banks and Zaks}
 
 \FloatBarrier\Needspace{7\baselineskip}
 
@@ -248,7 +256,7 @@ Matching to order \(k\) means equality of specified source derivatives through t
 
 \emph{Particles and scattering.} An atom in the spectral measure of an interpolator identifies a sharp mass and its overlap. Isolation of a massive shell in the relevant charge sector is a standard sufficient hypothesis for constructing scattering states in a massive local theory. In isospin-symmetric two-flavour QCD without photons, the expected lowest continuum in the full \(I_3=+1\), \(B=0\) sector starts at \(2m_\pi\) if pions are the lightest hadrons. The local \(J^P=0^-\) pion density has more restrictive quantum numbers. Two spinless pions with total \(J=0\) have even parity, so its first allowed purely pionic cut is at \(3m_\pi\). A resonance such as parapositronium is described by a pole of an analytically continued amplitude. Even a stable neutral particle can have a sharp spectral mass at a soft-photon threshold without isolation. In Coulomb QED charged states have the additional infrared obstruction of Gauss's law. Section 12 discusses inclusive observables. \href{https://doi.org/10.1103/PhysRev.112.669}{Haag, asymptotic conditions and composite particles} · \href{https://arxiv.org/abs/hep-th/0412226}{Dybalski, massive-particle scattering in the presence of massless particles} · \href{https://doi.org/10.1103/PhysRevD.87.014505}{Bär and Golterman, three-pion contributions to the pseudoscalar correlator}
 
-Section 13 sorts the results of the case sections into these three kinds.
+Section 13 sorts the results of the case sections into these three kinds. Its five-flavour example asks whether a slepton field constructed in one theory can be identified with a meson operator constructed in another. The distinction between constructing a field and identifying its particle content matters on both sides.
 
 \Needspace{5\baselineskip}
 
@@ -301,7 +309,7 @@ Even (S) and (C) together need not imply scattering completeness. Take two indep
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,keepaspectratio]{figures/spectral-coverage.pdf}
+\includegraphics[width=0.96\linewidth,height=\textheight,keepaspectratio,alt={Two theories can have the same set of allowed total four-momenta and different states. A second free particle of mass 2.6m lies inside the continuum of the listed m particles. Its shell is orthogonal to their scattering states. The horizontal bands show kinematic support, not spectral density.}]{figures/spectral-coverage.pdf}
 \caption{Two theories can have the same set of allowed total four-momenta and different states. A second free particle of mass \(2.6m\) lies inside the continuum of the listed \(m\) particles. Its shell is orthogonal to their scattering states. The horizontal bands show kinematic support, not spectral density.}
 \end{figure}
 
@@ -526,10 +534,10 @@ Use (1) with \(N_c=2\), two Dirac doublets and \(Q=\mathrm{diag}(q_u,q_d)\). Wea
 With \(\pi_{ud}=\bar d i\gamma_5 u\) and \(D_{ud}=u^T C\gamma_5\epsilon_c d\), the operator charges are given below. The neutrality column lists additional useful examples without claiming to exhaust the neutral operators.
 
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2651}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1807}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1807}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3735}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2651}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1807}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1807}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3735}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 \((q_u,q_d)\) in units of \(e\)
@@ -690,6 +698,18 @@ The spin operators in (8) couple different orbital angular momenta at fixed tota
 
 \sol{} Rotational invariance and \(\symbfit\sigma_1\cdot\symbfit\sigma_2=-3\) give \(\langle\sigma_{1i}\sigma_{2j}\rangle=-\delta_{ij}\). The isospin factor is \(+1\). With \(C=g_A^2/(4F_\pi^2)\) the result is \(C\mathbf k^2/(\mathbf k^2+m_\pi^2)=C-Cm_\pi^2/(\mathbf k^2+m_\pi^2)\). The constant is a contact interaction. The tail \(-Cm_\pi^2 e^{-m_\pi r}/(4\pi r)\) is attractive. Binding also depends on shorter-range dynamics.
 
+\Needspace{5\baselineskip}
+
+\exnum{11.3}\textbf{Would matching force a light and a heavy quark?} Hold a short-distance strong coupling fixed above all thresholds. Compare \(SU(3)\) with six quark masses near zero and with all six of order \(v_F=(\sqrt{2}G_F)^{-1/2}\simeq246\) GeV. Which low-energy theory could be matched in each case?
+
+\sol{} Six active fundamental Dirac flavours give \(b_0=11-2(6)/3=7\) in both ultraviolet theories. If the usual chiral breaking occurs with six light flavours, exact zero mass gives \(6^2-1=35\) Goldstone bosons. Small positive masses give pseudo-Goldstones with \(m_{ij}^2=B(m_i+m_j)+\cdots\). In the all-heavy case, sufficiently low-energy gluonic observables match pure Yang--Mills theory with a threshold-matched scale and inverse-heavy-mass corrections. A light-pion chiral Lagrangian would then have no pseudo-Goldstone states to describe. The quark masses are independent renormalized parameters of QCD. Thresholds change its infrared strong scale even with a common ultraviolet coupling. Neither the beta function nor existence on one six-mass trajectory proves a physical hierarchy or gives uniform control of either limit. \href{https://pdg.lbl.gov/2025/reviews/rpp2025-rev-quark-masses.pdf}{PDG, quark masses} · \href{https://arxiv.org/abs/2209.14204}{ALPHA, nonperturbative decoupling}
+
+\Needspace{5\baselineskip}
+
+\exnum{11.4}\textbf{Which charm threshold is near helium?} Use nuclear rest masses and set \(B_d=m_p+m_n-M_d\). Compare \(M_\alpha=3727.3794\) MeV with \(2m_{D^0}\) and \(m_{D^0}+m_{D^{*0}}\) for \(m_{D^0}=1864.84\) MeV and \(m_{D^{*0}}=2006.85\) MeV. What happens if one compares the closer residual with the deuteron binding energy?
+
+\sol{} The neutral \(D^0\bar D^0\) threshold exceeds the alpha mass by \(2.301\) MeV, or \(0.0617\%\). Using the nominal \(D^0\bar D^{*0}\) mass sum raises the difference to \(144.31\) MeV. The \(D^{*0}\) decays, so this mass sum also has a different spectral interpretation. With \(B_d\simeq2.2246\) MeV the first residual becomes \(2m_{D^0}-M_\alpha-B_d\simeq0.076\) MeV, with a \(0.10\) MeV uncertainty from twice the same \(D^0\) mass measurement in the 2025 PDG table. A proposed equality would give \(m_{D^0}=m_p+m_n-(B_\alpha-B_d)/2\), where \(B_\alpha=2m_p+2m_n-M_\alpha\). The binding-energy correction was selected among several light-nuclear quantities. A neutral charm-pair threshold has baryon number zero, while an alpha nucleus has baryon number four. Nuclear breakup and excitation gaps are measured above a fixed nucleus in its rest frame. The pure strong vacuum gap is measured above the vacuum, and an unbroken photon allows arbitrarily soft excitations in the full theory. None of these empirical mass combinations establishes an equivalence or selects the charm mass by a continuum existence condition. \href{https://pdg.lbl.gov/2025/tables/rpp2025-sum-mesons.pdf}{PDG meson masses} · \href{https://physics.nist.gov/cgi-bin/cuu/Value?malc2mev}{CODATA alpha mass} · \href{https://physics.nist.gov/cgi-bin/cuu/Value?mdc2mev}{CODATA deuteron mass}
+
 \FloatBarrier\Needspace{7\baselineskip}
 
 \section{12. Three colours plus electromagnetism}\label{sec12}
@@ -785,9 +805,9 @@ For the third accomplishment one can instead start with an exact change of varia
 \textbf{Where an impossibility conclusion is justified.}
 
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Proposed description
@@ -812,6 +832,29 @@ A finite number of fields can have infinitely many states. The vector-current ar
 
 In a strict decoupling example with the charged mass sent to infinity at fixed finite energy and fixed low-energy electric normalization, the four-photon coefficient and all inverse-mass corrections of the electron loop disappear. The resulting free Maxwell theory has its own continuum definition. At \emph{finite} charged mass this strict-limit example supplies no all-energy equivalence. Similarly, a measurable flavour-sector mass and an exactly normalized symmetry current do not demonstrate density in sectors carrying baryon number.
 
+Historically, Veneziano's 1968 dual-resonance amplitude related two channel expansions of the same four-point amplitude. It predates asymptotic freedom. Modern confining strings describe the long flux tube between colour probes. Its world-sheet displacement modes can be gapless even in a gapped bulk because their energies are measured relative to an already long string. Holographic examples also produce a discrete glueball spectrum and a Wilson-loop area law in specific large-colour, strong-coupling regimes. To transfer an existence or gap theorem to four-dimensional finite-colour QCD, a dual would need a construction and an operator correspondence valid in that theory and limit. The long-string expansion itself assumes a string with nonzero tension. \href{https://doi.org/10.1007/BF02824451}{Veneziano, dual amplitude} · \href{https://arxiv.org/abs/1302.6257}{Aharony and Komargodski, long-string effective theory} · \href{https://arxiv.org/abs/hep-th/9803131}{Witten, holographic confinement}
+
+\Needspace{5\baselineskip}
+
+\subsection{A slepton in one theory and a meson in another}\label{a-slepton-in-one-theory-and-a-meson-in-another}
+
+The five-flavour bootstrap poses a question about two existence proofs. In one description a spin-zero slepton \(S_A\) is an explicit field. In the other, the five quark flavours called \emph{turtles} are \(T=(u,c,d,s,b)\). A candidate field is the renormalized colour singlet \(O_A=[\bar T\,t_A\Gamma T]_R\), where \(t_A\) runs over traceless flavour matrices and \(\Gamma\) specifies the spin and parity channel. The proposal compares the slepton degrees of freedom with the \(\mathbf{24}\) in \(\mathbf5\otimes\bar{\mathbf5}=\mathbf1\oplus\mathbf{24}\). It leaves the compositeness of the spin-\(\tfrac12\) leptons open. The count gives six components of each electric charge \(+1\) and \(-1\) and twelve neutral components. It assigns neither masses nor a basis of physical particles. For this local comparison, treat electroweak charges as global labels probed by background sources. Dynamical electromagnetism requires the charged-sector prescription of Section 12. \href{https://doi.org/10.1140/epjc/s10052-024-13368-3}{Rivero, the five-flavour scalar construction, Section 3}
+
+The bootstrap also contains an ultraviolet counting argument. For \(N\) generations the coloured scalar multiplicities require \(k_u k_d=k_d(k_d+1)/2=2N\), where \(k_u,k_d\) count up- and down-type turtles. The first allowed values of \(N\) are \(3,14,33\). If all \(2N\) quarks run as fundamental Dirac flavours in ordinary \(SU(3)\) colour, asymptotic freedom selects \(N=3\) and \((k_u,k_d)=(2,3)\). Here \(k_u=(k_d+1)/2\) and \(N=k_d(k_d+1)/4\). The one-loop condition \(2N<33/2\) selects the smallest positive integer solution under the stated matter assumptions. Removing the cutoff requires estimates for the chosen action. Adding ultraviolet coloured degrees of freedom changes the beta function used in this argument. \href{https://citeseerx.ist.psu.edu/document?doi=1b46a2831ecdfc5c7415ad78b6b16d30f0505876&repid=rep1&type=pdf}{Rivero, \emph{Bootstrapping generations}}
+
+\textbf{What each construction supplies.} Once a continuum theory has renormalized \(O_A\) insertions and their products with the required regularity, restricting its vacuum correlations to these operators gives a mesonic subtheory with inherited positivity. Reconstruction gives its cyclic space. Independent cutoff removal for an action with fields \(S_A\) would give that theory its own correlations and Hamiltonian. Section 15 describes the calibrated bilinears and current identities available on one six-flavour Wilson trajectory with distinct positive masses. Picking five flavour indices in its correlation functions retains the sixth sea determinant. A theory with five dynamical flavours requires a separate result, such as a controlled heavy-mass limit with the low-energy scale matched. The separate chiral \(SU(5)\) submission uses \(SU(5)\) as a gauge group. Here \(SU(5)\) labels global flavour. The explicit slepton action, its parameters and its continuum estimates are additional inputs to this proposed four-dimensional comparison. \href{https://github.com/yang-mills-group/QCD}{Massive-QCD assessment} · \href{https://github.com/yang-mills-group/submissions}{Scope and review status of the submissions}
+
+\textbf{The extra theorem.} Fix the vacua, action of the exact symmetries, operator mixing and source contact terms. Let \(\iota\) send \(S_A\) to the chosen linear combination of renormalized \(O_B\), and extend it to smeared words, adjoints, reflections and translations. For each pair of positive-time source polynomials \(P,Q\), the required reflected-moment identity is \[
+ {\cal S}_{S}\big((\Theta P)Q\big)
+ ={\cal S}_{T}\big((\Theta\iota P)\,\iota Q\big).
+\] The two sides are numbers obtained \emph{separately} in the two theories. Equality gives the isometry \([P]_{S}\mapsto[\iota P]_{T}\) of the reconstruction above, because the two null spaces agree under this map. Translations then identify the Hamiltonians on the corresponding cyclic spaces. One can also transfer existence of the matched fields from the turtle side by proving that the \emph{independently specified} slepton regulator converges to its composite Schwinger functions at every order, as distributions with the required reconstruction bounds. Agreement to finite order in a low-energy expansion establishes the corresponding EFT statement. Equality in an infrared scaling limit would identify a common limiting theory. \href{https://doi.org/10.1007/BF01608978}{Osterwalder and Schrader, reconstruction hypotheses}
+
+For families of theories the identity is an equation for a \emph{pair} of parameter values. Each family's existence domain may be nonempty while no pair in their product solves the matching equations. A claim that consistency forces a quark-mass hierarchy would require a solution and a proof that every solution with the stated observables has that hierarchy.
+
+A sharp stable particle additionally requires a mass-shell atom in that channel. An exact observable correspondence transports its mass and, for matched source normalizations, its residue. A gap bound transfers to the whole theory when the correspondence also covers its remaining low-energy states. A claimed equivalence of complete supersymmetric theories would also have to identify the supercurrent whenever supersymmetry is exact. The companion study gives two separately constructed theories with equal channel thresholds and different spectral measures. A further example matches the entire two-point function and finds a difference at four separated points. \href{https://github.com/arivero/piongap/blob/659813737cb0aac541992cae4bbfc65842acb0b3/papers/field-matching-counterexample/paper.pdf}{Companion paper}
+
+\textbf{Two examples of matching.} In two dimensions, Bauerschmidt and Webb constructed the truncated correlations of the sine-Gordon charge and gradient fields at \(\beta=4\pi\) on the plane, on the test-function domains of their Theorem 1.1. For nonzero cosine coupling they proved the correspondence with chiral-density and vector-current correlations of a free massive Dirac field. This example identifies specified observables across two continuum descriptions. Seiberg's supersymmetric example gives the proposed identification \(M^i{}_j\leftrightarrow Q^i\widetilde Q_j\) in an infrared duality. The lowest component of the SQCD meson superfield is a squark product. A quark bilinear enters its auxiliary component. Its magnetic meson is a full \(\mathbf1\oplus\mathbf{24}\) under five-flavour vector symmetry. Interpreting its components as physical sleptons requires a further identification of symmetries and operators. \href{https://doi.org/10.4171/jems/1329}{Bauerschmidt and Webb, the Coleman correspondence} · \href{https://arxiv.org/abs/hep-th/9411149}{Seiberg, supersymmetric electric-magnetic duality}
+
 \Needspace{5\baselineskip}
 
 \subsection{A calculable distinction between all orders and all energies}\label{a-calculable-distinction-between-all-orders-and-all-energies}
@@ -832,7 +875,7 @@ The one-loop photon two-point function makes the distinction explicit without a 
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,keepaspectratio]{figures/electron-threshold.pdf}
+\includegraphics[width=0.96\linewidth,height=\textheight,keepaspectratio,alt={Electron vacuum polarization at one loop. Below the pair threshold the Taylor polynomials of (12) converge to the integral. The absorptive part on the right begins at the pair threshold. Its presence tests information that a finite derivative expansion cannot reproduce.}]{figures/electron-threshold.pdf}
 \caption{Electron vacuum polarization at one loop. Below the pair threshold the Taylor polynomials of (12) converge to the integral. The absorptive part on the right begins at the pair threshold. Its presence tests information that a finite derivative expansion cannot reproduce.}
 \end{figure}
 
@@ -878,6 +921,12 @@ For a photon in a Coulomb vacuum the gap statement follows directly from momenta
 
 \sol{} Join one line from each vertex to its neighbour around a cycle. Wick expansion contains a positive combinatorial multiple of \(G_{12}G_{23}G_{34}G_{41}\). This contraction connects all four distinct insertions and survives the connected subtraction. The underlying free Fock theory still has identity scattering. A proposed interaction diagnostic must specify the fields and, for a scattering claim, the asymptotic observable.
 
+\Needspace{5\baselineskip}
+
+\exnum{13.3}\textbf{Constructing the mesonic Hilbert space.} Suppose a continuum theory supplies all reflected products of the renormalized \(O_A\). Two positive-time words \(P,Q\) have identical images in its reconstructed space. An independently specified scalar theory has equal moments for the same words and their products. Show that it gives the same identification, and say precisely which states this covers.
+
+\sol{} The squared distance of the two states is \(\mathcal S(\Theta(P-Q)(P-Q))\). Equality of moments carries its vanishing to the scalar description. Polarization supplies all cross inner products and completion gives a unitary between the closures of the matched words acting on their vacua. Translating a word before taking its class intertwines the Euclidean-time semigroups. The conclusion covers those cyclic spaces. Extending it requires showing density in the other claimed sectors.
+
 \FloatBarrier\Needspace{7\baselineskip}
 
 \section{14. What changes in other dimensions?}\label{sec14}
@@ -908,7 +957,7 @@ Now insert external charges \(\pm q_{\rm ext}\), at separation \(R\). In the con
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,keepaspectratio]{figures/screening.pdf}
+\includegraphics[width=0.96\linewidth,height=\textheight,keepaspectratio,alt={The static energy of two external charges on the line. The scale of the massless-fermion Schwinger model is also used to put the pure Maxwell curve in the same units. The Schwinger scalar is massive even though its static potential saturates.}]{figures/screening.pdf}
 \caption{The static energy of two external charges on the line. The scale of the massless-fermion Schwinger model is also used to put the pure Maxwell curve in the same units. The Schwinger scalar is massive even though its static potential saturates.}
 \end{figure}
 
@@ -947,6 +996,8 @@ The finite-volume coverage test complements operator matching. In a specified sp
 \Needspace{5\baselineskip}
 
 \subsection{A release-linked Lean demonstration}\label{a-release-linked-lean-demonstration}
+
+For the slepton comparison in Section 13, both candidate fields are even under fermion grading. The following theorem explains why that grading is decisive for a baryon. For the meson, any further exact internal symmetries and the reflected correlation functions must also agree. The companion paper treats the matter-parity test explicitly.
 
 The vanishing mixed moment below follows from symmetry. The separate assertion that the baryon has positive reflected signal uses the release's nonzero field and positivity. The client imports the pinned six-flavour existence theorem and uses its \textbf{fermion grading} \((-1)^F\). This grading counts fermionic field insertions and is independent of the spatial parity in \(0^{-+}\). Let \(S_n(x;v_1,\ldots,v_n)\) be a phase Euclidean moment at distinct points, and suppose each field is a grading eigenvector of eigenvalue \(c_i\). Invariance and multilinearity give \(S_n=(\prod_i c_i)S_n\), so an odd number of odd insertions gives zero. The argument applies to arbitrary even insertions; a quark bilinear is even because its two Grassmann generators each change sign. The quotient to physical fields and the PCAC field rescaling preserve that grading in the release.
 
@@ -1029,7 +1080,7 @@ To isolate the \textbf{dispersive} part of the same two-state problem, temporari
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,keepaspectratio]{figures/two-state-mixing.pdf}
+\includegraphics[width=0.96\linewidth,height=\textheight,keepaspectratio,alt={A two-state calculation with constant real mixing. The dotted lines show the uncoupled levels. The right panel gives the probabilities in the lower eigenstate. The parameters are illustrative and are not fitted to the physical leptonium masses.}]{figures/two-state-mixing.pdf}
 \caption{A two-state calculation with constant real mixing. The dotted lines show the uncoupled levels. The right panel gives the probabilities in the lower eigenstate. The parameters are illustrative and are not fitted to the physical leptonium masses.}
 \end{figure}
 
@@ -1077,7 +1128,7 @@ Leptonium binding at leading order comes from the spin-independent Coulomb kerne
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,keepaspectratio]{figures/pion-force.pdf}
+\includegraphics[width=0.96\linewidth,height=\textheight,keepaspectratio,alt={Radial factors of one-pion exchange for positive pion mass. Multiplication by 4\textbackslash pi r\^{}3 removes the displayed dimensional power. The common factor C/3, spin and isospin operators, and contact terms are omitted. The curves describe the long-range kernel.}]{figures/pion-force.pdf}
 \caption{Radial factors of one-pion exchange for positive pion mass. Multiplication by \(4\pi r^3\) removes the displayed dimensional power. The common factor \(C/3\), spin and isospin operators, and contact terms are omitted. The curves describe the long-range kernel.}
 \end{figure}
 
@@ -1087,10 +1138,10 @@ In the deuteron channel \(J^P=1^+\), \(S=1\), \(I=0\), angular momentum permits 
 \] Its off-diagonal element couples radial waves of the \textbf{same two nucleons}. This mixing persists for \(m_u=m_d\), where the \(\pi_3\)--\(\eta_8\) mass mixing vanishes. The observable coupled-channel scattering and the asymptotic deuteron \(D/S\) ratio require the nuclear dynamics, including short-distance input. The integrated \(D\)-state probability of a chosen wavefunction also depends on the potential convention. \href{https://doi.org/10.1103/RevModPhys.81.1773}{Epelbaum, Hammer and Meißner, modern theory of nuclear forces}
 
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2500}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 System
