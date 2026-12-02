@@ -1,0 +1,40 @@
+[
+  {
+    "sites": 8,
+    "cell_length": 8.0,
+    "mass_interval": [
+      0.0,
+      2.0
+    ],
+    "spacing_tolerance": 0.0005,
+    "evaluated_masses": 151,
+    "minimum_sample": [
+      0.125,
+      0.03925339203716938
+    ],
+    "max_residual": 7.8277542904113e-13,
+    "positive_intervals": 150,
+    "negative_intervals": 0,
+    "positive_margin_if_all_positive": 0.00029361239175185183,
+    "unresolved": []
+  },
+  {
+    "sites": 10,
+    "cell_length": 8.0,
+    "mass_interval": [
+      0.0,
+      2.0
+    ],
+    "spacing_tolerance": 0.0005,
+    "evaluated_masses": 99,
+    "minimum_sample": [
+      0.09765625,
+      0.09696435936265146
+    ],
+    "max_residual": 1.6073368727073705e-12,
+    "positive_intervals": 98,
+    "negative_intervals": 0,
+    "positive_margin_if_all_positive": 0.0011864268728718486,
+    "unresolved": []
+  }
+]
