@@ -3,7 +3,12 @@ NOTES = nuclear-mechanics staggered-hadron-coverage wilson-determinant-box glue-
 PDFS = $(NOTES:%=papers/%.pdf)
 TEACHING = papers/gauge-to-hadrons/teaching
 .PHONY: papers
-papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf
+papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
+papers/field-matching-counterexample/paper.pdf: papers/field-matching-counterexample/paper.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd papers/field-matching-counterexample && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" paper.tex || exit 1; done && \
+	cp "$$build_dir/paper.pdf" paper.pdf
 $(TEACHING)/paper-a4.pdf: $(TEACHING)/paper-a4.tex $(wildcard $(TEACHING)/figures/*.pdf)
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd "$(TEACHING)" && \

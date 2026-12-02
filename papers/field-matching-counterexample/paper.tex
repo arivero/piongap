@@ -1,0 +1,286 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=25mm,right=25mm,top=23mm,bottom=22mm,headheight=14pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,fontspec,unicode-math,xcolor,tikz,fancyhdr,titlesec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmathfont{Latin Modern Math}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{1C3039}
+\definecolor{teal}{HTML}{126563}
+\definecolor{rust}{HTML}{934325}
+\definecolor{linegray}{HTML}{A8B9B8}
+\hypersetup{linkcolor=teal,urlcolor=teal,pdftitle={When two continuum field theories exist and their fields fail to match},pdfsubject={A scalar field and a Dirac bilinear in four dimensions}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}A scalar field and a Dirac bilinear}
+\fancyhead[R]{\small\sffamily\color{ink}\nouppercase{\rightmark}}
+\fancyfoot[R]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\fancypagestyle{first}{\fancyhf{}\fancyfoot[R]{\sffamily\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus .6pt minus .5pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\abovedisplayskip}{7pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt minus 1pt}
+\titleformat{\section}{\normalfont\LARGE\bfseries\color{ink}}{\thesection.}{.45em}{}
+\titlespacing*{\section}{0pt}{4pt}{7pt}
+\newcommand{\running}[1]{\markright{#1}}
+\newcommand{\subhead}[1]{\par\addvspace{4pt}{\bfseries\color{ink}#1}\enspace\ignorespaces}
+\newcommand{\exercise}[2]{\par\addvspace{8pt}{\color{linegray}\hrule height .35pt}\vspace{4pt}{\sffamily\bfseries\color{teal}Solved exercise #1}\enspace{\bfseries #2}\par}
+\newcommand{\solution}{\par{\small\sffamily\bfseries\color{teal}Solution.}\enspace\ignorespaces}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Hil}{\mathcal H}
+\newcommand{\E}{\mathcal S}
+\newcommand{\simplecite}[2]{\href{#1}{#2}}
+\raggedbottom
+\begin{document}
+\thispagestyle{first}
+{\small\sffamily\color{teal}Mathematical physics\hfill 2 December 2026\par}
+\vspace{3mm}
+{\fontsize{26}{29}\selectfont\bfseries\color{ink}When two continuum field theories exist and their fields fail to match\par}
+\vspace{2mm}
+{\large\sffamily\color{ink}An elementary scalar and a meson operator in four dimensions\par}
+\vspace{3mm}
+{\color{linegray}\hrule height .5pt}
+\vspace{2mm}
+\subhead{Abstract.}The free complex scalar QFT and the free Dirac QFT each have a continuum existence proof. We use their Fock constructions to compare the scalar with a flavour-changing Wick density in the Dirac theory. We assign the scalar the same spin, parity and global electric and flavour charges as one component of the density. At nonzero Euclidean separation their normalized two-point functions nevertheless scale as \(r^{-2}\) and \(r^{-6}\). A massive variant has the same positive lower spectral edge in both source channels. One source creates a sharp particle and the other a pair continuum. A generalized free scalar even reproduces the complete density two-point function, while a separated four-point measurement distinguishes the fields. These examples isolate the additional theorem needed to identify an explicit slepton field with a meson in another theory. We give its reconstruction criterion and establish which mass-gap statements it would transfer.
+
+\section{Introduction}\running{Introduction}
+Suppose one continuum construction supplies a spin-zero field \(S\). A second construction supplies quarks and a renormalized colour-singlet density \(O\). In the five-flavour proposal the latter is one component of the traceless meson matrix. Saying that a slepton in the first description emerges as a meson in the second assigns the same physical field to these two operators. What conclusions follow from the two constructions alone?
+
+Write \(E_S\) and \(E_T\) for the existence of the two specified continuum theories and \(I_{S,O}\) for the proposed all-scale field identification. In the free example Section 2 proves \(E_S\) and \(E_T\), and Section 3 proves \(\neg I_{S,O}\). Thus the theorem has the form \(E_S\land E_T\land\neg I_{S,O}\). An interpolator can couple to the same low-energy particle as an effective field even when their correlators have different short-distance behaviour. Our counterexample tests an \emph{all-scale local identification} \(S\leftrightarrow zO\), with one finite nonzero constant \(z\).
+
+The construction below uses free fields so that each existence claim can be checked independently and the correlators can be evaluated at separated points. The scalar can also be the scalar component of a free chiral multiplet, paired with a conjugate multiplet for a charge-preserving mass. Adding its free superpartners leaves its two-point function unchanged. Colour is a global multiplicity on the Dirac side. Electric charge is global throughout the examples. The scalar carries the flavour weight of the chosen off-diagonal entry. For a comparison covariant under the full vector flavour group, take a free scalar multiplet in its adjoint and select the same component. Section~\ref{sec:application} returns to the interacting comparison.
+
+\exercise{1}{The charge count}
+Give two of five flavours electric charge \(2/3\) and three charge \(-1/3\). Which charges occur in the traceless meson matrix?
+\solution An entry \(T^i\bar T_j\) has charge \(q_i-q_j\). The rectangular blocks give six entries of charge \(+1\) and six of charge \(-1\). The two square blocks have \(2^2+3^2=13\) neutral entries. Removing the trace leaves twelve. This counts components of the complexified flavour representation. It imposes no two-point function.
+
+\clearpage
+\section{Foundations of the two constructions}\running{Continuum fields}
+Work on \(\mathbb R^{1,3}\) in units \(\hbar=c=1\), with Euclidean continuation to \(\mathbb R^4\). Fix the translation-invariant vacuum. Let \(S\) be a free complex Lorentz scalar of mass \(M\ge0\). Its single-particle space uses the on-shell measure
+\[
+  \frac{\dd^3\mathbf p}{(2\pi)^3\,2E_M(\mathbf p)},\qquad
+  E_M(\mathbf p)=\sqrt{\mathbf p^2+M^2}.
+\]
+Symmetric Fock space for particles and antiparticles gives the field and the positive-energy translation group. Its Euclidean two-point function for \(t>0\) is
+\begin{equation}
+ G_S(t,\mathbf x)=\int\frac{\dd^3\mathbf p}{(2\pi)^3\,2E_M(\mathbf p)}
+ e^{-tE_M(\mathbf p)+i\mathbf p\cdot\mathbf x}.
+ \label{eq:fock}
+\end{equation}
+The corresponding antisymmetric Fock construction gives five independent Dirac flavours \(T^i_a\) of mass \(m\ge0\), with \(a=1,\ldots,N_c\) identical copies. The Hamiltonian in each theory is the second quantization of its one-particle energy. One can first insert a bounded smooth spatial momentum cutoff, then remove it on smeared finite-particle matrix elements. Rapid decrease of test functions controls high momenta. At \(M=0\) the scalar measure behaves as \(p\,\dd p\) near zero; the four-dimensional massless vacuum two-point function exists.
+
+\subhead{A local composite.}For \(i\ne j\) take the Wick field
+\[
+ O^i{}_j(x)=\sum_{a=1}^{N_c}:\!\bar T_{j,a}(x)T^i_a(x)\!:\, .
+\]
+It is a Lorentz scalar, invariant under the global colour group. Its adjoint interchanges \(i,j\). The off-diagonal choice gives zero vacuum expectation and a strictly traceless flavour component. Normal ordering on the free Fock space defines a local operator-valued distribution on a common dense domain. Its Wightman correlations yield Euclidean functions at distinct ordered times. Local subtractions that enter Euclidean time-ordered products at coincident points have no support at the separations used below.
+
+\subhead{What a match entails.}Define \(G_X(x)=\langle X(x)X^\dagger(0)\rangle_c\). An exact vacuum-preserving, translation-covariant identification \(S\leftrightarrow zO\) forces \(G_S(x)=|z|^2G_O(x)\) for every \(x\ne0\). All higher moments must also agree. Failure of this necessary two-point test suffices to refute the proposed identification; satisfying it alone does not construct an interacting dual. The Euclidean reconstruction criterion is given in Section~\ref{sec:transfer}.
+
+\exercise{2}{A norm that can be measured in Euclidean time}
+Let \(f(t,\mathbf x)\) be a test function supported at \(t>0\). Why does reflection of its time argument produce a positive quadratic form for the scalar?
+\solution Inserting (\ref{eq:fock}) and taking the spatial Fourier transform gives
+\[
+ \int\frac{\dd^3\mathbf p}{(2\pi)^3\,2E_M}
+ \left|\int_0^\infty \dd t\,e^{-E_Mt}\widehat f(t,\mathbf p)\right|^2\ge0.
+\]
+This is the norm squared of the state created by \(f\). The free fermion Fock construction gives positivity for its even, scalar observable algebra as well.
+
+\clearpage
+\section{A short-distance counterexample}\running{The separated-point test}
+\subhead{Proposition 1.}Set \(M=m=0\), choose \(N_c\ge1\) and fix \(i\ne j\). No nonzero constant \(z\) and no local two-source contact term can make \(S\) and \(zO^i{}_j\) have identical two-point distributions at separated points in four dimensions.
+
+\subhead{Proof.}At \(x\ne0\), write \(r=|x|\). Euclidean gamma matrices satisfy
+\(\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}\) and \(\Tr\one=4\). The massless scalar and Dirac propagators are
+\[
+ \Delta(x)=\frac{1}{4\pi^2r^2},\qquad
+ D(x)=-\gamma_\mu\partial_\mu\Delta(x)
+      =\frac{\gamma\cdot x}{2\pi^2r^4}.
+\]
+The flavour-changing density contracts across the two insertions. The fermion loop supplies a minus sign. Since \(D(-x)=-D(x)\) and \((\gamma\cdot x)^2=r^2\one\), one obtains
+\begin{equation}
+ G_S(r)=\frac{1}{4\pi^2r^2},\qquad
+ G_O(r)=-N_c\Tr[D(x)D(-x)]=\frac{N_c}{\pi^4r^6}.
+ \label{eq:short}
+\end{equation}
+For \(R_X(r)=G_X(2r)/G_X(r)\), the constant \(z\) cancels. Equation~(\ref{eq:short}) gives \(R_S=1/4\) and \(R_O=1/64\) at every \(r>0\). A distribution supported at \(x=0\) vanishes in both measurements. This proves the proposition.
+
+\begin{center}
+\begin{tikzpicture}[x=4.2cm,y=.36cm,font=\small]
+ \foreach \y in {0,-2,-4,-6}{\draw[black!14] (0,\y)--(1.48,\y);\node[left] at (-.01,\y){\(\y\)};}
+ \draw[->,black!75] (0,-7.2)--(0,1.15);
+ \draw[->,black!75] (-.015,0)--(1.48,0) node[right]{\(\log_2(r/r_0)\)};
+ \draw[black!45,dashed] (1,0)--(1,-6);
+ \node[above] at (1,0){\(1\)};
+ \draw[teal,line width=1.2pt] (0,0)--(1.2,-2.4);
+ \draw[rust,line width=1.15pt,densely dashed] (0,0)--(1.12,-6.72);
+ \fill[teal] (1,-2) circle (1.7pt);\fill[rust] (1,-6) circle (1.7pt);
+ \node[teal,right] at (1.17,-2.55){scalar \(S\)};
+ \node[rust,right] at (1.11,-6.2){density \(O\)};
+ \node[anchor=west] at (0,1.65){\(\log_2[G_X(r)/G_X(r_0)]\)};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} Both fields are normalized at \(r_0\). Doubling the separation reads off the two exponents without fixing either normalization.}
+
+\exercise{3}{Would logarithmic running remove the discrepancy?}
+Suppose \(G_X(r)\sim c_Xr^{-2d_X}[\log(1/\mu r)]^{p_X}\) as \(r\downarrow0\).
+\solution The ratio of logarithms at \(2r\) and \(r\) tends to one, so \(R_X(r)\to2^{-2d_X}\). If the two ultraviolet dimensions are independently established as 1 and 3, logarithmic corrections preserve the obstruction. A different fixed point or a proposed operator of a different scaling dimension requires its own calculation.
+
+\clearpage
+\section{Equal two-point functions and a different four-point function}\running{A four-insertion test}
+The preceding test rejects a proposed dictionary with two measurements.
+One can also arrange equality of the entire two-point distribution.
+At $m=0$ take a complex generalized free scalar $\Phi$ with
+Källén--Lehmann measure $N_c s\,\dd s/(8\pi^2)$, the massless
+case of the Dirac density measure derived below.
+This positive, polynomially bounded measure defines the one-particle
+space as a direct integral of positive-energy mass shells. The
+symmetric Fock construction gives a local scalar: its commutator is
+the spectral integral of the free scalar commutators, each supported
+in the closed light cone. The integral is understood on Schwartz tests.
+Give $\Phi$ the same global charge and vacuum expectation as $O$.
+The two Wightman two-point distributions then agree, as do their
+Euclidean continuations at separated points. Higher moments of
+$\Phi$ obey Gaussian Wick factorization.
+
+\subhead{A four-insertion test.}Put $O,O^\dagger,O,O^\dagger$ at
+Euclidean times $0,L,2L,3L$ at the same spatial point, $L>0$. The
+connected subtraction removes the two products of two-point functions.
+Two single fermion loops remain, running around the four points in
+opposite orders. A propagator on the time line is
+$D(t)=\gamma_0\operatorname{sgn}(t)/(2\pi^2|t|^3)$.
+For either orientation the four lengths are $L,L,L,3L$. Their
+time signs multiply to $-1$, cancelling the closed-fermion-loop
+sign. The spin trace is four and the colour trace is $N_c$. Thus
+\[
+  G^{(4)}_{O,\mathrm{conn}}(0,L,2L,3L)
+     =\frac{2\cdot4N_c}{(2\pi^2)^4\,3^3 L^{12}}
+     =\frac{N_c}{54\pi^8 L^{12}},\qquad
+  G^{(4)}_{\Phi,\mathrm{conn}}(0,L,2L,3L)=0 .
+\]
+The doublet of conjugate insertions fixes the allowed flavour
+contractions. This single geometry distinguishes the two fields even
+after all two-point spectral data have been matched. A connected
+four-point reading here arises from Wick contractions of a composite
+in a free Dirac theory; its value alone gives no scattering amplitude.
+\par\smallskip
+\simplecite{https://doi.org/10.1016/0003-4916(61)90032-X}{O. W. Greenberg, \emph{Generalized free fields and models of local field theory}} gives the generalized free construction.
+
+\clearpage
+\section{Two channels with the same positive edge}\running{Pole and threshold}
+\subhead{Proposition 2.}Give every free Dirac flavour a mass \(m>0\) and set the elementary scalar mass to \(M=2m\). The lower invariant mass seen by each source is \(2m\). Their spectral measures are inequivalent under every nonzero multiplicative field normalization.
+
+\subhead{Proof.}At noncoincident Euclidean points, use the Källén--Lehmann representation
+\[
+ G_X(r)=\int_0^\infty \Delta_{\sqrt s}(r)\,\dd\mu_X(s),\qquad
+ \Delta_\lambda(r)=\frac{\lambda}{4\pi^2r}K_1(\lambda r).
+\]
+The free scalar creates one particle. Its measure is the unit atom \(\dd\mu_S(s)=\delta(s-M^2)\dd s\). Acting once on the fermion vacuum, \(O^\dagger\) creates a particle and an antiparticle of different flavours. In the pair rest frame let \(s=(p+q)^2\) and \(\beta=\sqrt{1-4m^2/s}\). The scalar spin sum in Minkowski signature is
+\[
+ N_c\Tr[(\not{p}+m)(\not{q}-m)]
+   =4N_c(p\cdot q-m^2)=2N_c(s-4m^2).
+\]
+Here \(\not{p}=\gamma^\mu p_\mu\). With the normalization in (\ref{eq:fock}), integrated two-body phase space is \(\beta/(8\pi)\), and a factor \(1/(2\pi)\) converts it to the density in \(s\). Thus
+\begin{equation}
+ \dd\mu_O(s)=\frac{N_c}{8\pi^2}\,
+ s\!\left(1-\frac{4m^2}{s}\right)^{3/2}
+ \mathbf 1_{\{s>4m^2\}}\,\dd s .
+ \label{eq:spectrum}
+\end{equation}
+Every interval immediately above \(4m^2\) carries weight. The singleton \(\{4m^2\}\) carries none. Multiplication by \(|z|^2\) preserves the distinction between an atom and an absolutely continuous measure. It is the same invariant-mass shell that has nonzero weight on the scalar side and zero weight on the fermion side.
+
+\subhead{Which gap has been equated?}The unrestricted Dirac field Hilbert space has a one-fermion gap \(m\). The even vacuum sector has gap \(2m\), since every nonvacuum even state contains at least two quanta and wave packets can approach the two-particle threshold. Restricting further to the colour-singlet cyclic space containing \(O\) preserves this lower edge. The elementary scalar theory also has vacuum gap \(2m\). Thus even equality of the gaps of the chosen observable theories can coexist with different spectral types at the edge.
+
+\begin{center}
+\begin{tikzpicture}[x=1.38cm,y=1cm,font=\small]
+ \begin{scope}
+  \node[anchor=west] at (-.04,1.22){Elementary scalar};
+  \draw[->,black!75] (0,0)--(2.85,0) node[right]{\(u\)};
+  \draw[black!75] (1,.05)--(1,-.05) node[below]{\(1\)};
+  \draw[->,teal,line width=1.3pt] (1,0)--(1,.93);
+  \node[teal,right] at (1.05,.73){unit atom};
+ \end{scope}
+ \begin{scope}[xshift=6.5cm]
+  \node[anchor=west] at (-.04,1.22){Dirac scalar density};
+  \draw[->,black!75] (0,0)--(2.85,0) node[right]{\(u\)};
+  \draw[black!75] (1,.05)--(1,-.05) node[below]{\(1\)};
+  \draw[rust,line width=1.15pt] (0,0)--(1,0);
+  \draw[rust,line width=1.15pt,domain=1:2.55,samples=60,variable=\u]
+    plot ({\u},{.78*\u*pow(max(0,1-1/\u),1.5)});
+ \end{scope}
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 2.} In units \(u=s/(4m^2)\), both supports begin at \(u=1\). The arrow denotes a unit point mass. The right curve has density proportional to \(u(1-1/u)^{3/2}\) above threshold.}
+
+\exercise{4}{What would a Euclidean-time measurement see?}
+For each source consider its zero-spatial-momentum correlation \(C_X(t)\) at \(t>0\). Which signal separates the two if the measured exponential decay rates agree?
+\solution Spatial integration of the free kernel gives \(C_X(t)=\int e^{-\sqrt{s}t}\dd\mu_X(s)/(2\sqrt s)\). Hence \(C_S(t)=e^{-2mt}/(4m)\). In (\ref{eq:spectrum}), set \(E=\sqrt s=2m+\epsilon\). The weight in \(\dd E\) is proportional to \(\epsilon^{3/2}\) near zero. The Laplace integral gives \(C_O(t)\sim c\,e^{-2mt}t^{-5/2}\) with \(c=3N_c\sqrt m/(8\pi^{3/2})\), using \(\Gamma(5/2)=3\sqrt\pi/4\). At every finite \(t>0\) the effective energy \(-\partial_t\log C_O(t)\) is the mean of \(E\) in the exponentially tilted measure, and exceeds \(2m\). Its time derivative is minus the energy variance. The elementary scalar gives \(2m\) for every \(t\). The exponential gives the edge. The power resolves the pair continuum in this example.
+
+\clearpage
+\section{What an exact matching theorem transfers}\label{sec:transfer}\running{Reconstruction and the gap}
+Let \(\E_S,\E_T\) be continuum Schwinger functionals satisfying the hypotheses needed for Osterwalder--Schrader reconstruction. Fix vacua, adjoints, time reflection \(\Theta\), and the convention for products at coincident sources. Suppose a unital complex-linear map \(\iota\), multiplicative on the specified smeared source algebra, sends the proposed local scalar fields into renormalized meson operators and commutes with adjoints, time shifts and reflection. Include products of their smeared fields in its domain.
+
+\subhead{Reconstruction criterion.}Suppose for every pair of positive-time source polynomials \(P,Q\), with the usual time-ordered test-function domains,
+\begin{equation}
+ \E_S\big((\Theta P)Q\big)
+   =\E_T\big((\Theta\iota P)\,\iota Q\big).
+ \label{eq:reconstruct}
+\end{equation}
+The map \([P]\mapsto[\iota P]\) gives a unitary between the corresponding cyclic Hilbert spaces and identifies their time-translation generators.
+
+\subhead{Proof.}Take \(P=Q\) in (\ref{eq:reconstruct}). The two norms and hence their null spaces agree under \(\iota\). The general identity gives equality of inner products. Quotient by null vectors and complete. The range is dense in the space generated from the second vacuum by the image of \(\iota\), so the isometry is onto that space. Time shifting \(P\) before taking its class intertwines \(e^{-tH_S}\) and \(e^{-tH_T}\). The spectral theorem identifies their generators and spectral projections on these spaces. Reconstruction also explains a one-sided construction. If only the second theory exists, its suitably renormalized composite products define an induced mesonic theory. Identifying that theory with a separately prescribed scalar regulator needs convergence of the latter to the same functions with reconstruction bounds.
+
+\subhead{Which low-energy states do the sources see?}Tensor a gapped theory with an independent free massless scalar and replace every measured field by \(X\otimes\one\). All their vacuum correlations remain identical. In the enlarged Hilbert space states with one arbitrarily soft spectator quantum have positive energies approaching zero. A global bound therefore requires coverage of the remaining low-energy states. This establishes why the word \emph{cyclic} matters in the criterion.
+
+\exercise{5}{A gap test in the reconstructed space}
+Set \(C_v(t)=\langle v,e^{-tH}v\rangle\) with \(H\ge0\), and \(D_s(v,t)=C_v(t)-C_v(t+s)\) for fixed \(s>0\). Suppose \(D_s(v,\ell)\le qD_s(v,0)\), \(0<q<1\), on a dense linear set of vectors for one fixed \(\ell>0\). What follows and where does it apply?
+\solution By boundedness the inequality extends by continuity. In the spectral representation it tests \((1-e^{-sE})(e^{-\ell E}-q)\), which is positive on \(0<E<-\ell^{-1}\log q\). A nonzero vector with spectral support there would violate the inequality. The projection of this interval is zero. Equation~(\ref{eq:reconstruct}) transfers the bound on the matched cyclic spaces. Applying it globally requires a dense linear set in the full physical Hilbert space.
+
+\clearpage
+\section{The five-flavour proposal}\label{sec:application}\running{Implications for the mesons}
+Take \(T=(u,c,d,s,b)\) in the proposed five-flavour classification. Under the diagonal vector flavour group the meson matrix transforms in \(\mathbf5\otimes\bar{\mathbf5}=\mathbf1\oplus\mathbf{24}\). Removing the singlet leaves the charge count of Exercise 1. Distinct masses break the flavour group; its representation can still organize source labels. To use it as an exact degeneracy one would have to construct the symmetric mass point and its symmetry action.
+
+\subhead{A second, conditional obstruction.}If both descriptions have the usual exact unbroken matter parity \(P_M=(-1)^{3(B-L)}\), a conventional slepton with \(B=0\) and \(L=\pm1\) is odd. A quark and an antiquark with their ordinary assignments make an even bilinear. For a parity eigenvector \(v=X(f)\Omega\ne0\) in a parity-invariant vacuum, \(\langle v,P_M v\rangle=\pm\|v\|^2\). A unitary preserving this particular symmetry and the vacuum cannot carry one such state to the other. Both candidates are even under fermion grading \((-1)^F\). A model with a different realization of the internal symmetry must specify its action on the mapped sources.
+
+\subhead{Relation to the constructions.}The massive Wilson QCD submission reports a six-flavour trajectory with distinct positive masses and calibrated bilinear insertions. Choosing five flavour entries in its outputs leaves the sixth sea determinant present. Establishing an independent five-flavour limit, and specifying a continuum theory with explicit sleptons, are additional tasks in a comparison of these particular theories. The chiral \(SU(5)\) submission concerns a \emph{gauge} group, while the \(\mathbf{24}\) here is a vector \emph{flavour} representation. For the interacting five-flavour theory there is no existence proof supplied by the cited construction. For the interacting slepton side the charge classification leaves the dynamics unspecified, so it supplies no continuum existence theorem either. Propositions 1 and 2 concern the two explicitly constructed free theories. Deciding the interacting field identification is a further problem.
+
+\subhead{Where a correspondence succeeds.}In two dimensions, Bauerschmidt and Webb proved that specified truncated sine-Gordon charge and gradient correlators at their coupling convention \(\beta=4\pi\) agree with chiral-density and current correlators of a free massive Dirac field for nonzero cosine coupling on the test-function domains of their Theorem 1.1. Seiberg's proposed four-dimensional infrared duality identifies a magnetic meson superfield \(M\) with \(Q\widetilde Q\) at a common infrared fixed point in the conformal window. With five flavours and three electric colours, the magnetic gauge group is \(SU(2)\), and \(M\) contains the vector-flavour singlet as well as the adjoint. The bottom scalar component of \(Q\widetilde Q\) is a product of squark scalars. A quark bilinear enters its auxiliary component together with the auxiliary fields. The scalar Dirac Wick density in Proposition 1 has a different operator definition. Ordinary electroweak quantum numbers and a slepton assignment require an additional dictionary.
+
+\exercise{6}{Can vector flavour alone make all 24 mesons odd?}
+Let a vector-flavour involution act by \(O\mapsto UOU^\dagger\), with \(k\) positive and \(5-k\) negative eigenvalues of \(U\), up to a common phase.
+\solution The odd entries are exactly the two off-diagonal blocks of sizes \(k(5-k)\) and \((5-k)k\). Subtracting the trace affects only the even subspace. At most \(12\) odd components occur, since the total is \(2k(5-k)\) and is maximal for \(k=2,3\). A proposal assigning the same odd parity to all 24 components requires a symmetry action outside this vector-flavour ansatz.
+
+\clearpage
+\section*{Conclusion}\addcontentsline{toc}{section}{Conclusion}\running{Conclusion and references}
+Both free QFTs have existence proofs, including the massless case. What is disproved is the specified all-scale local identification of their fields. In the massless example, one separated-point ratio rules out that dictionary at every resolution. With positive masses, a shared gap and identical exponential decay rates still allow a particle pole in one channel and a continuous threshold in the other. The difference survives removal of the regulator and every constant normalization of the two sources.
+
+An interacting meson field could still match an explicit scalar in an infrared theory. Such a result must specify the limit and the observables that coincide there. A theorem asserting equality at every scale has the stronger content of equation~(\ref{eq:reconstruct}), including the spectral consequences on the states those fields generate.
+
+\section*{References}\addcontentsline{toc}{section}{References}
+\subhead{Free fields and reconstruction.}
+\simplecite{https://arxiv.org/abs/1904.04051}{C. J. Fewster and K. Rejzner, \emph{Algebraic Quantum Field Theory: An Introduction}} (2019), develops the free scalar field and the distinction between an algebra of observables and its Hilbert-space representation.
+\simplecite{https://doi.org/10.1007/BF01645738}{K. Osterwalder and R. Schrader, \emph{Axioms for Euclidean Green's functions}} (1973), together with
+\simplecite{https://doi.org/10.1007/BF01608978}{\emph{Axioms for Euclidean Green's functions II}} (1975), gives the reconstruction framework and regularity hypotheses used in Section~\ref{sec:transfer}.
+
+\subhead{The scalar density.}
+\simplecite{https://arxiv.org/abs/1010.1145}{K. G. Chetyrkin and A. Maier, \emph{Massless correlators of vector, scalar and tensor currents in position space}} (2010), calculates the perturbative QCD counterparts of the free density correlator. Equations~(\ref{eq:short}) and (\ref{eq:spectrum}) here were derived for free fields and use a unit flavour-changing insertion, without a quark-mass factor in the source.
+
+\subhead{The five-flavour proposal and matter parity.}
+\simplecite{https://doi.org/10.1140/epjc/s10052-024-13368-3}{A. Rivero, \emph{An interpretation of scalars in SO(32)}} (2024), motivates the five-flavour scalar classification used in Section~\ref{sec:application}.
+\simplecite{https://arxiv.org/abs/hep-ph/9709356}{S. P. Martin, \emph{A Supersymmetry Primer}}, reviews the usual \(B-L\) assignment and the distinction between matter parity and the spin-dependent \(R\) parity.
+
+\subhead{Four-dimensional constructive inputs.}
+\simplecite{https://github.com/yang-mills-group/QCD}{Yang--Mills group, \emph{Massive QCD submission and assessment}} and
+\simplecite{https://github.com/yang-mills-group/submissions}{\emph{Submissions and review status}} (2026). The cited application uses the reported field content and mass-trajectory specifications. Both free-field propositions have independent Fock-space proofs given in this paper.
+
+\subhead{Examples of dual descriptions.}
+\simplecite{https://doi.org/10.4171/JEMS/1329}{R. Bauerschmidt and C. Webb, \emph{The Coleman correspondence at the free fermion point}}, establishes the two-dimensional observable correspondence specified in Section~\ref{sec:application}.
+\simplecite{https://arxiv.org/abs/hep-th/9411149}{N. Seiberg, \emph{Electric--magnetic duality in supersymmetric non-Abelian gauge theories}} (1994), gives the infrared meson dictionary in supersymmetric QCD.
+
+\subhead{Companion context.}\emph{From Dirac gauge theories to mesons and baryons}, \href{https://github.com/arivero/piongap/blob/main/papers/gauge-to-hadrons/teaching/paper.md}{A4 teaching edition, Section 13}, formulates the existence and matching problems for an autonomous hadronic theory. The present paper supplies the complete free-field counterexample, including its regulator-independent two-point test and its massive spectral version.
+\end{document}
