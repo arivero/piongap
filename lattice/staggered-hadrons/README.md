@@ -22,3 +22,18 @@ Run in this directory:
 ```sh
 OPENBLAS_NUM_THREADS=1 python3 certified_bands.py --heat --output /tmp/pion-bands.json
 ```
+
+## Fixed physical length and string radius
+
+At length eight the lattice spacing is $a=8/N$. The electric coefficient is $a/2$ and the hopping magnitude is $1/(2a)$. Below neutral excitation energy 7.4, the [integer Schur test](refinement_count.py) certifies counts of 3, 8, 12 and 21 at four through ten sites. The [full-sector calculation](fixed_radius.py) measures the worst squared projection for both endpoint orientations at radius caps three and four. At twelve sites a [variational lower bound](twelve_site_count.py), [two-stage Schur upper bound](twelve_site_schur.py) and [free-fermion comparison](free-comparison.md) establish exactly 27 neutral excitations. The [nested-subspace angles](twelve_site_angles.py) compare shorter and longer strings on that band. The [whole-band projection proof](twelve-site-frame.md) gives a lower bound above 0.18 for radius four. [Derivations and comparison](../../papers/hadron-coverage/paper.md#fixed-physical-radius-and-both-endpoint-orientations)
+
+From this directory, the independent count and the full-sector measurements can be reproduced with:
+
+~~~sh
+OPENBLAS_NUM_THREADS=2 python3 refinement_count.py --output /tmp/refinement-count.json
+OPENBLAS_NUM_THREADS=2 python3 fixed_radius.py --output /tmp/fixed-radius.json
+OPENBLAS_NUM_THREADS=2 python3 twelve_site_schur.py --output /tmp/twelve-site-schur.json
+OPENBLAS_NUM_THREADS=1 python3 free_comparison.py --output /tmp/free-comparison.json
+OPENBLAS_NUM_THREADS=2 python3 twelve_site_frame.py --output /tmp/twelve-site-frame.json
+OPENBLAS_NUM_THREADS=2 python3 twelve_site_angles.py --caps 160 185 210 230 250 --output /tmp/twelve-site-angles.json
+~~~
