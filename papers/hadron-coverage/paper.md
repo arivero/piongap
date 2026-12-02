@@ -1,12 +1,12 @@
 ---
 title: "Which states do hadronic operators miss?"
 subtitle: "A spectral coverage test in finite-volume lattice gauge theory"
-date: 2 December 2026
+date: 3 December 2026
 ---
 
 ## Abstract
 
-A spectrum extracted from interpolating fields can omit an entire low-energy sector. We give a finite-volume certificate combining three Euclidean correlation matrices with an independent bound on the unobserved part of the spectrum. In an open one-dimensional staggered $SU(3)$ gauge theory we ask how far the ends of a meson operator have to be separated to cover a specified band. On a ten-site chain of physical length eight, strings with at most three bonds provide 16 columns for 21 measured neutral levels. Five bonds suffice, with measured least squared projection 0.977710. Adding the adjoint strings at the shorter endpoints already gives 0.984338. On five fixed-length refinements independent sign and variational tests certify 3, 8, 12, 21 and 27 neutral excitations. At twelve sites the shorter forward sources miss at least seven independent dimensions. The longer forward strings have certified worst squared projection above 0.18, rising above 0.99 after a common physical time average. A corresponding extension of the baryon operators gives 0.933452. In a separate fixed-coupling series, a Schur-complement enclosure certifies 47 excitations below 7.4 at 24 sites. We exhibit the first unresolved count, a volume-dependent crossing between baryon and neutral levels, and a trace test sensitive to a state invisible in every trial correlator. These results identify a specific missing estimate for a hadronic comparison with four-dimensional massive QCD.
+A spectrum extracted from interpolating fields can omit an entire low-energy sector. We give a finite-volume certificate combining three Euclidean correlation matrices with an independent bound on the unobserved part of the spectrum. In an open one-dimensional staggered $SU(3)$ gauge theory we ask how far the ends of a meson operator have to be separated to cover a specified band. On a ten-site chain of physical length eight, strings with at most three bonds provide 16 columns for 21 measured neutral levels. Five bonds suffice, with measured least squared projection 0.977710. Adding the adjoint strings at the shorter endpoints already gives 0.984338. On five fixed-length refinements independent sign and variational tests certify 3, 8, 12, 21 and 27 neutral excitations. Using the interacting vacuum and two source moments, we determine the minimum physical radius for the two orientations on each mesh. The sharp common radius is $12/5$, with worst squared projection above 0.09 on all five. At twelve sites the minimum is two. The shorter forward sources miss at least seven independent dimensions there, and adding their adjoints gives a certified lower bound of 0.134. A common time average raises the bound above 0.99 on all five meshes. A corresponding extension of the baryon operators gives 0.933452. In a separate fixed-coupling series, a Schur-complement enclosure certifies 47 excitations below 7.4 at 24 sites. We exhibit the first unresolved count, a volume-dependent crossing between baryon and neutral levels, and a trace test sensitive to a state invisible in every trial correlator. These results identify a specific missing estimate for a hadronic comparison with four-dimensional massive QCD.
 
 ## 1. From an observed state to a lower bound
 
@@ -41,6 +41,39 @@ $$
 $$
 On the vacuum complement put $Q=I-P$. Spectral calculus gives $Q S Q\le e^{sE_*}Qe^{-sH}Q$, whose right-hand trace is $e^{sE_*}D(s)$. Consequently $\alpha\ge1-e^{sE_*}D(s)$. The estimate is useful if the missed heat trace is below $e^{-sE_*}$. Even a highly accurate vacuum correlator cannot supply the trace contribution of a sector on which all its matrix elements vanish. With sampled data, joint uncertainty in the trace and the subtractions matters, as does a lower bound for the smallest retained eigenvalue of $G$. [Detailed certificate and a number-conserving gauge Hamiltonian](https://github.com/arivero/piongap/blob/caf8316/spectral-matching.md)
 
+**A count and two moments of the same sources.** Suppose the band has
+independently established dimension $d>0$, and $b<E_*$ is a lower
+bound on the excitation energies. One may always take $b=0$.
+Choose a $d$-dimensional subspace $M$ of the trial span. If its
+largest Rayleigh quotient is $r<E_*$, then
+$$
+ \alpha\ \ge\ \frac{E_*-r}{E_*-b} . \tag{2}
+$$
+Indeed $H\ge bS+E_*(I-S)$ on the vacuum complement. Every unit
+$x\in M$ therefore has $\|Sx\|^2\ge(E_*-r)/(E_*-b)$. The map from
+$M$ to the band and its adjoint have the same least singular value
+because both spaces have dimension $d$. Projecting a band vector
+onto the larger trial span can only increase its squared projection.
+The two source moments $V^*V$ and $V^*HV$ suffice to check $r$.
+The independent count is essential for reversing the projection.
+
+There is also a test entirely at two Euclidean times. Let $\theta_d$
+be the $d$th largest generalized eigenvalue of $C(\ell)$ relative to
+$C(0)$ after removing null directions. On the vacuum complement,
+$e^{-\ell H}\le e^{-\ell E_*} I+(e^{-\ell b}-e^{-\ell E_*})S$.
+Compressing to the trial span and taking the $d$th eigenvalue gives
+$$
+ \alpha\ \ge\ \frac{\theta_d-e^{-\ell E_*}}
+                         {e^{-\ell b}-e^{-\ell E_*}} . \tag{3}
+$$
+The variational witness for (2) also gives $\theta_d\ge e^{-\ell r}$
+by Jensen's inequality in the spectral measure of each unit vector
+in $M$. A strict energy margin thus implies a positive two-time test
+at any fixed $\ell>0$. Both estimates are independent of the number
+of trial columns and the volume once their spectral inputs are fixed.
+The precision needed for a linear combination of noisy correlators
+still depends on its coefficients.
+
 ## 3. An open colour chain and its sources
 
 Take an even number $N$ of staggered sites, three colours, one species, open boundaries and zero exterior electric flux. Use $\mathrm{tr}(T^aT^b)=\delta^{ab}/2$, local charges $q_x^a=c_x^\dagger T^a c_x$, and impose the global singlet constraint. After axial gauge fixing the Hamiltonian is
@@ -54,9 +87,9 @@ The electric term keeps the actual intermediate colour Casimir on every cut. The
 For every even-to-odd pair use one directed bilinear with the straight colour transporter between the two sites. Subtract its vacuum component after applying it. If the longest allowed string has $2q-1$ bonds, the number of columns is
 $$
  \sum_{j=1}^q \big[N-(2j-1)\big]=q(N-q).
- \tag{2}
+ \tag{4}
 $$
-Each two-endpoint operator occurs once. If a sector has more states below $E_*$ than this number, a band vector orthogonal to all the columns exists by dimension. Conversely, having enough columns is compatible with linear dependence or with a very small least projection. We therefore compute the smallest eigenvalue directly when (2) permits coverage. The same test applies to a site-local baryon made by contracting three quarks with the colour tensor. Moving one or more quarks to another site with the specified colour transport enlarges that trial family.
+Each two-endpoint operator occurs once. If a sector has more states below $E_*$ than this number, a band vector orthogonal to all the columns exists by dimension. Conversely, having enough columns is compatible with linear dependence or with a very small least projection. We therefore compute the smallest eigenvalue directly when (4) permits coverage. The same test applies to a site-local baryon made by contracting three quarks with the colour tensor. Moving one or more quarks to another site with the specified colour transport enlarges that trial family.
 
 ## 4. How the required radius changes
 
@@ -69,7 +102,7 @@ Set the cell length $L=Na$, the fermion mass to $m=2$, the electric coefficient 
 | 10 | 12 | $B=0$ | 16 | 9 one-bond columns | 16 through three bonds | 0.996590 |
 | 10 | 8 | $B=1$ | 9 | 5 local baryons | 13 local and split baryons | 0.933452 |
 
-At $N=10,L=8$, going on to seven bonds gives 24 neutral columns and least squared projection 0.997374. At the same geometry the larger neutral band below 11 has 145 measured states. Even all possible strings in the family (2) supply only 25 columns. New operator types, including multihadron sources, become necessary as the window is raised. An independent small-box implementation constructs colour singlets in the full fermion Fock representation and compares both eigenvalues and trial Gram matrices. This checks an implementation error that a small residual computed in an erroneous reduced Hamiltonian could miss. [Neutral data](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/fixed-length-10.json) · [Baryon data](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/charged-range.json) · [Independent representation](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/independent-fock.json)
+At $N=10,L=8$, going on to seven bonds gives 24 neutral columns and least squared projection 0.997374. At the same geometry the larger neutral band below 11 has 145 measured states. Even all possible strings in the family (4) supply only 25 columns. New operator types, including multihadron sources, become necessary as the window is raised. An independent small-box implementation constructs colour singlets in the full fermion Fock representation and compares both eigenvalues and trial Gram matrices. This checks an implementation error that a small residual computed in an erroneous reduced Hamiltonian could miss. [Neutral data](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/fixed-length-10.json) · [Baryon data](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/charged-range.json) · [Independent representation](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/independent-fock.json)
 
 An independent failure occurs when the lightest sector changes. At $N=10,L=12$, scanning the mass gives two sign changes of $E_{B=1,0}-E_{B=0,1}$. Their respective numerical brackets are $[0.037109,0.037598]$ and $[0.534179,0.534669]$. A meson-only analysis misses the lightest of these two sector thresholds between the crossings. At length eight the scan finds the baryon above the neutral excitation throughout $0\le m\le2$. The sector eigenvalues are Lipschitz in $m$ by the min–max principle. The staggered mass defect ranges over $[0,3N]$ in the neutral sector and $[3,3N-3]$ at $B=1$. Thus $3N-3$ bounds the Lipschitz constant of the difference. Applied to the two endpoints of each adaptive length-eight interval, this leaves a smallest positive margin of 0.001186 at ten sites. The index identification here uses numerical eigenvalues. [Scan and bracket data](https://github.com/arivero/piongap/blob/caf8316/lattice/staggered-hadrons/results/crossings-10.json)
 
@@ -114,6 +147,51 @@ source normalization, so the accuracy needed to resolve their span
 matters for correlation data. The count alone could not have predicted
 their measured overlap. [Full-sector projections and singular values](https://github.com/arivero/piongap/blob/37ec27bf0149326b42290bd656fbf0027c356563/lattice/staggered-hadrons/results/fixed-radius.json)
 
+### The minimum physical radius for both string orientations
+
+For odd bond distances through $2q-1$, the two orientations provide
+at most $2q(N-q)$ independent columns by (4). On each mesh choose
+the first $q$ at which that number reaches the independently counted
+band dimension. Any smaller radius misses a band direction. To prove
+sufficiency at the candidate radius, we bound the two moments in (2)
+on a subspace with precisely as many directions as the band. The
+energy ceiling covers every linear combination in this subspace.
+The resulting projection bounds refer to the exact band and to the
+sources on the interacting vacuum.
+
+| Sites | Band dimension | Minimum radius | Source columns | Trial excitation upper bound | Worst squared projection lower bound |
+|---:|---:|:---:|---:|---:|---:|
+| 4  | 3  | $2$    | 6  | 5.400 | 0.582 |
+| 6  | 8  | $4/3$  | 10 | 6.808 | 0.169 |
+| 8  | 12 | $1$    | 14 | 6.230 | 0.323 |
+| 10 | 21 | $12/5$ | 32 | 7.042 | 0.094 |
+| 12 | 27 | $2$    | 40 | 6.845 | 0.134 |
+
+**The sharp common radius for these five meshes is $12/5$.** At ten
+sites every smaller radius allows at most eighteen bidirectional
+one-bond columns for 21 states. At twelve sites lowering the radius
+below two leaves at most 22 for 27. The first three meshes already
+cover their bands with the two orientations on single bonds. At the
+minimum radii of the last four meshes, the forward-only sources
+miss at least three, five, five and seven dimensions, respectively.
+The additional orientation recovers every dimension at those same
+endpoints.
+
+At twelve sites the forty raw columns include weak, nearly dependent directions.
+Only 27 independent combinations are needed. Their mixing matrix has
+certified norm below 38. The vacuum residual computed on its full
+one-hop exterior and interior is below $2.4\times10^{-6}$. The
+resulting error in the whole 27-column trial matrix is below 0.0015.
+Integer Gram and energy products, together with the free particle–hole
+floor and the independent count, give the last row of the table.
+Only the vacuum and its source images enter these moment bounds.
+At the common Euclidean time $\ell=0.1$, (3) gives a lower bound
+above 0.05 on every mesh. Integrating the exponential over the two
+energy intervals bounds their ratio from below by
+$e^{-\ell(E_*-b)}(E_*-r)/(E_*-b)$. The certified excitation floors
+have $b>2.9$, and every energy-moment lower bound in the table exceeds 0.09.
+[Vacuum, moment and arithmetic bounds](https://github.com/arivero/piongap/blob/main/lattice/staggered-hadrons/radius-moments.md) · [Recorded certificates](https://github.com/arivero/piongap/blob/main/lattice/staggered-hadrons/results/radius-moments.json)
+
 ### What physical time averaging can recover
 
 Consider the vacuum complement and average *every* trial column with
@@ -142,8 +220,10 @@ component has norm at most
 $\sqrt{\alpha^{-1}-1}\,g_r(E_+)/g_r(E_-)$. The minimum-norm lift
 gives the claimed bound. The ratio is at most
 $\exp[-r(E_+-E_-)/2]$. Thus time averaging can improve a family that
-already sees the band. Adding the missing endpoint orientation at
-ten sites changes whether that improvement is available at all. The
+already sees the band. At the common radius $12/5$, the variational witnesses give
+$E_+-E_-\ge7.4-7.042>0.35$ and $\alpha>0.09$ on all five meshes.
+The same physical average with $r=20$ (times ten to twenty) gives
+$\alpha_{20}\ge[1+(1/0.09-1)e^{-7}]^{-1}>0.99$ on each mesh. The
 same time profile can be evaluated for the centered stress trace in a
 selected four-dimensional pure-gauge Wilson vacuum. There it gives a
 small transfer quotient while suppressing the normalized weight in
@@ -319,7 +399,7 @@ $$
 $$
 This bound concerns the span after propagation. It assumes access to
 the propagated columns with their actual normalization. The same
-average preserves the dimension deficit at radius three.
+average preserves the dimension deficit of the forward sources at radius three. At twelve sites the distinct endpoints selected at radius three already occur at radius two. The lower bound of 0.134 for both orientations there also gives $\alpha_{10}>0.99$ on this twelve-site chain.
 
 ## 6. A trace that detects an exactly invisible level
 
@@ -331,4 +411,4 @@ The closed trace represents a cost as well as a source of information. In $M$ in
 
 The constructive six-flavour Wilson-QCD endpoint provides calibrated density fields, axial identities, a baryon field and a selected reconstruction on one specified sequence. It uses six distinct positive fitted quark masses. The data identify interpolators and transfer moments. To apply (1) one must control the residual and the least projection, or bound an invisible complement, along that same sequence at fixed physical scales and as the box grows. A positive fitted mass or a finite matrix of measured pion poles cannot supply either uniform estimate. The four-dimensional two-flavour isospin theory, a two-colour theory with diquark baryons, and a theory with an unbroken photon have different conserved sectors. A Coulomb photon alone places the full infinite-volume threshold at zero. A charged or flavour-resolved matter threshold is still a meaningful, different observable. [Massive-QCD endpoint](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Plata/Massive.lean) · [Normalized release fields](https://github.com/arivero/piongap/blob/caf8316/openai-wilson-interface.md)
 
-On the fixed-length trajectory, the state counts distinguish a geometrical restriction from a choice of interpolator. At ten sites both directions of the shorter string give a larger measured worst overlap than the longer forward string alone. At twelve sites the independent count again excludes the shorter forward family, and the longer forward family has a certified positive worst projection. A continuum statement would require a positive worst-projection bound under further refinement and volume growth. In four dimensions both the count or complement estimate and the physical operator overlaps must refer to the same reconstruction.
+On the five fixed-length meshes the first spatial radius allowed by the bidirectional source count already covers the band. The jump in the minimum radius between eight and ten sites occurs when the band outgrows the two orientations on single bonds. A continuum statement would require control on every sufficiently fine mesh. For increasing volumes, (2) also requires a variational energy margin relative to the spectral floors. If the highest band energy approaches the cutoff, this estimate can vanish even for exact trial states. The verified boxes all have length eight. In four dimensions both the count or complement estimate and the physical operator overlaps must refer to the same reconstruction.

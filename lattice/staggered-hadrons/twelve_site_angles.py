@@ -67,18 +67,21 @@ def combine(codes, values):
     return codes[starts], values
 
 
-def apply_string(n, x, y, vector):
+def apply_string(n, x, y, vector, grid=None):
     """Act in the full singlet representation, including every intermediate path."""
     if abs(x-y) == 1:
         codes, values = vector
         destinations, amplitudes = [], []
-        for src, dst, weight in edges(n, min(x,y), 1 if x < y else -1, codes):
+        scale = None if grid is None else 4*grid
+        for src, dst, weight in edges(n, min(x,y), 1 if x < y else -1, codes, scale):
+            if grid is not None:
+                weight = weight / grid
             destinations.append(dst)
             amplitudes.append(weight*values[src])
         return combine(destinations, amplitudes)
     z = (x+y)//2
-    ab = apply_string(n, x, z, apply_string(n, z, y, vector))
-    ba = apply_string(n, z, y, apply_string(n, x, z, vector))
+    ab = apply_string(n, x, z, apply_string(n, z, y, vector, grid), grid)
+    ba = apply_string(n, z, y, apply_string(n, x, z, vector, grid), grid)
     return combine((ab[0], ba[0]), (ab[1], -ba[1]))
 
 
