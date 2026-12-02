@@ -93,7 +93,7 @@ class Sector:
                             format="csr") + hopping * (left + left.T)
 
 
-def build_sector(sites, k):
+def build_sector(sites, k, hopping_weight=raising_weight):
     codes = patterns(sites, k)
     dim = len(codes)
     radix = k + 1
@@ -117,7 +117,7 @@ def build_sector(sites, k):
                 h0, h1 = divmod(key, radix)
                 before = (h0, h1, h2)
                 for c in range(3):
-                    strengths[entry, c] = raising_weight(x+1, before, first_digit, second_digit, c)
+                    strengths[entry, c] = hopping_weight(x+1, before, first_digit, second_digit, c)
             rows, cols, values = [], [], []
             for c in range(3):
                 weight = strengths[:, c][inverse]

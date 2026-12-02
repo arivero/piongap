@@ -1,0 +1,206 @@
+[
+  {
+    "sites": 4,
+    "length": 8,
+    "cutoff": 7.4,
+    "mass": 2,
+    "spacing": 2.0,
+    "neutral_dimension": 50,
+    "band_dimension_measured": 3,
+    "ground_energy": -0.10499827846389015,
+    "last_in_band": 5.376320801308609,
+    "first_above_band": 8.006049895923352,
+    "largest_residual": 2.722035943020283e-14,
+    "radii": [
+      {
+        "radius_cap": 3,
+        "largest_bond_distance": 1,
+        "forward": {
+          "columns": 3,
+          "rank": 3,
+          "smallest_raw_singular_value": 1.7226665304059374,
+          "largest_raw_singular_value": 1.7282861430200465,
+          "least_squared_projection": 0.9990166833271245
+        },
+        "both": {
+          "columns": 6,
+          "rank": 6,
+          "smallest_raw_singular_value": 9.050968452364565e-05,
+          "largest_raw_singular_value": 1.728288606196152,
+          "least_squared_projection": 0.9990717883278359
+        }
+      },
+      {
+        "radius_cap": 4,
+        "largest_bond_distance": 1,
+        "forward": {
+          "columns": 3,
+          "rank": 3,
+          "smallest_raw_singular_value": 1.7226665304059374,
+          "largest_raw_singular_value": 1.7282861430200465,
+          "least_squared_projection": 0.9990166833271245
+        },
+        "both": {
+          "columns": 6,
+          "rank": 6,
+          "smallest_raw_singular_value": 9.050968452364565e-05,
+          "largest_raw_singular_value": 1.728288606196152,
+          "least_squared_projection": 0.9990717883278359
+        }
+      }
+    ]
+  },
+  {
+    "sites": 6,
+    "length": 8,
+    "cutoff": 7.4,
+    "mass": 2,
+    "spacing": 1.3333333333333333,
+    "neutral_dimension": 980,
+    "band_dimension_measured": 8,
+    "ground_energy": -0.4255432174758554,
+    "last_in_band": 6.755222751956806,
+    "first_above_band": 8.472358922504327,
+    "largest_residual": 2.343709139346543e-13,
+    "radii": [
+      {
+        "radius_cap": 3,
+        "largest_bond_distance": 1,
+        "forward": {
+          "columns": 5,
+          "rank": 5,
+          "smallest_raw_singular_value": 1.704747685045255,
+          "largest_raw_singular_value": 1.7221892405390598,
+          "least_squared_projection": 0.0
+        },
+        "both": {
+          "columns": 10,
+          "rank": 10,
+          "smallest_raw_singular_value": 0.00031550309786971176,
+          "largest_raw_singular_value": 1.7222137222953957,
+          "least_squared_projection": 0.9963314500727666
+        }
+      },
+      {
+        "radius_cap": 4,
+        "largest_bond_distance": 3,
+        "forward": {
+          "columns": 8,
+          "rank": 8,
+          "smallest_raw_singular_value": 1.7007653774282565,
+          "largest_raw_singular_value": 1.7274990502466943,
+          "least_squared_projection": 0.9977507160204676
+        },
+        "both": {
+          "columns": 16,
+          "rank": 16,
+          "smallest_raw_singular_value": 0.00012525043402684713,
+          "largest_raw_singular_value": 1.7275042130630038,
+          "least_squared_projection": 0.9984890839128245
+        }
+      }
+    ]
+  },
+  {
+    "sites": 8,
+    "length": 8,
+    "cutoff": 7.4,
+    "mass": 2,
+    "spacing": 1.0,
+    "neutral_dimension": 24696,
+    "band_dimension_measured": 12,
+    "ground_energy": -1.093849569375769,
+    "last_in_band": 6.176768216178271,
+    "first_above_band": 7.453847419457759,
+    "largest_residual": 4.1303672508021527e-13,
+    "radii": [
+      {
+        "radius_cap": 3,
+        "largest_bond_distance": 3,
+        "forward": {
+          "columns": 12,
+          "rank": 12,
+          "smallest_raw_singular_value": 1.6706284749044524,
+          "largest_raw_singular_value": 1.7238117553474472,
+          "least_squared_projection": 0.9934625790613668
+        },
+        "both": {
+          "columns": 24,
+          "rank": 24,
+          "smallest_raw_singular_value": 0.00026254394476435346,
+          "largest_raw_singular_value": 1.7238278746382032,
+          "least_squared_projection": 0.9983834801961731
+        }
+      },
+      {
+        "radius_cap": 4,
+        "largest_bond_distance": 3,
+        "forward": {
+          "columns": 12,
+          "rank": 12,
+          "smallest_raw_singular_value": 1.6706284749044524,
+          "largest_raw_singular_value": 1.7238117553474472,
+          "least_squared_projection": 0.9934625790613668
+        },
+        "both": {
+          "columns": 24,
+          "rank": 24,
+          "smallest_raw_singular_value": 0.00026254394476435346,
+          "largest_raw_singular_value": 1.7238278746382032,
+          "least_squared_projection": 0.9983834801961731
+        }
+      }
+    ]
+  },
+  {
+    "sites": 10,
+    "length": 8,
+    "cutoff": 7.4,
+    "mass": 2,
+    "spacing": 0.8,
+    "neutral_dimension": 731808,
+    "band_dimension_measured": 21,
+    "ground_energy": -2.2203944314402446,
+    "last_in_band": 6.9589958019714615,
+    "first_above_band": 7.93889825844483,
+    "largest_residual": 6.827445643389306e-13,
+    "radii": [
+      {
+        "radius_cap": 3,
+        "largest_bond_distance": 3,
+        "forward": {
+          "columns": 16,
+          "rank": 16,
+          "smallest_raw_singular_value": 1.6348029387580878,
+          "largest_raw_singular_value": 1.7191961253298402,
+          "least_squared_projection": 0.0
+        },
+        "both": {
+          "columns": 32,
+          "rank": 32,
+          "smallest_raw_singular_value": 0.00043040125854049697,
+          "largest_raw_singular_value": 1.7192392301232156,
+          "least_squared_projection": 0.9843380358202262
+        }
+      },
+      {
+        "radius_cap": 4,
+        "largest_bond_distance": 5,
+        "forward": {
+          "columns": 21,
+          "rank": 21,
+          "smallest_raw_singular_value": 1.6312228685243133,
+          "largest_raw_singular_value": 1.7244865551496191,
+          "least_squared_projection": 0.9777100416161248
+        },
+        "both": {
+          "columns": 42,
+          "rank": 42,
+          "smallest_raw_singular_value": 0.00033498018001982215,
+          "largest_raw_singular_value": 1.7245018132159224,
+          "least_squared_projection": 0.9976510382304171
+        }
+      }
+    ]
+  }
+]

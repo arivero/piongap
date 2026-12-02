@@ -1,0 +1,23 @@
+{
+  "sites": 12,
+  "cell_length": 8,
+  "mass": 2,
+  "electric": "1/3",
+  "hopping": "3/4",
+  "sector": "B=0",
+  "excitation_cutoff": "37/5",
+  "diagonal_cap": "179/9",
+  "core_dimension": 24460,
+  "trial_dimension": 28,
+  "hamiltonian_grid": 65536,
+  "vector_grid": 65536,
+  "hamiltonian_rounding_radius": "11/32768",
+  "smallest_integer_gershgorin_margin": 1492239999521,
+  "lambda_27_upper": "185139/65536",
+  "vacuum_lower": "-219/50",
+  "vacuum_trial_upper": "-1093940378836697/281472023396352",
+  "neutral_excitation_count_bounds": [
+    27,
+    36
+  ]
+}
