@@ -1,0 +1,227 @@
+[
+  {
+    "nine_times_diagonal_cap": 160,
+    "core_dimension": 9382,
+    "band_dimension_in_core": 27,
+    "ground_energy": -3.88686193331481,
+    "last_in_band_above_ground": 6.920637581037976,
+    "first_above_band_above_ground": 7.716308335358731,
+    "vacuum_residual": 0.4795555863814749,
+    "max_excited_band_residual": 1.7586672002499675,
+    "first_excluded_mode_residual": 1.7655729319510516,
+    "angles": [
+      {
+        "radius": 3,
+        "both_orientations": false,
+        "columns": 20,
+        "rank": 20,
+        "smallest_raw_singular_value": 1.6000783707518655,
+        "least_squared_projection": 0.0
+      },
+      {
+        "radius": 3,
+        "both_orientations": true,
+        "columns": 40,
+        "rank": 40,
+        "smallest_raw_singular_value": 0.0038621888928092258,
+        "least_squared_projection": 0.9107656804951516
+      },
+      {
+        "radius": 4,
+        "both_orientations": false,
+        "columns": 27,
+        "rank": 27,
+        "smallest_raw_singular_value": 1.5943286820849396,
+        "least_squared_projection": 0.9294650178545897
+      },
+      {
+        "radius": 4,
+        "both_orientations": true,
+        "columns": 54,
+        "rank": 54,
+        "smallest_raw_singular_value": 0.0017589000454687365,
+        "least_squared_projection": 0.9649114017834272
+      }
+    ]
+  },
+  {
+    "nine_times_diagonal_cap": 185,
+    "core_dimension": 33675,
+    "band_dimension_in_core": 27,
+    "ground_energy": -3.886919315233091,
+    "last_in_band_above_ground": 6.7037318290125345,
+    "first_above_band_above_ground": 7.533491086985396,
+    "vacuum_residual": 0.4793800733526535,
+    "max_excited_band_residual": 1.620787980107061,
+    "first_excluded_mode_residual": 1.1897642016491174,
+    "angles": [
+      {
+        "radius": 3,
+        "both_orientations": false,
+        "columns": 20,
+        "rank": 20,
+        "smallest_raw_singular_value": 1.6002445499898255,
+        "least_squared_projection": 0.0
+      },
+      {
+        "radius": 3,
+        "both_orientations": true,
+        "columns": 40,
+        "rank": 40,
+        "smallest_raw_singular_value": 0.0038979202552012334,
+        "least_squared_projection": 0.907148496778321
+      },
+      {
+        "radius": 4,
+        "both_orientations": false,
+        "columns": 27,
+        "rank": 27,
+        "smallest_raw_singular_value": 1.5945034511892637,
+        "least_squared_projection": 0.9456315299739563
+      },
+      {
+        "radius": 4,
+        "both_orientations": true,
+        "columns": 54,
+        "rank": 54,
+        "smallest_raw_singular_value": 0.0018442103520261207,
+        "least_squared_projection": 0.9858932713320792
+      }
+    ]
+  },
+  {
+    "nine_times_diagonal_cap": 210,
+    "core_dimension": 96331,
+    "band_dimension_in_core": 27,
+    "ground_energy": -3.8972364292828416,
+    "last_in_band_above_ground": 6.697976786763227,
+    "first_above_band_above_ground": 7.485677429273643,
+    "vacuum_residual": 0.17581954805454444,
+    "max_excited_band_residual": 0.7922214040652806,
+    "first_excluded_mode_residual": 0.9008231662375488,
+    "angles": [
+      {
+        "radius": 3,
+        "both_orientations": false,
+        "columns": 20,
+        "rank": 20,
+        "smallest_raw_singular_value": 1.5964933694523624,
+        "least_squared_projection": 0.0
+      },
+      {
+        "radius": 3,
+        "both_orientations": true,
+        "columns": 40,
+        "rank": 40,
+        "smallest_raw_singular_value": 0.0016886635376274167,
+        "least_squared_projection": 0.9528540771464331
+      },
+      {
+        "radius": 4,
+        "both_orientations": false,
+        "columns": 27,
+        "rank": 27,
+        "smallest_raw_singular_value": 1.5911757641649669,
+        "least_squared_projection": 0.938997876885999
+      },
+      {
+        "radius": 4,
+        "both_orientations": true,
+        "columns": 54,
+        "rank": 54,
+        "smallest_raw_singular_value": 0.0008994971058965393,
+        "least_squared_projection": 0.9949698640659739
+      }
+    ]
+  },
+  {
+    "nine_times_diagonal_cap": 230,
+    "core_dimension": 209293,
+    "band_dimension_in_core": 27,
+    "ground_energy": -3.8973044837421287,
+    "last_in_band_above_ground": 6.66898288053569,
+    "first_above_band_above_ground": 7.44017732065141,
+    "vacuum_residual": 0.17127748794059472,
+    "max_excited_band_residual": 0.7634213691742904,
+    "first_excluded_mode_residual": 0.3998002276785087,
+    "angles": [
+      {
+        "radius": 3,
+        "both_orientations": false,
+        "columns": 20,
+        "rank": 20,
+        "smallest_raw_singular_value": 1.5964593547188475,
+        "least_squared_projection": 0.0
+      },
+      {
+        "radius": 3,
+        "both_orientations": true,
+        "columns": 40,
+        "rank": 40,
+        "smallest_raw_singular_value": 0.001829797602312269,
+        "least_squared_projection": 0.9459368955870812
+      },
+      {
+        "radius": 4,
+        "both_orientations": false,
+        "columns": 27,
+        "rank": 27,
+        "smallest_raw_singular_value": 1.591145862187554,
+        "least_squared_projection": 0.9355130036912827
+      },
+      {
+        "radius": 4,
+        "both_orientations": true,
+        "columns": 54,
+        "rank": 54,
+        "smallest_raw_singular_value": 0.0012057055168131397,
+        "least_squared_projection": 0.9968154540592601
+      }
+    ]
+  },
+  {
+    "nine_times_diagonal_cap": 250,
+    "core_dimension": 446117,
+    "band_dimension_in_core": 27,
+    "ground_energy": -3.898377922066749,
+    "last_in_band_above_ground": 6.666968604635088,
+    "first_above_band_above_ground": 7.439674085892094,
+    "vacuum_residual": 0.05361209148912598,
+    "max_excited_band_residual": 0.29690858892413524,
+    "first_excluded_mode_residual": 0.36544962552796717,
+    "angles": [
+      {
+        "radius": 3,
+        "both_orientations": false,
+        "columns": 20,
+        "rank": 20,
+        "smallest_raw_singular_value": 1.5959417689768611,
+        "least_squared_projection": 0.0
+      },
+      {
+        "radius": 3,
+        "both_orientations": true,
+        "columns": 40,
+        "rank": 40,
+        "smallest_raw_singular_value": 0.0008794973535306504,
+        "least_squared_projection": 0.9522703675976549
+      },
+      {
+        "radius": 4,
+        "both_orientations": false,
+        "columns": 27,
+        "rank": 27,
+        "smallest_raw_singular_value": 1.5906915684390273,
+        "least_squared_projection": 0.935059248720557
+      },
+      {
+        "radius": 4,
+        "both_orientations": true,
+        "columns": 54,
+        "rank": 54,
+        "smallest_raw_singular_value": 0.0006220262485686346,
+        "least_squared_projection": 0.9971320361990434
+      }
+    ]
+  }
+]

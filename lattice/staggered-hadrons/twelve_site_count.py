@@ -43,8 +43,8 @@ def core_patterns(cap=CORE_CAP):
     return codes, units
 
 
-def core():
-    codes, units = core_patterns()
+def core(cap=CORE_CAP):
+    codes, units = core_patterns(cap)
     index = {code: j for j, code in enumerate(codes)}
     rows, cols, values = [], [], []
     for j, code in enumerate(codes):

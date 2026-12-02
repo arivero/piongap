@@ -1,0 +1,13 @@
+{
+  "core_dimension": 446117,
+  "one_hop_exterior_size": 1117505,
+  "ritz_operator_residual_upper": 0.34,
+  "vacuum_residual_upper": 0.054,
+  "raw_source_column_error_upper": 0.000672,
+  "gram_defect_upper": 0.0001,
+  "raw_source_operator_norm_upper": 6,
+  "centered_source_min_singular_lower": 1.5,
+  "compressed_squared_overlap_lower": 0.9,
+  "neutral_excitation_count_from_independent_certificate": 27,
+  "least_squared_projection_lower": 0.18
+}

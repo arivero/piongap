@@ -1,0 +1,18 @@
+{
+  "sites": 12,
+  "cell_length": 8,
+  "cutoff": "37/5",
+  "neutral_excited_count": 27,
+  "absolute_comparison_shift": "225/64",
+  "vacuum_variational_upper": "-1093940378836697/281472023396352",
+  "diagonal_cap": "30",
+  "outer_core_size": 838262,
+  "one_hop_exterior_size": 1764229,
+  "far_exterior_floor": 12,
+  "core_size": 103,
+  "localized_exterior_size": 838159,
+  "exterior_gap_lower": 0.0625,
+  "comparison_iterations": 28,
+  "schur_last_negative_upper": -1.806047,
+  "schur_first_positive_lower": 0.018189
+}

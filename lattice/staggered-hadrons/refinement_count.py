@@ -110,13 +110,13 @@ def exterior_floor(c, shift):
     raise ArithmeticError("no positive comparison vector for the exterior was found")
 
 
-def solve(n):
-    h, diagonal, h_error = matrix(n)
-    e, e_error = vacuum(h, n, h_error)
-    center = int(round((e+CUTOFF)*GRID))
-    # Account for the exact threshold, the vacuum enclosure and replacing H by H_grid.
-    drift = abs(e+CUTOFF-F(center, GRID))+e_error+h_error
-    core = diagonal <= 9*GRID + GRID//9
+def schur_inertia(h, center, drift, core, shell):
+    """Count negative eigenvalues of H_grid-z uniformly over |z-center/GRID| <= drift.
+
+    core selects the Schur coordinates. shell selects the retained coordinates
+    within the exterior for proposing the solve. Every exterior row enters
+    the residual bound, including those outside shell.
+    """
     outside = ~core
     a = h[core][:, core].toarray()
     b = -h[outside][:, core]
@@ -126,8 +126,6 @@ def solve(n):
     gap, steps = exterior_floor(c, center)
     if drift >= gap:
         raise ArithmeticError("vacuum error exhausted the exterior gap")
-    # In the approximate solve only, truncate still further by diagonal energy.
-    shell = diagonal[outside] <= 36*GRID
     cshift = c-sparse.eye(c.shape[0],format="csr",dtype=np.int64)*center
     work = cshift[shell][:, shell].astype(float)/GRID
     bwork = b[shell]
@@ -177,14 +175,25 @@ def solve(n):
     count = sum(v<0 for v in high)
     undecided = sum(v<=0 for v in low)-count
     if undecided or not 0 < count < len(low):
-        raise ArithmeticError(f"N={n}: negative count {count}, unresolved {undecided}, "
+        raise ArithmeticError(f"negative count {count}, unresolved {undecided}, "
                               f"residual={float(rnorm):g}, gap={float(gap):g}")
-    return {"sites": n, "neutral_dimension": h.shape[0], "neutral_excited_count": count-1,
-            "vacuum_interval": [outward(e-e_error,False),outward(e+e_error,True)],
-            "core_size": len(a), "localized_exterior_size": int(shell.sum()),
+    return count, {"core_size": len(a), "localized_exterior_size": int(shell.sum()),
             "exterior_gap_lower": float(gap), "comparison_iterations": steps,
             "schur_last_negative_upper": outward(high[count-1],True),
             "schur_first_positive_lower": outward(low[count],False)}
+
+
+def solve(n):
+    h, diagonal, h_error = matrix(n)
+    e, e_error = vacuum(h, n, h_error)
+    center = int(round((e+CUTOFF)*GRID))
+    # Account for the exact threshold, the vacuum enclosure and replacing H by H_grid.
+    drift = abs(e+CUTOFF-F(center, GRID))+e_error+h_error
+    core = diagonal <= 9*GRID + GRID//9
+    shell = diagonal[~core] <= 36*GRID
+    count, detail = schur_inertia(h, center, drift, core, shell)
+    return {"sites": n, "neutral_dimension": h.shape[0], "neutral_excited_count": count-1,
+            "vacuum_interval": [outward(e-e_error, False), outward(e+e_error, True)], **detail}
 
 
 if __name__ == "__main__":

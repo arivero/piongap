@@ -1,0 +1,18 @@
+{
+  "sites": 12,
+  "cell_length": 8,
+  "sector": "B=0",
+  "excitation_cutoff": "37/5",
+  "vacuum_upper": "-4387355409834201/1125901432143872",
+  "absolute_switch": "438/125",
+  "free_floor_switch": "943/250",
+  "free_low_dimension": 37,
+  "first_colour_limit": 120,
+  "second_colour_limit": 240,
+  "third_colour_limit": 924,
+  "exact_colour_blocks": 225,
+  "entry_allowance": "1/1000000",
+  "positive_directions": 9,
+  "integer_diagonal_dominance_margin": 182950874750507054,
+  "neutral_excitation_count_upper": 27
+}
