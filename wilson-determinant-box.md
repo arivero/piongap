@@ -23,19 +23,27 @@ The line winds around the three-site spatial period. These are the nonzero third
 
 The numerical controls compare the free determinant and wall-summed charged correlator against independent Fourier formulas, check site gauge transformations and $\gamma_5$ Hermiticity, check both one-link action changes, and compare the hopping coefficients against direct sparse traces of $H^3,H^4$. [Controls](lattice/determinant-test/controls.py)
 
-## Balanced production prefixes at 21:55 UTC
+## Production results
 
-The table gives Kish counts under the quenched and two-flavour weights and the paired shift $m_c^{(2)}(2)-m_c^{(0)}(2)$. Parentheses give one jackknife standard error in the last digits.
+The two single-thread jobs ran from 20:25 to 23:45 UTC on 1 December 2026. Each row uses equal-length prefixes of its independent chains. The uncertainty on the paired change in the charged cosh reading is one block-jackknife standard error in the last digits.
 
-| $T$ | Proposal | Saved fields | Quenched ESS | Sea ESS | Paired shift |
-|---:|:---|---:|---:|---:|:---|
-| 6 | Pure gauge | 10,240 | 10,240 | 29 | $+0.0398(39)$ |
-| 6 | Hopping | 5,120 | 2,366 | 1,338 | $+0.0362(9)$ |
-| 8 | Pure gauge | 6,144 | 6,144 | 145 | $+0.0333(11)$ |
+| $T$ | Proposal | Chains | Saved fields | Quenched ESS | Sea ESS | $\Delta m_c(2)$ |
+|---:|:---|---:|---:|---:|---:|:---|
+| 6 | Pure gauge | 4 | 10,240 | 10,240 | 29 | +0.0397(39) |
+| 6 | Hopping | 4 | 11,264 | 5,149 | 2,962 | +0.0360(7) |
+| 8 | Pure gauge | 4 | 10,240 | 10,240 | 109 | +0.0364(24) |
+| 8 | Hopping | 8 | 8,192 | 2,670 | 1,342 | +0.0359(10) |
 
-At $T=6$, one pure-gauge configuration supplied 17.4% of the total sea weight. The hopping proposal reduced that maximum to 0.82%. It gives $m_c^{(0)}(2)=2.5527\pm0.0006$ and $m_c^{(2)}(2)=2.5889\pm0.0007$. In the same ensemble the sea shift in $C_g(1)/C_g(0)$ is $-0.027\pm0.016$. The glue readings across the three rows leave the sign of a common response unresolved.
+The hopping proposal gives the following normalized readings at the same target couplings. The last column is the sea shift in the connected spatial-plaquette ratio. Its error includes the covariance of the two targets on their shared configurations.
 
-At $t=2$ the direct quenched $m_\ell$ changes from $1.8464\pm0.0004$ at $T=6$ to $2.5268\pm0.0004$ at $T=8$. The corresponding $m_c$ readings are $2.5528\pm0.0003$ and $2.5531\pm0.0003$. A periodic single-energy term at $T=6$ has two equal contributions at the midpoint $t+1=3$, giving a downward shift of nearly $\log 2$ to the log slope at these energies. The measured extent effect on that slope is far larger than its sampling error. The finite-box charged response leaves the full spectral-completeness question open.
+| $T$ | Quenched $m_c(2)$ | Sea $m_c(2)$ | $\Delta[C_g(1)/C_g(0)]$ |
+|---:|:---|:---|:---|
+| 6 | $2.5526 \pm 0.0005$ | $2.5886 \pm 0.0005$ | $-0.0106 \pm 0.0093$ |
+| 8 | $2.5527 \pm 0.0006$ | $2.5886 \pm 0.0008$ | $-0.0020 \pm 0.0109$ |
+
+The largest single sea weight accounts for 17.39% and 5.02% of its pure-gauge total at $T=6,8$, respectively. Under the hopping proposal these shares are 0.37% and 1.17%. The largest estimated within-chain autocorrelation variance factor among the six reported diagnostics is 1.40 at the eight-sweep sampling interval. With block sizes 16 and 64, the paired hopping-proposal standard errors for the charged shift are 0.00069–0.00069 at $T=6$ and 0.00089–0.00095 at $T=8$.
+
+At $t=2$ the direct quenched log slope changes from $1.8464 \pm 0.0004$ at $T=6$ to $2.5269 \pm 0.0003$ at $T=8$. The corresponding cosh readings are $2.5528 \pm 0.0003$ and $2.5531 \pm 0.0002$. A periodic single-energy term at $T=6$ has two equal contributions at the midpoint $t+1=3$, giving a downward shift of nearly $\log 2$ to the log slope at these energies. The measured extent effect on that slope exceeds its sampling error. The charged and glue observations probe specific channels of this spatial box. The low-energy complement and the thermodynamic and continuum limits remain open.
 
 ## Reproduction
 
