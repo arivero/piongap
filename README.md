@@ -12,6 +12,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **Which states do hadronic operators miss?** compares hadron operators against independently counted bands. For both meson-string orientations the sharp common physical radius is $12/5$ across five meshes at length eight. It covers the entire neutral band below 7.4 with certified worst squared projection above 0.09. At twelve sites the forward sources miss at least seven of the 27 dimensions. Adding their adjoints at the same endpoints gives a certified lower bound of 0.134. [Manuscript](papers/hadron-coverage/paper.md) · [PDF](papers/hadron-coverage/paper.pdf)
 
+**A one-link meson band at every volume** proves that one forward string per bond covers the entire neutral band below 7.4 for sufficiently weak hopping at mass two and unit electric coefficient. The worst squared overlap is at least $1-Ct^2$ uniformly in the length of the open chain. A two-quark insertion on the same link cancels the leading leakage, and the lightest meson energy shifts by $t^2/8$ at second order. [Manuscript](papers/one-link-meson-band/paper.md) · [PDF](papers/one-link-meson-band/paper.pdf)
+
 **From hadrons to nuclei and electrons** takes the next step to a quantum mechanics of coupled nuclear channels. A specified rest-frame Hamiltonian with relativistic kinetic energies and bounded interactions has a self-adjoint realization. The alpha channel can already open at the parent’s rest energy; predicting its lifetime requires a transition amplitude. [Particle action and continuum proof](nuclear-mechanics.md) · [PDF](papers/nuclear-mechanics.pdf) · [Lean results](lean/NuclearDynamics.lean)
 
 ## What has already been constructed
