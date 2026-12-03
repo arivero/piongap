@@ -6,7 +6,7 @@ date: 3 December 2026
 
 ## Abstract
 
-In the open one-flavour staggered $SU(3)$ chain, reversing a one-link meson source on the interacting vacuum removes the middle endpoints of two virtual pairs. After subtracting neighbouring forward sources, each interior bond creates a different three-link meson at order $t^2$ in the hopping $t$. Its integrated strength is $3(t/\Delta)^4+O(t^6)$, where $\Delta$ is the energy of a static one-link meson. In a range of electric coefficients the forward and reverse fields on individual bonds cover the entire neutral band below the stated cutoff, with worst squared projection at least $1-Ct^2$ uniformly in chain length. At the six-site physical mesh and hopping $3/8$ the three corrected reverse sources have certified worst squared projection above 0.986 onto the upper triplet. Together with the five forward sources they give a lower bound of 0.995 on all eight low neutral states. The eight-state count persists along the entire six-site hopping interval from zero to $3/8$.
+In the open one-flavour staggered $SU(3)$ chain, reversing a one-link meson source on the interacting vacuum removes the middle endpoints of two virtual pairs. After subtracting neighbouring forward sources, each interior bond creates a different three-link meson at order $t^2$ in the hopping $t$. Its integrated strength is $3(t/\Delta)^4+O(t^6)$, where $\Delta$ is the energy of a static one-link meson. In a range of electric coefficients the forward and reverse fields on individual bonds cover the entire neutral band below the stated cutoff, with worst squared projection at least $1-Ct^2$ uniformly in chain length. On the six-site physical mesh, these three corrected reverse sources have worst squared projection above 0.986 onto the upper triplet at every hopping $0<|t|\le3/8$. Together with the five forward sources they give a lower bound of 0.995 on all eight low neutral states throughout this interval. Each corrected equal-time intensity stays between 0.923 and 1.001 times its leading prediction. At zero hopping the rescaled sources converge to the static three-link basis.
 
 ## 1. The source and its spectral window
 
@@ -94,7 +94,7 @@ $$
 $$
 All fifty counts are nine, including the vacuum. To check a count the verifier rounds the Hamiltonian on the $2^{-20}$ grid, retains the static diagonal through $9.1$, and uses an integer residual and a lower spectral bound on the complementary block to certify the Schur inertia. Odd-site parity puts the hopping into the negative-sign convention of the existing verifier. Each row or column has at most 30 off-diagonal entries. The operator allowance $62/2^{20}$ includes both the preliminary square-root rounding of the links and the final Hamiltonian grid. [Schur identity and integer residual verifier](https://github.com/arivero/piongap/blob/97d93c4/lattice/staggered-hadrons/refinement_count.py)
 
-Every $t$ in the interval is within $1/128$ of one node. Weyl's inequality bounds the motion of each ordered absolute eigenvalue by $15/128$. It follows that eight neutral excitations remain below $s$ throughout, with clearance greater than $1/25$ on both sides of the vacuum-subtracted cutoff. In this fixed box the spectral projection and vacuum projection are real analytic through the whole interval. The Gram determinant of the eight columns projected into the band is real analytic after removing the factor $t^2$ from each corrected reverse column. Its value at zero is nonzero by Section 2. Thus the original one-link fields cover this eight-state band along the interval except possibly at finitely many isolated nonzero hoppings. Which, if any, intermediate zeros occur remains undecided by this determinant argument.
+Every $t$ in the interval is within $1/128$ of one node. Weyl's inequality bounds the motion of each ordered absolute eigenvalue by $15/128$. It follows that eight neutral excitations remain below $s$ throughout, with clearance greater than $1/25$ on both sides of the vacuum-subtracted cutoff. Section 5 establishes source coverage throughout this finite-box hopping interval.
 
 **The endpoint overlaps.** At $t=3/8$ the three upper excitations have measured energies between 6.725891 and 6.755223. Their measured worst squared projection onto the three $L_i$ columns is 0.98701275. The whole eight-state band gives 0.99559190 for the three corrected plus five forward columns. The three equal-time strengths divided by $3(t/\Delta)^4$ are 0.940086, 0.924159 and 0.940086. At $t=1/32$ these ratios are 0.999547, 0.999424 and 0.999547. This probes an absolute correlator normalization in addition to the nearly unit principal overlaps.
 
@@ -106,8 +106,51 @@ $$
 $$
 The resulting squared projections exceed **0.986 for the triplet** and **0.995 for all eight excitations**. The squared column norms enclose each physical intensity in units of $3(t/\Delta)^4$ strictly between 0.9240 and 0.9403. These bounds use every state of the six-site neutral representation. The neighbourhood in (3) is uniform in volume at this same electric coefficient. Its reach in larger boxes at $t=3/8$ is open.
 
-From the repository root, the following command reproduces both tests.
+## 5. Source coverage at every six-site hopping
+
+At $0<|t|\le3/8$ the three $L_i(t)$ have worst squared projection greater than **0.986** onto the upper triplet. Those columns together with the five forward sources have worst squared projection greater than **0.995** onto all eight excited states below $37/5$. The absolute equal-time test gives, for every interior bond,
+$$
+ 0.923<\frac{\|Q_t L_i(t)\Omega(t)\|^2}{3(t/\Delta)^4}<1.001.       \tag{4}
+$$
+At $t=0$ the two angles extend to unit squared projection for the rescaled columns $-\Delta^2 Q_t L_i(t)\Omega(t)/t^2$. The ratio in (4) extends to one. The unscaled reverse fields annihilate the sea there. These constants cover the full coupling interval in the 980-dimensional six-site neutral space. [Continuous-interval verifier](https://github.com/arivero/piongap/blob/main/papers/reverse-link-meson/verify_path.py)
+
+**Two spectral gaps.** On the same $j/64$ mesh as Section 4, let $w=15/128$. Four independent Schur inertia tests at $5.05-w$, $6.15+w$, $6.8-w$ and $7.9+w$ give counts of 6, 6, 9 and 9, respectively. All counts include the vacuum. Moving to the nearest coupling costs at most $w$ in each absolute eigenvalue. Consequently $(5.05,6.15)$ and $(6.8,7.9)$ are free of spectrum at every coupling. A circle about zero of radius $5.6$ encloses the vacuum and five lighter mesons. A circle of radius $7.35$ encloses the vacuum and all eight mesons. The free floor from Section 4 places all negative energies above $-0.528$. Write $P_6$ and $P_9$ for the resulting cumulative projections. The upper triplet is $P_9-P_6$ and the whole excited band is $P_9-P_0$.
+
+**Analytic dependence of the measured matrices.** Write $P_0(z)$ for the analytic continuation of the vacuum projection in the hopping variable and $v=\Omega$ for the static sea. Form eight columns
+$$
+ Y_j(z)=(I-P_0(z))A_j(z)P_0(z)v,
+ \qquad A_j(z)\in\{F_1,\ldots,F_5,-\Delta^2L_2(z)/z^2,
+                           -\Delta^2L_3(z)/z^2,-\Delta^2L_4(z)/z^2\} .
+$$
+The last three columns have removable singularities by Section 2. Denote their matrix by $Y_3$ and the full matrix by $Y_8$. On the real axis their common extra scalar, relative to using the normalized vacuum, has squared magnitude $p(t)=\langle v,P_0(t)v\rangle$. Indeed $p(t)>0$ from the sea's energy zero, the vacuum floor $-135/256$ and the positive lower bound on the next energy. For $n=8,3$ set $S_8=P_9-P_0$, $S_3=P_9-P_6$, $q_8=0.995$ and $q_3=0.986$. Consider the two angle matrices and the two intensity matrices
+$$
+\begin{aligned}
+ C_n(z)&=Y_n(\bar z)^*(S_n(z)-q_n I)Y_n(z),\\
+ D(z)&=\operatorname{diag}\big(Y_3(\bar z)^*Y_3(z)\big),\\
+ U_-(z)&=D(z)-3(0.923)p(z) I,\qquad
+ U_+(z)=3(1.001)p(z) I-D(z).
+\end{aligned}
+$$
+Here $\operatorname{diag}$ retains the diagonal and sets the other entries to zero. On the real axis positivity of $C_n$ proves the desired angle because the trial space and target have equal dimension. Positivity of $U_-$ and $U_+$ proves (4). All four matrices are holomorphic locally in $z$ and even in the real hopping by odd-site parity.
+
+Around each real coupling the two spectral circles have clearance at least $0.55$. For $|z-t|\le1/32$, the Hamiltonian changes in norm by at most $15/32$. The contour resolvent estimate bounds $\|P_6(z)\|$ and $\|P_9(z)\|$ by their respective radii divided by $0.55-15/32$. For the vacuum alone a circle of radius $1.5$ about the real ground energy gives $\|P_0(z)\|<3$ on the larger disk $|z-t|\le1/16$. The three-link column bound at complex $z$ uses the double zero explicitly. On $|z|\le1/16$, the holomorphic vector $(I-P_0)F_i^*P_0v$ has norm at most 36, so division by $z^2$ gives norm at most $36\cdot256$ by the maximum principle. For $|z|\ge1/16$ the same bound follows directly. Each forward column has norm at most 36. Each rescaled reverse column has norm at most $36(256\Delta^2+2.8)$. These inequalities bound the norm of every one of $C_8,C_3,U_-,U_+$ by $3\cdot10^{13}$ on each disk of radius $1/32$.
+
+**Uniform interpolation.** Cover $[0,3/8]$ by intervals of length at most $1/64$. The first is centred at zero and extends slightly into negative hopping, where parity gives the same matrices. On each interval of length $h$ use the same 21 rational nodes $u_j$ scaled from $[0,1]$. The verifier lists their numerators on denominator 4096. Let $\ell_j$ denote their Lagrange basis. Their Lebesgue constant $\sup_u\sum_j|\ell_j(u)|$ is less than 3. The supremum of $|\prod_j(u-u_j)|$ is below $9.61\cdot10^{-13}$. Both are certified by writing the absolute products in Bernstein form between successive nodes. Each absolute linear factor has a fixed sign there. The Bernstein coefficients bound the polynomial throughout the subinterval by convexity. Cauchy's derivative estimate followed by the real interpolation remainder, applied to each Hermitian quadratic form, gives a matrix error below
+$$
+      3\cdot10^{13}(32h)^{21}\,(9.61\cdot10^{-13})<0.000014.
+$$
+
+At the 491 distinct rational node magnitudes, integer residuals and rational Gram tests enclose the four physical matrices in operator norm to $0.0001$. The root grid is $2^{-49}$ and the nine eigenvector witnesses use $2^{-50}$. Their Gram defect is below $10^{-10}$. Each grouped witness centre is more than one from its complementary spectrum. For a witness matrix $X$ and projection $P$ of the same rank, the error in using $XX^*$ is at most the Gram defect plus $\|(I-P)X\|/\sigma_{\min}(X)$. The individual physical residuals bound the numerator in Frobenius norm. The vacuum uses its separate distance greater than three. The script propagates the resulting projector error through both occurrences of $P_0$ in $Y$ and includes the factor $\Delta^2/t^2$ before bounding the error of the compressed matrices. The resulting source witnesses are rounded onto $2^{-32}$ and have operator norm below two. At zero the calculation uses the exact static limit.
+
+For each of the four matrices, both rounded endpoint values of every panel exceed $0.0014 I$. At each rational node its rounded matrix differs in norm by less than $0.00012$ from the affine interpolation of those endpoint values. Exact rational positive pivots verify both inequalities. Lagrange interpolation reproduces the affine function, whose lower bound is the endpoint floor. Thus each exact real matrix on the whole panel exceeds
+$$
+ [0.0014-3(0.00012+0.0001)-0.000014]I=0.000726 I.
+$$
+In particular there is no intermediate loss of source rank. The absolute strength comparison also quantifies the suppression that remains when the normalized angle is close to one.
+
+From the repository root, the following commands reproduce the endpoint and continuous-interval tests.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 python3 papers/reverse-link-meson/verify.py
+OPENBLAS_NUM_THREADS=1 python3 papers/reverse-link-meson/verify_path.py
 ```
