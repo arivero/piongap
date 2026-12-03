@@ -3,13 +3,15 @@ NOTES = nuclear-mechanics staggered-hadron-coverage wilson-determinant-box glue-
 PDFS = $(NOTES:%=papers/%.pdf)
 TEACHING = papers/gauge-to-hadrons/teaching
 .PHONY: papers
-papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
+papers: $(PDFS) papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/reverse-link-meson/paper.pdf: papers/reverse-link-meson/paper.md
 	cd papers/reverse-link-meson && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/heavy-meson-spectral-measure/paper.pdf: papers/heavy-meson-spectral-measure/paper.md
 	cd papers/heavy-meson-spectral-measure && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
+papers/heavy-meson-band-count/paper.pdf: papers/heavy-meson-band-count/paper.md
+	cd papers/heavy-meson-band-count && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/field-matching-counterexample/paper.pdf: papers/field-matching-counterexample/paper.tex
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd papers/field-matching-counterexample && \
