@@ -14,6 +14,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **A one-link meson band at every volume** proves that one forward string per bond covers the entire neutral band below 7.4 for sufficiently weak hopping at mass two and unit electric coefficient. The worst squared overlap is at least $1-Ct^2$ uniformly in the length of the open chain. A two-quark insertion on the same link cancels the leading leakage, and the lightest meson energy shifts by $t^2/8$ at second order. [Manuscript](papers/one-link-meson-band/paper.md) · [PDF](papers/one-link-meson-band/paper.pdf)
 
+**How a reverse one-link source creates a three-link meson** derives the order-$t^2$ amplitude from two virtual pairs and proves uniform coverage of the one- and three-link band at weak hopping. The six-site band count persists up to physical hopping $3/8$, where the corrected sources have certified worst squared projection above 0.995 on all eight excitations. [Manuscript](papers/reverse-link-meson/paper.md) · [PDF](papers/reverse-link-meson/paper.pdf) · [Verifier](papers/reverse-link-meson/verify.py)
+
 **From hadrons to nuclei and electrons** takes the next step to a quantum mechanics of coupled nuclear channels. A specified rest-frame Hamiltonian with relativistic kinetic energies and bounded interactions has a self-adjoint realization. The alpha channel can already open at the parent’s rest energy; predicting its lifetime requires a transition amplitude. [Particle action and continuum proof](nuclear-mechanics.md) · [PDF](papers/nuclear-mechanics.pdf) · [Lean results](lean/NuclearDynamics.lean)
 
 ## What has already been constructed
