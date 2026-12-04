@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="490" viewBox="0 0 780 490" role="img" aria-labelledby="title description">
+<title id="title">Neutral spectrum: certified bounds by box length</title><desc id="description">Blue intervals are certified bounds at mass two. Orange downward markers are upper bounds only at mass one quarter. Green markers show the exact massless charge excitation pi/L, not necessarily the first positive level.</desc>
+<rect x="0" y="0" width="780" height="490" fill="#ffffff" rx="12"/>
+<text x="37" y="39" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#152b44" font-weight="650">Neutral spectrum: certified bounds by box length</text>
+<text x="37" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#496076">Open SU(3) continuum box · one flavour · g = 1</text>
+<line x1="92" y1="388" x2="727" y2="388" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="393" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">0</text>
+<line x1="92" y1="346.42857142857144" x2="727" y2="346.42857142857144" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="351.42857142857144" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">1</text>
+<line x1="92" y1="304.8571428571429" x2="727" y2="304.8571428571429" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="309.8571428571429" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">2</text>
+<line x1="92" y1="263.2857142857143" x2="727" y2="263.2857142857143" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="268.2857142857143" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">3</text>
+<line x1="92" y1="221.71428571428572" x2="727" y2="221.71428571428572" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="226.71428571428572" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">4</text>
+<line x1="92" y1="180.14285714285714" x2="727" y2="180.14285714285714" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="185.14285714285714" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">5</text>
+<line x1="92" y1="138.57142857142858" x2="727" y2="138.57142857142858" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="143.57142857142858" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">6</text>
+<line x1="92" y1="97" x2="727" y2="97" stroke="#dbe4f0" stroke-width="1"/>
+<text x="80" y="102" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="end">7</text>
+<text x="92" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">4</text>
+<text x="197.83333333333331" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">5</text>
+<text x="303.66666666666663" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">6</text>
+<text x="409.5" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">7</text>
+<text x="515.3333333333333" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">8</text>
+<text x="621.1666666666667" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">9</text>
+<text x="727" y="411" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#496076" text-anchor="middle">10</text>
+<line x1="92" y1="97" x2="92" y2="388" stroke="#152b44" stroke-width="1"/>
+<line x1="92" y1="388" x2="727" y2="388" stroke="#152b44" stroke-width="1"/>
+<text x="412" y="434" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#152b44" text-anchor="middle">Box length L</text>
+<text x="32" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#152b44" text-anchor="middle" transform="rotate(-90 32 245)">Energy above the vacuum</text>
+<line x1="84" y1="294.54742857142855" x2="84" y2="197.5197142857143" stroke="#1754a2" stroke-width="3"/>
+<line x1="78" y1="294.54742857142855" x2="90" y2="294.54742857142855" stroke="#1754a2" stroke-width="2"/>
+<line x1="78" y1="197.5197142857143" x2="90" y2="197.5197142857143" stroke="#1754a2" stroke-width="2"/>
+<line x1="189.83333333333331" y1="311.3422857142857" x2="189.83333333333331" y2="195.85685714285717" stroke="#1754a2" stroke-width="3"/>
+<line x1="183.83333333333331" y1="311.3422857142857" x2="195.83333333333331" y2="311.3422857142857" stroke="#1754a2" stroke-width="2"/>
+<line x1="183.83333333333331" y1="195.85685714285717" x2="195.83333333333331" y2="195.85685714285717" stroke="#1754a2" stroke-width="2"/>
+<line x1="295.66666666666663" y1="327.0562857142857" x2="295.66666666666663" y2="193.86142857142858" stroke="#1754a2" stroke-width="3"/>
+<line x1="289.66666666666663" y1="327.0562857142857" x2="301.66666666666663" y2="327.0562857142857" stroke="#1754a2" stroke-width="2"/>
+<line x1="289.66666666666663" y1="193.86142857142858" x2="301.66666666666663" y2="193.86142857142858" stroke="#1754a2" stroke-width="2"/>
+<line x1="401.5" y1="342.1882857142857" x2="401.5" y2="191.45028571428574" stroke="#1754a2" stroke-width="3"/>
+<line x1="395.5" y1="342.1882857142857" x2="407.5" y2="342.1882857142857" stroke="#1754a2" stroke-width="2"/>
+<line x1="395.5" y1="191.45028571428574" x2="407.5" y2="191.45028571428574" stroke="#1754a2" stroke-width="2"/>
+<line x1="507.33333333333326" y1="363.6807142857143" x2="507.33333333333326" y2="115.08357142857142" stroke="#1754a2" stroke-width="3"/>
+<line x1="501.33333333333326" y1="363.6807142857143" x2="513.3333333333333" y2="363.6807142857143" stroke="#1754a2" stroke-width="2"/>
+<line x1="501.33333333333326" y1="115.08357142857142" x2="513.3333333333333" y2="115.08357142857142" stroke="#1754a2" stroke-width="2"/>
+<line x1="613.1666666666667" y1="365.67614285714285" x2="613.1666666666667" y2="188.20771428571427" stroke="#1754a2" stroke-width="3"/>
+<line x1="607.1666666666667" y1="365.67614285714285" x2="619.1666666666667" y2="365.67614285714285" stroke="#1754a2" stroke-width="2"/>
+<line x1="607.1666666666667" y1="188.20771428571427" x2="619.1666666666667" y2="188.20771428571427" stroke="#1754a2" stroke-width="2"/>
+<line x1="719" y1="381.18228571428574" x2="719" y2="182.67871428571428" stroke="#1754a2" stroke-width="3"/>
+<line x1="713" y1="381.18228571428574" x2="725" y2="381.18228571428574" stroke="#1754a2" stroke-width="2"/>
+<line x1="713" y1="182.67871428571428" x2="725" y2="182.67871428571428" stroke="#1754a2" stroke-width="2"/>
+<line x1="94" y1="302.2797142857143" x2="106" y2="302.2797142857143" stroke="#a84409" stroke-width="2"/>
+<line x1="100" y1="302.2797142857143" x2="100" y2="316.2797142857143" stroke="#a84409" stroke-width="2"/>
+<path d="M96 312.2797142857143 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="199.83333333333331" y1="281.1614285714286" x2="211.83333333333331" y2="281.1614285714286" stroke="#a84409" stroke-width="2"/>
+<line x1="205.83333333333331" y1="281.1614285714286" x2="205.83333333333331" y2="295.1614285714286" stroke="#a84409" stroke-width="2"/>
+<path d="M201.83333333333331 291.1614285714286 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="305.66666666666663" y1="261.78914285714285" x2="317.66666666666663" y2="261.78914285714285" stroke="#a84409" stroke-width="2"/>
+<line x1="311.66666666666663" y1="261.78914285714285" x2="311.66666666666663" y2="275.78914285714285" stroke="#a84409" stroke-width="2"/>
+<path d="M307.66666666666663 271.78914285714285 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="411.5" y1="243.45614285714285" x2="423.5" y2="243.45614285714285" stroke="#a84409" stroke-width="2"/>
+<line x1="417.5" y1="243.45614285714285" x2="417.5" y2="257.4561428571428" stroke="#a84409" stroke-width="2"/>
+<path d="M413.5 253.45614285714285 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="517.3333333333333" y1="223.62657142857142" x2="529.3333333333333" y2="223.62657142857142" stroke="#a84409" stroke-width="2"/>
+<line x1="523.3333333333333" y1="223.62657142857142" x2="523.3333333333333" y2="237.62657142857142" stroke="#a84409" stroke-width="2"/>
+<path d="M519.3333333333333 233.62657142857142 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="623.1666666666667" y1="206.08342857142856" x2="635.1666666666667" y2="206.08342857142856" stroke="#a84409" stroke-width="2"/>
+<line x1="629.1666666666667" y1="206.08342857142856" x2="629.1666666666667" y2="220.08342857142856" stroke="#a84409" stroke-width="2"/>
+<path d="M625.1666666666667 216.08342857142856 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<line x1="729" y1="186.37857142857143" x2="741" y2="186.37857142857143" stroke="#a84409" stroke-width="2"/>
+<line x1="735" y1="186.37857142857143" x2="735" y2="200.37857142857143" stroke="#a84409" stroke-width="2"/>
+<path d="M731 196.37857142857143 l4 5 4 -5" fill="none" stroke="#a84409" stroke-width="2"/>
+<polyline points="92,355.3498763501918 197.83333333333331,361.87990108015345 303.66666666666663,366.23325090012787 409.5,369.34278648582386 515.3333333333333,371.6749381750959 621.1666666666667,373.48883393341856 727,374.9399505400767" fill="none" stroke="#13664b" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="92" cy="355.3498763501918" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="197.83333333333331" cy="361.87990108015345" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="303.66666666666663" cy="366.23325090012787" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="409.5" cy="369.34278648582386" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="515.3333333333333" cy="371.6749381750959" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="621.1666666666667" cy="373.48883393341856" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<circle cx="727" cy="374.9399505400767" r="3" fill="white" stroke="#13664b" stroke-width="2"/>
+<line x1="50" y1="464" x2="74" y2="464" stroke="#1754a2" stroke-width="3"/>
+<text x="83" y="469" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#152b44">m = 2: two-sided bounds</text>
+<line x1="284" y1="464" x2="307" y2="464" stroke="#a84409" stroke-width="2"/>
+<text x="316" y="469" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#152b44">m = 1/4: upper bound only</text>
+<line x1="531" y1="464" x2="553" y2="464" stroke="#13664b" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="561" y="469" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#152b44">m = 0: exact charge line π/L</text>
+</svg>
