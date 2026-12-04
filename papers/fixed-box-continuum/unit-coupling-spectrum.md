@@ -1,9 +1,9 @@
 # The first neutral excitation in the fixed-box continuum at unit coupling
 
 In the open, one-flavour SU(3) continuum model at L=8, m=2, g=1 and zero baryon number, the vacuum is simple and the first excitation satisfies
-$
+$$
 0.585 < E_1-e_0 < 6.565.
-$
+$$
 A separate variational certificate below shows that the band below 7.4 contains at least **41 positive neutral excitations**, counted with multiplicity. This is a fixed-box statement, not an infinite-volume mass-gap result. The exact band count and the overlaps with candidate sources are not determined. The numerical ingredients are one-body interval sums and a rank-one Schur estimate, not interacting diagonalization or an extrapolation from small g.
 
 ## Lower form, absolute comparison, and simplicity
