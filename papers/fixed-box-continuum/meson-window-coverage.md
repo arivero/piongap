@@ -97,3 +97,16 @@ Suppose an effective eigenfunction $\psi$ vanishes on the diagonal. Its exchange
 Completeness of the diagonal sines implies that the infinite family of limiting transition functionals has trivial joint kernel on each eigenspace. In finite dimension the nested kernels stabilize; hence finitely many modes suffice and have a positive minimum singular value. Take the largest cutoff and smallest bound across the finite list. The transition convergence on subsequences of cluster bases then transfers the bound with fixed slack to the complete physical clusters, proving the $A^{-2}$ strength estimate.
 
 For comparison, if both coordinates had identical endpoint conditions, the exchange-odd eigenspaces of the corresponding effective operator would be invisible to every diagonal source. This control isolates why the opposite boundaries matter. It does not assert a result for a different microscopic lattice. The present proof does not give a simultaneous mesh and volume limit, coverage at fixed nonzero $g$, or bounds uniform in the number of clusters.
+
+## 5. Numerical check
+
+The [companion script](check_window.py) tests these steps on the chain. It is a floating-point check, not part of the proof.
+
+- On six sites the four lowest neutral excitations of the full Gauss-singlet Hamiltonian agree with the one-pair block. At $\lambda=2$ and $\lambda=20$ their difference, in units $mL^2$, is below $1.6\times10^{-7}$ at $A=128$. The factor gained per doubling of $A$ rises from 12 to 16, consistent with $A^{-4}$.
+- Galerkin bases of $10^2$ and $14^2$ products give the same effective eigenvalues to $2\times10^{-5}$. The lowest three are $\nu_j(2)=3.0377,\ 12.6781,\ 12.8877$ and $\nu_j(20)=7.3993,\ 15.5791,\ 18.2161$. At $\lambda=0$ the script recovers $(\pi^2/2)(s^2+t^2)$ and the $k=1$ strength $3\pi^2/16$.
+- The map $(x,y)\mapsto(1-y,1-x)$ preserves both sets of endpoint conditions and $|x-y|$. It sends $\psi(z,z)$ to $\psi(1-z,1-z)$, and $\sin(\pi k(1-z))=(-1)^{k+1}\sin(\pi kz)$. An effective level that is even under the map therefore couples only to odd $k$, and an odd level only to even $k$. The computed amplitudes $T_k$ show this pattern. The nearly degenerate second and third levels at $\lambda=2$ have least joint singular value $1.899$ over $k\le6$.
+- At $\lambda=20$ and $A=16$, the one-pair levels extrapolated in $1/N$ from $N=32,64,128$ lie below $\nu_1,\nu_2$ by $0.537$ and $0.746$ in units $mL^2$. The level-independent part is $-C_F\lambda/(\pi A)=-0.531$: each quark's rest energy changes by $-C_Fg^2/(2\pi m)$, the first-order form of $m\to(m^2-C_Fg^2/\pi)^{1/2}$ in this normalization. Together with the $p^4$ kinetic term the estimate is $0.530$ and $0.764$. The remaining differences are not modelled here.
+
+```sh
+OPENBLAS_NUM_THREADS=2 python3 papers/fixed-box-continuum/check_window.py
+```
