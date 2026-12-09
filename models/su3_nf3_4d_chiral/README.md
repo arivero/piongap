@@ -2,6 +2,8 @@
 
 With $u,d,s$ sufficiently light, matching the eight axial currents gives the three-flavour chiral action. At scales below the strange thresholds, strange dynamics enters the two-flavour low-energy constants. The singlet axial anomaly and any baryon sector require separate matching. [Review and matching equations](../../papers/gauge-to-hadrons/paper.md#10-three-colours-and-the-hadronic-force)
 
+The [Kähler flag comparison](flag_matching.md) tests the two-derivative pion charge-exchange amplitude and the decay constants. A complexified two-flavour target recovers the chiral scattering slope with additional scalar directions.
+
 ## An angle-independent two-photon matching test
 
 The archived Sakurai calculation supplies an observable for the singlet–octet extension. Let $r_P=g_{P\gamma\gamma}/g_{\pi^0\gamma\gamma}$ with the amplitudes obtained from $\Gamma(P\to\gamma\gamma)/m_P^3$. Under one-angle quark-flavour mixing and the anomaly normalization, with no additional two-photon contact term, the two-component amplitude vector is an orthogonal rotation of $(5 f_\pi/(3 f_q),\sqrt{2} f_\pi/(3 f_s))$. This gives
