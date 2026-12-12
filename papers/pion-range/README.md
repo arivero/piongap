@@ -4,6 +4,8 @@
 
 There is one unit spin per site. The bond kernel $J=(1+b(\mathcal L+a^2m_a^2))^{-1}$ is a massive walk kernel with range of order $a\sqrt b$ in physical units. The scalar Gaussian integral used to evaluate the spin partition function also fixes the conversion of its propagator back to the original pion observable.
 
+The [subsequent scalar reconstruction](../longitudinal-pion/paper.md) answers the density question left at the end of Section 7 for the weakly interacting plane limit with nonzero source. In that case three transverse pion fields suffice to generate all vacuum states. In the Gaussian limits the longitudinal scalar is independent.
+
 - **Sections 2–4** construct Gaussian limits. At $b=B/a$ and $m_a^2=0$, fluctuations of the constrained spins generate a limiting gap $\sqrt{c_D}/B$ in $D>2$. Corollary 2.1 gives the converse when the second-moment mass and stiffness are fixed.
 - **Sections 5–7** construct a non-Gaussian limit in two dimensions, prove exponential clustering at weak coupling and compare the interacting and free cases at matched physical readings.
 - **Appendix A** shortens the required range, including $b=a^{-\alpha}$ with $2/3<\alpha<2$ in $D=4$. **Appendix B** derives the leading finite-cutoff corrections and compares them with numerical integration. **Appendix C** covers any fixed sphere dimension.

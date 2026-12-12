@@ -4,11 +4,15 @@
 
 There are three different achievements here. We can construct a continuum pion theory without quarks. We can sometimes show that pion measurements reproduce an entire sector of a quark theory. And we can sometimes determine the lowest excitation from pion measurements. Each requires its own proof. In particular **an interacting, autonomous four-dimensional continuum theory of the standard nearest-neighbour chiral action remains open here**. So does the pure Yang–Mills gap.
 
+**The main gap reduction.** In a relativistic vacuum where the total energy density generates translations of every local field, let $M_{00}$ be the exponential rate of its connected correlation at the same spatial point. We derive $M_{00}/2\le\Delta\le M_{00}$. Proving $M_{00}>0$ would suffice for the [full Yang–Mills gap](#one-measurement-equivalent-to-positivity-of-the-full-gap). The estimate does not require the energy density to create every state.
+
 [First example](#one-example-to-keep-in-mind) · [Continuum proofs](#what-each-continuum-proof-establishes) · [Four dimensions](#what-changes-in-four-dimensions) · [Yang–Mills reduction and open estimate](#how-the-pion-proofs-could-help-with-yang-mills) · [Models by gauge group](models/README.md) · [Teaching notes and exercises](#reading-guide) · [Open questions](NEXT.md)
 
 ## A first reading of the proofs
 
 A **pion** can be a coordinate in an action specified from scratch, or a measurement made in a microscopic theory, such as a smeared pseudoscalar quark bilinear. The second definition already assumes the microscopic theory exists. Restrict its vacuum correlations to pion measurements and positivity follows automatically. Constructing the first theory independently and then matching the two is the harder direction.
+
+Throughout, **ultraviolet** means the short-distance limit and **infrared** means the long-distance limit. A continuum ultraviolet construction needs a definition at every resolution. A positive gap asks whether there is an empty energy interval directly above the vacuum. These two limits can behave quite differently in the same model.
 
 Our simplest independent example has one matrix per lattice site,
 $$
@@ -37,6 +41,10 @@ The slowest exponential present wins. A state of energy one that has zero overla
 
 In [two-dimensional electrodynamics](papers/schwinger-pions/paper.md#6-a-positive-pion-threshold-hiding-a-gapless-theory) two massless Dirac flavours give a relative field of mass $\mu$ and a singlet of mass $M$. Close the singlet gap at fixed $\mu>0$. One pion density still decays with threshold $\mu$. A centred **pair** of pion densities has a $t^{-4}$ tail, exposing the gapless sector. Now close the relative gap at fixed $M>0$. The one-field theory still reproduces every state and every projected pion insertion below the first singlet energy, even though the large-volume gap vanishes. It is the energy of the **omitted** states that protects this description.
 
+[Interactive lesson with two mass sliders and exact correlations](papers/schwinger-pions/lesson.html) · [Check the formulas and controls](papers/schwinger-pions/check_lesson.py)
+
+Try $M=0.3$ and $\mu=1.5$ in the [standalone HTML file](https://raw.githubusercontent.com/arivero/piongap/main/papers/schwinger-pions/lesson.html). The full gap is $0.3$, the lowest energy visible to all pion histories is $0.6$, and the one-density rate is $1.5$. Moving $M$ to zero leaves the one-density rate unchanged. The pair now has no exponential gap. The lesson runs offline in a browser after download.
+
 ## What each continuum proof establishes
 
 $D$ counts space **and** time. A continuum construction, a formula for the gap if a limit exists, and a finite-box energy calculation have different scopes.
@@ -45,21 +53,26 @@ $D$ counts space **and** time. A continuum construction, a formula for the gap i
 
 | Action and limit | What is proved | What the result leaves open |
 |---|---|---|
+| [Quantum rotor in $0+1$ dimensions](lattice/pion-spin/paper.md#7-a-non-gaussian-continuum-trajectory-in-one-dimension) | At finite stiffness the same compact action has a non-Gaussian continuum limit and a positive gap. With the second-moment mass set to 2 on a unit circle the computed vacuum gap is about 1.924. | A mass from a finite-period Fourier ratio differs from an energy on an infinite time axis. There is no spatial scattering in quantum mechanics. |
+| [Nearest-neighbour action with divergent stiffness](lattice/pion-spin/paper.md#2-a-direct-continuum-construction-with-divergent-stiffness), any $D$ | An explicit large-alignment trajectory gives a free massive triplet. Its cylinder gap tends to $m$ and the subsequent infinite-space limit retains that gap. | The pion interaction disappears. In $D>2$ taking $m$ to zero after the volume limit gives gapless free fields. |
 | [Nearest-neighbour transfer on an infinite-time cylinder](lattice/pion-spin/gap.md#5-a-direct-lower-bound-and-an-equivalence-with-susceptibility), finite spatial graph | One transverse pion sum gives the full gap, including the scalar sector. On homogeneous tori at fixed temporal coupling a uniform gap is equivalent to bounded transverse susceptibility. | This is a regulated theorem. In physical units the rate must be divided by the time spacing. Ordinary susceptibility need not stay bounded under refinement. |
 | [After removing the cutoff](lattice/pion-spin/gap.md#8-the-gap-of-the-limiting-field-from-one-local-pion), any $D$ under the spin hypotheses | For a reflection-positive limit with common normalization, bounded local moments and a nonzero pion state, **one fixed nonnegative pion smear** gives the full spin-field gap. At exactly zero source the even excited spectrum starts at least twice as high. | This identifies the rate to prove. It allows a zero rate and assumes the limiting field theory. It gives no such single-field assertion for gluons. |
+| [Nearest-neighbour action at finite stiffness](lattice/pion-spin/paper.md#5-removing-the-volume-cutoff-as-well), fixed and growing physical boxes | There are subsequential reflection-positive field limits. The ratio $R=\chi_L/\chi_T$ of longitudinal and transverse susceptibilities tends to one precisely when the limiting fields are Gaussian. A surviving deficit gives a connected four-pion correlation on separated supports. | A physical gap requires a positive exponential moment of the time displacement in the limiting pion covariance. The ratio alone gives no such tail bound. Full rotation invariance and uniqueness of the continuum limit are separate issues. |
 | [Longer positive bonds, Theorem 1](papers/pion-range/paper.md#3-finite-stiffness-and-a-gaussian-continuum-theory), $D\ge2$ | A quark-free route to a **free** massive continuum triplet with finite two-point stiffness and gap $m$. The full spin law also has an independent scalar of mass $m$. In $D>2$ taking $m$ to zero afterwards gives gapless free pions. | The three pions alone miss the scalar states even though they have the right gap. |
 | [Mass generation from the constraint, Theorem 2](papers/pion-range/paper.md#4-a-mass-from-the-spin-constraint-including-in-four-dimensions), $D>2$ | With $b=B/a$ and zero bare quadratic mass, the full regulated gap tends to $\sqrt{c_D}/B$. In $D=4$ this is $0.39361579\ldots/B$, even at zero source. The limit is Gaussian. | $B$ sets a physical scale. The bond length grows in lattice sites while shrinking in physical units. This changes the ultraviolet prescription. |
 | [Interacting construction, Theorems 3 and 4](papers/pion-range/paper.md#5-a-nonzero-coupling-in-two-dimensions), $D=2$ | With a different mass adjustment the same spin variables give the four-component Wick-ordered quartic field. At weak coupling the plane limit has a unique reconstructed vacuum, a positive gap and a nonzero connected four-pion function. | A collective longitudinal field survives. The construction proves an interaction of the fields and does not compute a scattering matrix. |
 
 The [matched comparison](papers/pion-range/paper.md#7-matching-a-mass-and-a-stiffness-while-changing-the-interaction) makes the distinction concrete. An interacting and a free theory can have the **same positive gap and stiffness**. A four-pion measurement distinguishes them. The estimates also cover [other spheres](papers/pion-range/paper.md#appendix-c-other-numbers-of-pion-coordinates), including the five transverse fields of the two-colour doublet symmetry pattern.
 
-[Gap proof PDF](lattice/pion-spin/gap.pdf) · [Continuum constructions PDF](papers/pion-range/paper.pdf) · [Numerical checks and reproduction](papers/pion-range/)
+[Nearest-neighbour study PDF](lattice/pion-spin/paper.pdf) · [Gap proof PDF](lattice/pion-spin/gap.pdf) · [Continuum constructions PDF](papers/pion-range/paper.pdf) · [Numerical checks and reproduction](papers/pion-range/)
 
 ### Can pions recover the scalar that appears in the limit?
 
 In the free triplet example, the scalar is independent. At zero source in the interacting example, a reflection reverses the scalar while fixing the pions, so every odd scalar state stays hidden. At weak positive coupling **and** nonzero source in the two-dimensional quartic limit, the answer changes. The [local reconstruction proof](papers/longitudinal-pion/paper.md) first recovers the scalar square from a nearby pair of pion insertions. Splitting two such squares and subtracting the known short-distance terms recovers the scalar itself. At most four pion factors suffice for a single scalar insertion. Arbitrary histories then span the full vacuum Hilbert space.
 
 The proof uses the field equation and short-distance estimates. It needs no positive lower bound on the gap. Within that model family, separated pion two- and four-point measurements determine the quartic coupling, reference mass and magnitude of the source. Its sign is a choice of longitudinal orientation. [PDF](papers/longitudinal-pion/paper.pdf) · [Subtraction checks](papers/longitudinal-pion/checks.py)
+
+The [spin-block comparison](lattice/pion-spin/paper.md#appendix-when-is-the-ultraviolet-problem-literally-a-scalar-one) gives another way to relate these models. Several unit spins can fluctuate in their **sum** even though each has fixed length. Taking the number of spins per cell to infinity first yields a four-component quartic scalar measure and its finite-box transfer spectrum in any dimension. This extra limit is why proving a result for the scalar measure would still leave work for the one-spin chiral action.
 
 ### Starting from quarks, gauge fields or prescribed microscopic moments
 
@@ -73,6 +86,14 @@ The proof uses the field equation and short-distance estimates. It needs no posi
 ## What changes in four dimensions?
 
 With a fixed physical mass and stiffness the quartic scalar coupling is marginal in $D=4$. The same loop integral that is ultraviolet finite below four dimensions grows logarithmically in four. For the [specified positive longer bonds](papers/pion-range/paper.md#appendix-a-how-much-can-the-bonds-be-shortened) we can prove more than power counting. For $b=a^{-\alpha}$ with $2/3<\alpha<2$, **every matched branch** has a Gaussian limit. The result requires a range diverging in lattice sites. The nearest-neighbour action is still a separate problem.
+
+**A restriction on an interacting limit.** In the [nearest-neighbour study](lattice/pion-spin/paper.md#6-a-spectral-obstruction-which-starts-in-four-dimensions), a relativistic non-Gaussian limit with the stated positive mass and stiffness conditions requires the cumulative pion and longitudinal spectral weights to reverse their ordering somewhere. The difference of the two position-space propagators has a uniform bound. A light pion pole and a heavier scalar pole of equal residue would violate it logarithmically in four dimensions. In two and three dimensions their difference stays finite at short distance.
+
+**What the simulations test.** Measure a dimensionless connected four-pion coupling $g_4$ while reducing the lattice spacing at fixed physical size. On a box six correlation lengths wide, the coarsest to finest change was $+0.013\pm0.004$ in 2D, $-0.039\pm0.021$ in 3D and $-1.468\pm0.105$ in 4D. The last decrease is substantial. The data do not determine the limiting coupling. The [matched ensembles, errors and code](lattice/pion-spin/) keep finite-size variations separate from refinement.
+
+In a [separate four-dimensional prediction](https://github.com/arivero/piongap/blob/b4177f05d0dd645240fb02804975aa532c4afb13/lattice/pion-spin/prediction.json), the physical box was two correlation lengths wide. Starting at $24^4$, the leading logarithm predicted $g_4(48)=4.467\pm0.044$, while no change predicted $4.847\pm0.052$. The [measurement](lattice/pion-spin/paper.md#what-the-separate-four-dimensional-run-tests) gave **$4.457\pm0.127$**. This favours weakening on that step. The errors are statistical and do not include higher orders or lattice artefacts.
+
+![Four-pion measurements for boxes four and six correlation lengths wide, with an independent Fourier test.](lattice/pion-spin/volumes.png)
 
 A different test asks whether the short-distance correlations are even compatible with the proposed quark fields. In the [specified six-flavour comparison](papers/pion-uv/paper.md), the normalized alternating four-point function for two real pion directions approaches $-1391/331776$. The direct spin-coordinate moment is nonnegative. At one common short-distance scale the pion words recover $9/17$ of the total shear norm squared. The order of taking the limit and closing the span matters. [Spin traces](papers/pion-uv/shear.py) · [PDF](papers/pion-uv/paper.pdf)
 
@@ -96,9 +117,9 @@ Our [energy-density threshold theorem](papers/energy-density-gap/paper.md) gives
 $$
                 \boxed{\quad M_{00}/2\le\Delta\le M_{00}.\quad}
 $$
-Thus **a strictly positive exponential rate in this one correlation is equivalent to a positive physical gap**. Proving that rate on the four-dimensional Wilson trajectory remains open. This comparison is a further argument using the released local translation identity. It is not a claim that the release proves a gap. [Proof PDF](papers/energy-density-gap/paper.pdf) · [Causal geometry and checks](papers/energy-density-gap/geometry.py)
+Thus **a strictly positive exponential rate in this one correlation is equivalent to a positive physical gap**. The deduction uses locality, the relativistic spectrum and the released local translation identity in infinite space. A finite periodic lattice alone lacks the required boost symmetry. Proving that rate on the four-dimensional Wilson trajectory remains open. [Proof PDF](papers/energy-density-gap/paper.pdf) · [Causal geometry and checks](papers/energy-density-gap/geometry.py)
 
-Why can this field detect a problem that an ordinary pion or a glueball probe could miss? Suppose a local word could create a state of energy below $M_{00}/2$. Locality and the forward energy cone would force the commutator of that word with the energy density, tested against the low state, to have no frequency support near zero four-momentum. But the spatial integral of the commutator generates the time derivative of the word. It cannot vanish on that excitation. [The proof of this step](papers/energy-density-gap/paper.md#2-a-causal-support-lemma) includes spatially extended measurements.
+Why can this field detect a problem that an ordinary pion or a glueball probe could miss? Suppose a local word had weight at positive energies below $M_{00}/2$. In a suitable frame, locality and the forward energy cone would force the commutator of that word with the energy density, tested against a low-energy packet, to have no frequency support near zero four-momentum. But the spatial integral of the commutator generates the time derivative of the word. It cannot vanish on every such excitation. [The proof of this step](papers/energy-density-gap/paper.md#2-a-causal-support-lemma) includes spatially extended measurements.
 
 The factor of two is necessary. A free scalar of mass $m$ and the theory restricted to its even fields have identical energy-density correlations starting at $2m$. Their full gaps are $m$ and $2m$ respectively. Even a perfect measurement of this correlation need not give the exact value of the full gap. Two details matter in applications.
 
@@ -107,8 +128,7 @@ The factor of two is necessary. A free scalar of mass $m$ and the theory restric
 
 ### A test that works without a local translation density
 
-
-Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into one finite positive measure,
+Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into a function with a finite positive spectral measure,
 $$
  C_*(t)=\sum_{j\ge1}\frac{2^{-j}}{1+\lVert v_j\rVert^2}
                       \langle v_j,e^{-tH}v_j\rangle .

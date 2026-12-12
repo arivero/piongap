@@ -10,6 +10,8 @@ The operator is a product of a singlet cosine and a relative sine. Only even sin
 | All products of the neutral pion at different times | $\min(2M,\mu)$ |
 | One neutral pion acting on the vacuum | $\mu$ |
 
+[Explore the three thresholds and two time correlations](../../papers/schwinger-pions/lesson.html) in the self-contained HTML lesson. Its four examples include both ways to close the gap.
+
 There are two distinct experiments with a closing gap.
 
 * Keep $M>0$ and take $h$ to zero. A specified one-field theory still covers every interval state below $M$ and matches the band-projected pion operator. When the second gauge field is removed, also include the winding sectors to compare the [full flavour triplet](../u1_nf2_2d_schwinger/).

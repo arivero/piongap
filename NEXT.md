@@ -2,6 +2,12 @@
 
 The [model comparison](models/README.md) records which observables and states match and which gap, if any, enters each argument. The central open question is how much of the equivalence survives a physical continuum limit with interactions.
 
+## Does a four-dimensional nearest-neighbour pion interaction survive?
+
+On the [matched action](lattice/pion-spin/paper.md#5-removing-the-volume-cutoff-as-well), keep the transverse second-moment mass $m$ and the stiffness $F^2$ fixed. The difference $1-\chi_L/\chi_T$ tests every limiting pion field for Gaussianity. In the growing-box limit a strictly positive deficit forces an interaction on separated supports. A bound tending to zero forces Gaussianity. Determine which occurs for four components. One possible first step is to bound the cumulative spectral weights in Section 6 or to extend the [positive longer-bond estimates](papers/pion-range/paper.md#appendix-a-how-much-can-the-bonds-be-shortened) to shorter interaction ranges.
+
+For the gap, the needed estimate is a positive exponential moment of the limiting transverse time displacement in (B9). A bound at the cutoff that is uniform in physical units would pass to the limit. Test the order of the volume and spacing limits explicitly. The current [two-sampler data](lattice/pion-spin/) keep the physical side at two, four or six correlation lengths within a refinement series.
+
 ## Can an energy-density estimate give the pure Yang–Mills gap?
 
 The [energy-density threshold theorem](papers/energy-density-gap/paper.md) makes a positive rate of the total $T_{44}$ correlator equivalent to positivity of the full physical gap. Use its matched bounded representatives at a fixed positive time padding. Subtract a translate by a fixed physical step. Test the slow configuration-space spectral weight in (18), first at fixed approximation level. The [Wilson calculation](papers/ym-gap/paper.md) gives an overlap and link-gradient test that could reject a proposed constant and an alternative using conditional prediction on alternating slices. The estimate must hold after removing the cutoff at fixed physical period and growing that period on the admitted sequence. A calculation for the stress trace alone cannot replace this test.
