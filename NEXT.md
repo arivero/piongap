@@ -1,12 +1,16 @@
 # Open questions in pion–quark equivalence
 
-The [model comparison](models/README.md) records which observables and states match and which gap, if any, enters each argument. The central open question is how much of the equivalence survives a physical continuum limit with interactions. The following three tests take priority.
+The [model comparison](models/README.md) records which observables and states match and which gap, if any, enters each argument. The central open question is how much of the equivalence survives a physical continuum limit with interactions.
+
+## Can an energy-density estimate give the pure Yang–Mills gap?
+
+The [energy-density threshold theorem](papers/energy-density-gap/paper.md) makes a positive rate of the total $T_{44}$ correlator equivalent to positivity of the full physical gap. Use its matched bounded representatives at a fixed positive time padding. Subtract a translate by a fixed physical step. Test the slow configuration-space spectral weight in (18), first at fixed approximation level. The [Wilson calculation](papers/ym-gap/paper.md) gives an overlap and link-gradient test that could reject a proposed constant and an alternative using conditional prediction on alternating slices. The estimate must hold after removing the cutoff at fixed physical period and growing that period on the admitted sequence. A calculation for the stress trace alone cannot replace this test.
 
 ## Can renormalized pion products recover a gluonic observable?
 
 The [Wilson Hamiltonian result](papers/pion-algebra/paper.md) uses arbitrary products of local pseudoscalars, first time derivatives and on-site commutators. At fixed spacing these recover much more than pion poles. The proof gives no uniform cost for those operations under refinement. In the six-flavour theory start with the actual renormalized off-diagonal sources and their adjoints. Compare one smooth, vacuum-subtracted scalar glue operator at positive physical time with products of pion sources at separated points.
 
-At fixed physical box and excitation cutoff, bound the squared distance of that glue vector from the pion span using its norm, mixed correlations and the pion Gram matrix on the **same** measure. Track the coefficients and smearing widths under refinement. A surviving distance after optimizing a specified class of products would rule out that class. A vanishing distance with convergent coefficients would recover one new operator. Extending the estimate to a total family and then growing the volume would test neutral equivalence. A positive decay rate on that family is a separate question.
+At fixed physical box and excitation cutoff, bound the squared distance of that glue vector from the pion span using its norm, mixed correlations and the pion Gram matrix on the **same** measure. Track the coefficients and smearing widths under refinement. A surviving distance after optimizing a specified class of products would rule out that class. A vanishing distance with convergent coefficients would recover one new operator. Extending the estimate to a total family and then growing the volume would test neutral equivalence. For gap transfer alone, prioritize the total energy density. [Corollary 4](papers/energy-density-gap/paper.md#6-what-a-pion-theory-would-have-to-recover) asks for detection of its low-energy spectral support in every open subinterval. The [two-dimensional longitudinal reconstruction](papers/longitudinal-pion/paper.md) gives a worked example of recovering a missing field by local products.
 
 ## What happens when the singlet and pion interact?
 

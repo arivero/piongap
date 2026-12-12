@@ -4,7 +4,7 @@
 
 There are three different achievements here. We can construct a continuum pion theory without quarks. We can sometimes show that pion measurements reproduce an entire sector of a quark theory. And we can sometimes determine the lowest excitation from pion measurements. Each requires its own proof. In particular **an interacting, autonomous four-dimensional continuum theory of the standard nearest-neighbour chiral action remains open here**. So does the pure Yang–Mills gap.
 
-[First example](#one-example-to-keep-in-mind) · [Continuum proofs](#what-each-continuum-proof-establishes) · [Four dimensions](#what-changes-in-four-dimensions) · [Implications for Yang–Mills](#how-the-pion-proofs-could-help-with-yang-mills) · [Models by gauge group](models/README.md) · [Teaching notes and exercises](#reading-guide) · [Open questions](NEXT.md)
+[First example](#one-example-to-keep-in-mind) · [Continuum proofs](#what-each-continuum-proof-establishes) · [Four dimensions](#what-changes-in-four-dimensions) · [Yang–Mills reduction and open estimate](#how-the-pion-proofs-could-help-with-yang-mills) · [Models by gauge group](models/README.md) · [Teaching notes and exercises](#reading-guide) · [Open questions](NEXT.md)
 
 ## A first reading of the proofs
 
@@ -83,7 +83,32 @@ Four dimensions also supply a third spatial spin axis and change whether a two-b
 
 Pure Yang–Mills has **no quark flavours and no pion triplet**. A proton, a nucleus and a quark bilinear all belong to other problems. The part worth transferring is the way the proofs handle invisible states, field normalization and long times.
 
-**What we can already use.** Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into one finite positive measure,
+### One measurement equivalent to positivity of the full gap
+
+There is a way to narrow the Yang–Mills problem considerably. Use the **total energy density** $T_{00}$ whose spatial charge generates time translations of every local field. For the [continued stress in the Wilson construction](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/VacuumReconstruction.lean#L52-L88), take the Euclidean time-time component $T^E_{44}$ in the same vacuum phase. Measure at the **same spatial point**, keeping all spatial momenta. Write
+$$
+ C_{00}(t)=\langle T^E_{44}(t,\mathbf0)T^E_{44}(0,\mathbf0)\rangle
+                  -\langle T^E_{44}\rangle^2,\qquad
+ M_{00}=-\lim_{t\to\infty}\frac{\log C_{00}(t)}t .
+$$
+
+Our [energy-density threshold theorem](papers/energy-density-gap/paper.md) gives
+$$
+                \boxed{\quad M_{00}/2\le\Delta\le M_{00}.\quad}
+$$
+Thus **a strictly positive exponential rate in this one correlation is equivalent to a positive physical gap**. Proving that rate on the four-dimensional Wilson trajectory remains open. This comparison is a further argument using the released local translation identity. It is not a claim that the release proves a gap. [Proof PDF](papers/energy-density-gap/paper.pdf) · [Causal geometry and checks](papers/energy-density-gap/geometry.py)
+
+Why can this field detect a problem that an ordinary pion or a glueball probe could miss? Suppose a local word could create a state of energy below $M_{00}/2$. Locality and the forward energy cone would force the commutator of that word with the energy density, tested against the low state, to have no frequency support near zero four-momentum. But the spatial integral of the commutator generates the time derivative of the word. It cannot vanish on that excitation. [The proof of this step](papers/energy-density-gap/paper.md#2-a-causal-support-lemma) includes spatially extended measurements.
+
+The factor of two is necessary. A free scalar of mass $m$ and the theory restricted to its even fields have identical energy-density correlations starting at $2m$. Their full gaps are $m$ and $2m$ respectively. Even a perfect measurement of this correlation need not give the exact value of the full gap. Two details matter in applications.
+
+* The [stress trace](glue-trace-matching.md) can miss a massless traceless sector. The theorem uses the component implementing **time translations**. Integrating over space to project onto exactly zero spatial momentum can also kill the vacuum transition.
+* In a theory with quarks, [Corollary 4](papers/energy-density-gap/paper.md#6-what-a-pion-theory-would-have-to-recover) gives a sufficient target for pion equivalence. If the pion histories detect every open energy interval below $E_*$ where the total energy density has weight, then $\Delta\ge\min(\Delta_\pi,E_*)/2$. This could transfer a gap without reconstructing every charged state. The interval-by-interval coverage remains to be proved for QCD.
+
+### A test that works without a local translation density
+
+
+Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into one finite positive measure,
 $$
  C_*(t)=\sum_{j\ge1}\frac{2^{-j}}{1+\lVert v_j\rVert^2}
                       \langle v_j,e^{-tH}v_j\rangle .
@@ -102,7 +127,7 @@ The longer-bond pion proof gives a strategy. It first bounds fluctuations inside
 
 ### Two possible Wilson estimates and one exact vacuum criterion
 
-The [Wilson gap study](papers/ym-gap/paper.md) develops two sufficient routes for pure $SU(N)$. Both use the same physical time direction as the continuum reconstruction. **The estimates needed on the weak-coupling four-dimensional trajectory remain unproved.** [PDF](papers/ym-gap/paper.pdf) · [Finite checks](papers/ym-gap/checks.py)
+The [Wilson gap study](papers/ym-gap/paper.md) develops two sufficient routes for pure $SU(N)$. The [energy-density version](papers/energy-density-gap/paper.md#a-sufficient-estimate-with-one-type-of-lattice-insertion) needs only one matched field label and pays the factor of two in the lower bound. Both use the same physical time direction as the continuum reconstruction. **The estimates needed on the weak-coupling four-dimensional trajectory remain unproved.** [PDF](papers/ym-gap/paper.pdf) · [Finite checks](papers/ym-gap/checks.py)
 
 1. **Control slow fluctuations of the links.** The pion construction converts a bound on derivatives in configuration space into decay between spatially separated measurements. For Wilson links, [Theorems 1 and 2](papers/ym-gap/paper.md#3-a-locality-estimate-for-configuration-space-derivatives) give a precise replacement. With the action and metric in the paper, a lower bound $c\beta a^2$ on the Langevin generator for gauge-invariant functions with zero time-translation average would imply a physical gap of at least $\tfrac12\sqrt{cN/6}$. The Langevin evolution is an auxiliary probability calculation. Only the resulting decay concerns the physical Hamiltonian. A weaker test asks whether the matched time differences have vanishing projection on the slower modes.
 2. **Predict the missing time slices.** Keep every other slice of spatial links at physical spacing $h$ between neighbouring slices. Predict a centred reading on the even slices from the odd ones. If the best prediction retains at most a fraction $q^2<1$ of its variance uniformly for the [specified class of readings](papers/ym-gap/paper.md#6-an-alternative-using-only-conditional-distributions-of-time-slices), the gap is at least $\operatorname{arcosh}(1/q)/h$. This can be proved on a [pure $SU(2)$ Wilson circle in $1+1$ dimensions](papers/ym-gap/paper.md#the-two-dimensional-wilson-circle). Optimizing the time spacing recovers the exact $3g^2 L_s/8$ at fixed spatial circumference $L_s$. The surviving degree of freedom there is a holonomy. Four dimensions have local propagating modes as well.
