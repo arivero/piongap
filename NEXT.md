@@ -1,11 +1,24 @@
-# Open research questions after 12 December 2026
+# Open questions in pion–quark equivalence
 
-The GitHub issue queue was empty at the end of this session. The two
-closed studies have different exit conditions. [Issue 1](https://github.com/arivero/piongap/issues/1)
-was narrowed by certified finite-chain comparisons. [Issue 6](https://github.com/arivero/piongap/issues/6)
-delivered a chiral prediction, precision budget and ensemble specification.
-No pure-QCD ensemble measurement was made. These questions remain open,
-in suggested order of priority.
+The [model comparison](models/README.md) records which observables and states match and which gap, if any, enters each argument. The central open question is how much of the equivalence survives a physical continuum limit with interactions. The following three tests take priority.
+
+## Can renormalized pion products recover a gluonic observable?
+
+The [Wilson Hamiltonian result](papers/pion-algebra/paper.md) uses arbitrary products of local pseudoscalars, first time derivatives and on-site commutators. At fixed spacing these recover much more than pion poles. The proof gives no uniform cost for those operations under refinement. In the six-flavour theory start with the actual renormalized off-diagonal sources and their adjoints. Compare one smooth, vacuum-subtracted scalar glue operator at positive physical time with products of pion sources at separated points.
+
+At fixed physical box and excitation cutoff, bound the squared distance of that glue vector from the pion span using its norm, mixed correlations and the pion Gram matrix on the **same** measure. Track the coefficients and smearing widths under refinement. A surviving distance after optimizing a specified class of products would rule out that class. A vanishing distance with convergent coefficients would recover one new operator. Extending the estimate to a total family and then growing the volume would test neutral equivalence. A positive decay rate on that family is a separate question.
+
+## What happens when the singlet and pion interact?
+
+Use the [two-flavour Schwinger calculation](papers/schwinger-pions/paper.md) as the zero-Dirac-mass calibration. With the sum current gauged, turn on equal light Dirac masses and compare a symmetry-preserving deformation with a small mass difference. Test the neutral one-pion density, the centered spatial pair and the singlet on the same interval. Locate the first failure of the one-field description by both a state count and a mixed matrix element. The gap of the whole system and the first allowed singlet contribution are distinct observables already at zero Dirac mass.
+
+## Can a physical two-pion interaction be predicted after the other channels are included?
+
+The [maximal-isospin calculation](papers/two-pion-energy/paper.md) determines the two-pair shift in a number-conserving theory. On a single link, tuning the central electric cost reverses its sign without closing the vacuum gap. With spatial Wilson fermions and spin, build the neutral two-pion and diquark–antidiquark correlation matrix for two colours. Use three colours as a control with a separately measured baryon threshold. Test a prediction for the shift in a second volume after fixing the one-particle dispersion and the coupled amplitudes in the first. A surviving negative finite-box shift alone does not establish a bound state.
+
+## Supporting calculations
+
+[Issue 1](https://github.com/arivero/piongap/issues/1) supplied certified finite-chain comparisons. [Issue 6](https://github.com/arivero/piongap/issues/6) delivered a chiral prediction, precision budget and ensemble specification. No pure-QCD ensemble measurement was made. These projects support the equivalence tests above.
 
 ## 1. Resolve the first light mesons and an interior baryon
 

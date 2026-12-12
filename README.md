@@ -1,12 +1,30 @@
 # PionGap
 
-Can the low-energy spectrum of massive QCD be bounded from below by matching gauge-invariant quark and gluon operators to a hadronic theory of pions, baryons and their multiparticle states? We use the November 2026 OpenAI massive-QCD construction to specify the microscopic side of that question. The long-distance estimate needed for a positive physical mass gap is open.
+**When can a pionic theory replace a quark gauge theory, and when does that equivalence require a mass gap?** PionGap compares gauge groups, matter content and spacetime dimension. In each comparison we specify which fields are matched, which states they reach and what happens as the box grows or the cutoff is removed.
+
+The answer depends on what is being identified. **A positive vacuum gap is neither necessary nor sufficient for pion equivalence.** A gapless pion can belong to an exact description. Conversely, an extra hadron at the same energy as two pions can reverse their interaction while the vacuum remains gapped. Eliminating a field from an energy window requires control of the states that would be left out.
+
+[Compare the models and their limits](models/README.md) · [Research priorities](NEXT.md) · [How to transfer a gap bound](#the-matching-test)
+
+## Three tests of pion–quark equivalence
+
+| Test | Result | Scope |
+|---|---|---|
+| Can an independently specified pion action reproduce all states below a cutoff? | The relative scalar of two-flavour electrodynamics does so below the first singlet energy, even when the pion gap closes. A single pion insertion and a pair see different thresholds. [Derivation](papers/schwinger-pions/paper.md) · [PDF](papers/schwinger-pions/paper.pdf) | Continuum $1+1$, massless Dirac fields, $U(1)$ and $U(1)\times U(1)$, specified flux and flavour sectors. |
+| Can a pion Hamiltonian predict an interaction? | In the maximal-isospin two-pair band, $SU(3)$ gives repulsion. For $SU(2)$ the diquark channel gives attraction. The bound pair survives in one and two spatial dimensions. In three the shift vanishes as inverse volume. [Derivation](papers/two-pion-energy/paper.md) · [PDF](papers/two-pion-energy/paper.pdf) | Electric lattice Hamiltonian at weak hopping in $1+1$, $2+1$ and $3+1$. The particle numbers are conserved separately. |
+| Do local pion densities and all their products at different times generate the neutral quark theory? | The equal-mass triplet suffices in three spatial dimensions. In one and two a symmetry hides states. Splitting the masses or adding the singlet restores completeness in the stated cases. [Proof](papers/pion-algebra/paper.md) · [PDF](papers/pion-algebra/paper.pdf) | Spatial Wilson Hamiltonian with compact $U(1)$ or fundamental $SU(c)$, fixed spacing. The large-volume theorem covers two and three spatial dimensions under its stated hypotheses. |
+
+![A central electric energy changes the sign of the two-pion shift on a bond. On larger two-colour lattices the leading binding survives in one and two spatial dimensions.](papers/two-pion-energy/crossing-and-binding.png)
+
+**What remains open in four-dimensional QCD.** Reconstructing the neutral theory from all microscopic pion measurements does not identify a particular chiral Lagrangian with it. We still need a continuum operator dictionary, a bound on omitted states or their couplings, and control of the errors in the same physical limit. The November 2026 massive-QCD construction supplies one microscopic starting point. The physical mass gap remains open.
+
+## Reading guide
 
 **Start here for students.** The teaching edition of *From Dirac gauge theories to mesons and baryons* develops the distinction between confinement, a spectral gap and completeness of the hadronic states. Its 39 solved exercises and five figures lead from positronium and diquarks to the nuclear tensor force and an explicit test of five-flavour field matching. [A4 teaching PDF](papers/gauge-to-hadrons/teaching/paper-a4.pdf) · [Read online](papers/gauge-to-hadrons/teaching/paper.md) · [Editable source bundle](papers/gauge-to-hadrons/teaching/paper-a4-source.zip) · [Companion study guides in mathematical physics](https://lxbifi11.bifi.unizar.es/research-guides/)
 
 Choose a gauge group, number of dynamical flavours and dimension in the [model directory](models/). It covers Abelian mesons and mass mixing, one- and two-flavour two-colour theory, gauged electric charges on the colour doublets, and the three-colour chains and continuum targets.
 
-[Open research questions](NEXT.md) · [One-time measurements](#one-time-measurements) · [Light quarks and baryons](#light-quarks-and-baryons) · [Four-dimensional flavour tests](#four-dimensional-flavour-tests) · [Heavy-meson bands](#heavy-meson-bands) · [Mass-gap question](#the-matching-test)
+[One-time measurements](#one-time-measurements) · [Light quarks and baryons](#light-quarks-and-baryons) · [Four-dimensional flavour tests](#four-dimensional-flavour-tests) · [Heavy-meson bands](#heavy-meson-bands) · [Mass-gap question](#the-matching-test)
 
 ## One-time measurements
 
@@ -92,14 +110,16 @@ The [pure Yang–Mills trace calculation](glue-trace-matching.md) uses the conse
 
 ## The matching test
 
-Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. The target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
+Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. For the mass-gap application the target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
+
+One direction of inference runs from equivalence to a gap. If a separate pion Hamiltonian is unitarily identified with the entire physical band below $E_*$, a gap $\Delta_\pi$ in that model gives $\Delta_{\rm phys}\ge\min(E_*,\Delta_\pi)$, with the ground spaces identified. In infinite volume, neutral observations can sometimes test charged states by separating a particle and its charge reverse. Under the generation, symmetry and clustering hypotheses of [Theorem 4](papers/pion-algebra/paper.md#10-detecting-a-gap-even-when-a-single-state-is-invisible), the local field gap lies between one half and all of the gap seen by arbitrary pion histories. This conclusion needs no one-particle pole. It excludes sectors requiring an external flux or infinite dressing.
 
 A candidate hadron theory must predict more than matching correlators for a few operators. For example, take its isometric direct sum with a state of energy $\delta>0$ orthogonal to all the matched fields. Every one of those correlators agrees at every time as $\delta$ is lowered. A successful construction needs a lower overlap bound on **every** low QCD state, an independent energy bound on the invisible complement, or a completeness result up to a stated energy. The bounds have to survive cutoff removal and volume growth in the order admitted by the same QCD witness.
 
 - [Spectral matching and an electric-lattice example](spectral-matching.md) gives a finite-volume certificate using three Euclidean matrices and an independent physical heat trace. In a number-conserving $SU(3)$ Hamiltonian with quark hopping, the certificate can be closed on a whole band of mesons, baryons, antibaryons and two-meson states.
 - [Extra gauge groups and the neutral pion source](gauge-extensions.md) computes which thresholds are visible with an extra $U(1)$, and how lepton-pair states enter a Higgsed $SU(4)$ colour model. An exactly massless photon already makes the global infinite-volume gap zero. Flavour or other superselection sectors can pose different gap questions. A fourth-colour model must specify its breaking field, the surviving group and the lepton masses before a spectral comparison.
 
-The pion question here uses positive quark masses. Exact isospin, a two-flavour specialization, a chiral limit, electromagnetism and lepton–colour unification each change a hypothesis of the six-flavour theorem. The corresponding models are identified explicitly in each calculation.
+This application to the released construction uses positive quark masses. Exact isospin, a two-flavour specialization, a chiral limit, electromagnetism and lepton–colour unification each change a hypothesis of the six-flavour theorem. The corresponding models are identified explicitly in each calculation.
 
 ## Finite-volume experiments
 
