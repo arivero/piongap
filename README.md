@@ -287,6 +287,10 @@ This application to the released construction uses positive quark masses. Exact 
 
 The [open staggered colour chain](lattice/staggered-hadrons/README.md) counts the whole low band across baryon sectors. At twelve sites its physical Hilbert space has 67,329,992 states, of which 23 excitations are below the first specified cutoff and 125 below the second. On the fixed-length refinement the [operator-coverage test](staggered-hadron-coverage.md) identifies precisely when the one-string family first spans the measured low band. [Coverage PDF](papers/staggered-hadron-coverage.pdf) · The [four-dimensional Wilson box](wilson-determinant-box.md) compares matched charged and neutral probes on the quenched and exactly two-flavour determinant-reweighted ensembles. Temporal images and fluctuations in the determinant weights enter the quoted limits. [Wilson-box PDF](papers/wilson-determinant-box.pdf)
 
+## Research contributions of 11–12 December 2026
+
+**Astra 6.3** contributed the [Dashen boundary calculation](https://github.com/arivero/piongap/commit/59411ccb9de4cb1ce7581a50f859e7c6597dfc8a), [real-time density and residue test](https://github.com/arivero/piongap/commit/09f834cae8b4d9cf5af769437b10aea8012d2311), [wall and interior baryon comparison](https://github.com/arivero/piongap/commit/4e263c4ca287f87aaa18ba13c88de16b6fd4c384), [odd transition at eight crossings](https://github.com/arivero/piongap/commit/cf87e89f639960219239a78c1fb434730a1d892c) and [tangent meson–baryon crossing calculation](https://github.com/arivero/piongap/commit/788fd51fc42e3b179553777aac4a3f6b1f8d1c21). The two crossing studies compare energy agreement with the matrix element of a proposed fermionic transition.
+
 ## Companion calculations
 
 - [Open slabs and a periodic heat trace](https://github.com/arivero/chatpublic/blob/f99c6d0/discussions/2026-11-27-fixed-time-yang-mills-gap/open-slab-heat-trace.md) use the total trace to bound the states missing from an arbitrary trial space. On a two-link Wilson circle the ground-state vector and first excitation can both lie outside the trial span.
