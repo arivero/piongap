@@ -23,6 +23,18 @@ Run in this directory:
 OPENBLAS_NUM_THREADS=1 python3 certified_bands.py --heat --output /tmp/pion-bands.json
 ```
 
+## Massless baryon sources
+
+At $gL=8$ two folded Fourier modes put certified fractions above 0.896 and 0.952 on the first two charged levels at ten sites. An on-site calibration gives larger absolute residues but smaller fractions. [Tables and error analysis](folded-baryon.md) · [PDF](folded-baryon.pdf) · [Measurements](results/folded-baryon.json) · [Certified intervals](results/folded-bounds.json) · [Continuum source theorem](../../papers/fixed-box-continuum/baryon-resolution.md) · [Colour threshold](../../papers/fixed-box-continuum/charge-supercurrent.md)
+
+~~~sh
+export OPENBLAS_NUM_THREADS=1
+python3 folded_baryon.py --output /tmp/folded-baryon.json
+python3 folded_bounds.py --output /tmp/folded-bounds.json
+~~~
+
+The second program reads the checked-in energy intervals and uses mpmath interval arithmetic for the rotations.
+
 ## Three light quark masses
 
 The [light-chain calculation](light-chain.md) tests the two gaps on six, eight and ten sites at $m/g=0.1,0.05,0.025$. At fixed $ga=1$ the neutral slope on the largest box comes close to $3/5$ while the charged slope changes substantially. A separate exact massless continuum comparison and a test of wall and interior determinants identify what is needed to measure the bulk ratio. [PDF](light-chain.pdf) · [Ordered energies](results/light-chain.json) · [Charge and source intervals](results/light-profiles.json)
