@@ -1,6 +1,7 @@
 ---
 title: "The energy-density threshold and the full vacuum mass gap"
 subtitle: "A factor-two theorem for a local generator of time translations, with a Wilson Yang–Mills application"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

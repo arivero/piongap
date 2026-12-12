@@ -1,6 +1,7 @@
 ---
 title: "A pion theory through a closing mass gap"
 subtitle: "Exact field matching and three thresholds in two-dimensional electrodynamics"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

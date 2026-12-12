@@ -1,6 +1,7 @@
 ---
 title: "A sufficient Wilson estimate for the Yang–Mills gap"
 subtitle: "From relaxation of gauge-invariant time differences to physical decay"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

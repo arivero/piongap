@@ -1,6 +1,7 @@
 ---
 title: "The full transfer gap from one pion correlator"
 subtitle: "A standalone nearest-neighbour chiral action in arbitrary dimension"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

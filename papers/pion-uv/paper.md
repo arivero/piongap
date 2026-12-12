@@ -1,6 +1,7 @@
 ---
 title: "Can a pion theory exist in the ultraviolet?"
 subtitle: "What follows from quark existence, what requires a gap, and a four-dimensional stress test"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

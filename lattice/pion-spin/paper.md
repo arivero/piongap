@@ -1,6 +1,7 @@
 ---
 title: "Pions without quarks at short distances"
 subtitle: "An autonomous compact action, a Gaussianity criterion and matched lattices in two, three and four dimensions"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

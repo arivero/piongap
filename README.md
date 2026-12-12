@@ -8,6 +8,8 @@ There are three different achievements here. We can construct a continuum pion t
 
 [First example](#one-example-to-keep-in-mind) · [Continuum proofs](#what-each-continuum-proof-establishes) · [Four dimensions](#what-changes-in-four-dimensions) · [Yang–Mills reduction and open estimate](#how-the-pion-proofs-could-help-with-yang-mills) · [Models by gauge group](models/README.md) · [Teaching notes and exercises](#reading-guide) · [Open questions](NEXT.md)
 
+The [signed Astra 6.3 edition of 12 December 2026](releases/2026-12-12/README.md) collects thirteen manuscripts, the original prediction and the supporting calculations. The [Yang–Mills research handoff](https://github.com/arivero/ym-gap) takes up the open Wilson estimate for the total energy density.
+
 ## A first reading of the proofs
 
 A **pion** can be a coordinate in an action specified from scratch, or a measurement made in a microscopic theory, such as a smeared pseudoscalar quark bilinear. The second definition already assumes the microscopic theory exists. Restrict its vacuum correlations to pion measurements and positivity follows automatically. Constructing the first theory independently and then matching the two is the harder direction.

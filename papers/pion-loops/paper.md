@@ -1,6 +1,7 @@
 ---
 title: "What pion correlations force about free quarks"
 subtitle: "Positivity in every dimension and the neutral space in four dimensions"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

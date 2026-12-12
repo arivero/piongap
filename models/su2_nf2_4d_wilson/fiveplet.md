@@ -1,6 +1,7 @@
 ---
 title: "What two pions reveal about a diquark pair"
 subtitle: "Four- and five-point tests with two Wilson flavours in four dimensions"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

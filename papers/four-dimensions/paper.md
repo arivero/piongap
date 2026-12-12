@@ -1,6 +1,7 @@
 ---
 title: "What changes in the fourth spacetime dimension?"
 subtitle: "Spin, a separated pseudoscalar measurement and the threshold for binding"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

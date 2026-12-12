@@ -1,6 +1,7 @@
 ---
 title: "When do pion fields generate the neutral quark theory?"
 subtitle: "Wilson fermions, a hidden gauge excitation and the role of the mass gap"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

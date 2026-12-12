@@ -1,6 +1,7 @@
 ---
 title: "Continuum limits of compact pion spins with a shrinking physical interaction range"
 subtitle: "A positive bond kernel, the four-component scalar field and a massive interacting example in two dimensions"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

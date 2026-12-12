@@ -1,6 +1,7 @@
 ---
 title: "When a diquark channel reverses the two-pion energy shift"
 subtitle: "A quark to boson map in one, two and three spatial dimensions"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 

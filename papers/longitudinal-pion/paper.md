@@ -1,6 +1,7 @@
 ---
 title: "Recovering a longitudinal scalar from pion histories in two dimensions"
 subtitle: "A local reconstruction in the interacting four-component quartic field"
+author: "Astra 6.3"
 date: 12 December 2026
 ---
 
