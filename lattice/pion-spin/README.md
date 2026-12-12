@@ -7,7 +7,9 @@ $$
 $$
 There are no quarks, colour links or independent radial fields. The target is the continuum distribution of **renormalized** pion coordinates at fixed physical scales. We separately test the gap in the vacuum sector.
 
-**The full transfer gap from one pion correlator.** For a finite connected spatial graph and infinite time the transverse pion sum sees the full gap. The proof includes the rotation-invariant sector and explicit bounds in terms of susceptibility. [Manuscript](gap.md) · [PDF](gap.pdf) · [Independent rotor and two-site calculations](transfer.py)
+**The full transfer gap from one pion correlator.** For a finite connected spatial graph and infinite time the transverse pion sum sees the full gap. At fixed temporal coupling a volume-uniform gap is equivalent to a bounded transverse susceptibility. An exponential time weight tests a physical gap under refinement. [Manuscript](gap.md) · [PDF](gap.pdf) · [Independent rotor and two-site calculations](transfer.py)
+
+**After the cutoff is removed**, the lowest level of an approximant can lose its overlap with a fixed physical field. [Theorem 3](gap.md#8-the-gap-of-the-limiting-field-from-one-local-pion) works directly with the surviving correlations. With the common normalization and local moment bounds there, a single nonnegative local pion test still sees the whole vacuum gap. At zero external field the even excited spectrum is bounded below by twice the pion threshold. These conclusions concern the reconstructed spin-field space.
 
 ## Matched comparison
 
