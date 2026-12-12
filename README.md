@@ -55,6 +55,12 @@ The [matched comparison](papers/pion-range/paper.md#7-matching-a-mass-and-a-stif
 
 [Gap proof PDF](lattice/pion-spin/gap.pdf) · [Continuum constructions PDF](papers/pion-range/paper.pdf) · [Numerical checks and reproduction](papers/pion-range/)
 
+### Can pions recover the scalar that appears in the limit?
+
+In the free triplet example, the scalar is independent. At zero source in the interacting example, a reflection reverses the scalar while fixing the pions, so every odd scalar state stays hidden. At weak positive coupling **and** nonzero source in the two-dimensional quartic limit, the answer changes. The [local reconstruction proof](papers/longitudinal-pion/paper.md) first recovers the scalar square from a nearby pair of pion insertions. Splitting two such squares and subtracting the known short-distance terms recovers the scalar itself. At most four pion factors suffice for a single scalar insertion. Arbitrary histories then span the full vacuum Hilbert space.
+
+The proof uses the field equation and short-distance estimates. It needs no positive lower bound on the gap. Within that model family, separated pion two- and four-point measurements determine the quartic coupling, reference mass and magnitude of the source. Its sign is a choice of longitudinal orientation. [PDF](papers/longitudinal-pion/paper.pdf) · [Subtraction checks](papers/longitudinal-pion/checks.py)
+
 ### Starting from quarks, gauge fields or prescribed microscopic moments
 
 | Theory | Continuum conclusion | Limit on the gap inference |

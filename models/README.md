@@ -25,6 +25,8 @@ The [standalone spin action](../lattice/pion-spin/) has only pion variables. Its
 
 [Spin, fixed-distance and binding comparisons for the fourth dimension](../papers/four-dimensions/paper.md) · [PDF](../papers/four-dimensions/paper.pdf)
 
+In the two-dimensional compact-spin construction, a [scalar reconstruction from pion histories](../papers/longitudinal-pion/paper.md) shows where equivalence depends on the source and interaction. At nonzero source and weak positive coupling the pion history space is the full interacting vacuum space. Both a vanishing source and the Gaussian endpoint lose states, even though the gap can stay positive.
+
 ## Continuum in one spatial dimension
 
 | Theory | Bosonic description | Scope and first missing state |
