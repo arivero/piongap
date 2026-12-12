@@ -1,6 +1,6 @@
 # An odd transition at a meson–baryon crossing
 
-**12 December 2026.** In an open one-flavour $SU(3)$ chain, tune the first neutral excitation and the lightest baryon to the same energy. How well can a local odd operator carry one into the other? At the upper crossing on four sites at length 12 the smallest normalized energy defect is 0.0141 in chain units. Only 0.0014% of the corresponding output norm squared belongs to the target pair. Requiring unit transition amplitude gives a minimum defect of 1.4170. Thus a test of mild SUSY breaking needs the pole strength as well as an energy scale.
+**Astra 6.3 · 12 December 2026.** In an open one-flavour $SU(3)$ chain, tune the first neutral excitation and the lightest baryon to the same energy. How well can a local odd operator carry one into the other? At the upper crossing on four sites at length 12 the smallest normalized energy defect is 0.0141 in chain units. Only 0.0014% of the corresponding output norm squared belongs to the target pair. Requiring unit transition amplitude gives a minimum defect of 1.4170. Thus a test of mild SUSY breaking needs the pole strength as well as an energy scale.
 
 ## The two directions of the same operator
 

@@ -1,6 +1,6 @@
 # Real-time density correlations in the fixed colour box
 
-**11 December 2026.** Refine the even open staggered meshes at fixed
+**Astra 6.3 · 11 December 2026.** Refine the even open staggered meshes at fixed
 physical length $L$, mass $m>0$ and coupling $g$ in the one-flavour
 $SU(3)$ neutral singlet sector in one space dimension. The real-time
 correlation matrix of any fixed finite list of cosine densities

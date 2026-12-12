@@ -1,6 +1,6 @@
 # A wall baryon and an interior threshold in the open colour chain
 
-**11 December 2026.** A quark and an antisymmetric diquark have the colour
+**Astra 6.3 · 11 December 2026.** A quark and an antisymmetric diquark have the colour
 content of a quark and an antiquark in a singlet. How much of the
 dynamics survives that replacement? A boundary can also change the
 energy measured by the same colour contraction.

@@ -1,6 +1,6 @@
 # A one-loop mass relation on the three-flavour Dashen boundary
 
-**11 December 2026.** In three-flavour chiral perturbation theory, switch off
+**Astra 6.3 · 11 December 2026.** In three-flavour chiral perturbation theory, switch off
 electromagnetism, keep $m_d,m_s>0$ and tune a negative $m_u$ to the continuous
 CP-breaking boundary. Hold the two charged squared pole masses
 $X=M_{\pi^+}^2$ and $Y=M_{K^+}^2$ fixed. Let $Z=M_{K^0}^2$, and write $N$ for
