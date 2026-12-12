@@ -31,6 +31,14 @@ time slices. It recovers the exact gap of a two-dimensional
 Wilson circle and gives a distinct, unresolved estimate
 in four dimensions.
 
+Exact conditional heat baths admit a similar shifted inverse
+by cancelling couplings between commuting updates. This gives
+a physical rate for a single-link threshold of order $a^2$.
+For blocks of fixed physical size we compute the full relaxation
+gap of a massive Gaussian chain. Overlap keeps it positive
+while disjoint cells freeze the interface, even for an
+observable with its time translate subtracted.
+
 ## 1. Which part of the pion proof can be used?
 
 In a [compact pion construction](https://github.com/arivero/piongap/blob/273eca5b7cf701a4f74318c7bfe773e39376ae57/papers/pion-range/paper.md#4-a-mass-from-the-spin-constraint-including-in-four-dimensions)
@@ -453,7 +461,13 @@ $$
 when positive, by applying it to nonconstant scalar
 eigenfunctions. This verifies a volume-independent
 relaxation bound for $\beta<N^2/48$. No optimal
-strong-coupling range is claimed. The pointwise estimate
+strong-coupling range is claimed. To compare with
+[Shen, Zhu and Zhu, (1.3)](https://arxiv.org/pdf/2204.12737#page=4),
+their coefficient of the unnormalized real trace is
+$N\beta_{\rm SZZ}$, ours $\beta/N$. Thus
+$\beta_{\rm SZZ}=\beta/N^2$. Their four-dimensional $SU(N)$
+range has the same endpoint, $\beta<3/16$ for $SU(3)$.
+The pointwise estimate
 loses its sign as the Wilson history goes to weak bare
 coupling. At that end (14) remains a dynamical question.
 
@@ -1137,7 +1151,301 @@ particular sufficient test for (21) need not invalidate
 the prediction route.
 
 
-## 9. What would move the Yang–Mills question?
+## 9. Exact conditional updates on links and overlapping blocks
+
+The research note *Wilson observable relaxation at a fixed
+physical scale* (12 December 2026), supplied for this revision,
+proposes exact overlapping heat baths with disappearing
+slow weight. It also gives the disjoint Gaussian interface
+example below. We combine that proposal with Sections 3 and 5,
+derive a square-root rate for the conditional updates themselves
+and calculate the full Gaussian relaxation gap with overlap.
+For related square-root clustering estimates assuming a global
+gap in local frustration-free Hamiltonians see
+[Gosset and Huang](https://arxiv.org/abs/1509.06360).
+Here we keep the spectral remainder of each observable.
+
+### A projection version of the shifted inverse
+
+Let $E_i$ condition on the exterior of a link set $R_i$
+under (12). The sets may overlap. Give update $i$ a
+configuration-independent rate $r_i>0$ and put
+$$
+     Q_i=I-E_i,\qquad A_{\rm h}=\sum_i r_i Q_i,\qquad
+     (df)_i=\sqrt{r_i}\, Q_i f .
+ \tag{32}
+$$
+This $d$ is a difference operator. The $Q_i$ are orthogonal
+projections, so $d^*d=A_{\rm h}$. Each conditional expectation
+preserves the gauge-invariant space since the gauge action
+preserves the law and the exterior sigma algebra. Its exact
+quadratic form contribution is $r_i$ times the expected
+conditional variance inside $R_i$.
+
+Join two updates when their regions intersect or a plaquette
+meets both. Nonadjacent updates commute. Indeed conditional
+on the exterior of their union, no plaquette couples them,
+so the two conditional draws factor. Assign time labels $t_i$
+on a periodic circle, scaled so adjacent labels differ by
+at most one in periodic distance. Choose $J_{\rm h}>0$ with
+$$
+ J_{\rm h}\ge \max_i\sum_{j\sim i:\,t_j\ne t_i}\sqrt{r_i r_j}.
+$$
+Write $d_0$ for the minimum distance of the time labels of
+updates meeting the two supports. These may be supersets of
+the supports of $dF,dG$ in the update index.
+
+**Theorem 5.** For $F,G$ in $L^2(\omega)$ and $\lambda>0$,
+put $s(F)=\|\mathbf1_{[0,\lambda)}(A_{\rm h})(F-\omega F)\|_2$.
+Then
+$$
+ \begin{split}
+ |\operatorname{Cov}(F,G)|
+   &\le 4 e^{-\alpha d_0/2}\sigma_F\sigma_G+s(F)s(G),\\
+ \alpha&=\operatorname{arcosh}(1+\lambda/(2J_{\rm h})) .
+ \end{split}
+ \tag{33}
+$$
+No uniform gap in the heat bath is needed. In particular
+the prefactor has no sum of cell oscillations.
+
+*Proof.* The positive operator $dd^*$ on the direct sum of
+copies of $L^2(\omega)$ has long-range off-diagonal entries.
+Cancel them without changing its action on gradients. For
+each unordered nonadjacent pair $i<j$ introduce a row of $C$
+given by
+$$
+      (Cv)_{ij}=\sqrt{r_j}\,Q_j v_i-\sqrt{r_i}\,Q_i v_j .
+$$
+Commutation gives $Cd=0$. Hence
+$$
+        B=dd^*+C^*C\ge0,\qquad Bd=d A_{\rm h}.
+ \tag{34}
+$$
+For such a pair the $ij$ entry of $dd^*$ is
+$\sqrt{r_i r_j} Q_iQ_j$ and that of $C^*C$ is
+$-\sqrt{r_i r_j} Q_jQ_i$. They cancel. On an adjacent pair
+the first entry remains, with norm at most $\sqrt{r_i r_j}$.
+The diagonal commutes with every scalar weight on the labels.
+
+Use $M=B+\lambda$ and the weight of Section 3 on these labels.
+The change in the Hermitian part is bounded by
+$J_{\rm h}(\cosh\alpha-1)=\lambda/2$, by the same row and
+column argument. This proves (9). With $F_0=F-\omega F$,
+$$
+ \|M^{-1/2}dF\|^2
+  =\langle F_0,A_{\rm h}(A_{\rm h}+\lambda)^{-1}F_0\rangle
+  \le \sigma_F^2 .
+$$
+Thus the first $k$ terms of (11) together cost at most
+$2^{k+1}e^{-\alpha d_0}\sigma_F\sigma_G$. The remainder
+costs at most $2^{-k}\sigma_F\sigma_G+s(F)s(G)$, including
+any centred zero mode. Take $k=\lfloor\alpha d_0/(2\log2)\rfloor$.
+All the operators used here are bounded on a finite lattice.
+The proof also works for continuous spectral measures.
+$\square$
+
+### Two physical scales for the Wilson law
+
+With **single links** resampled at rate one, $J_{\rm h}=6$
+works, by the different-time count in Section 4. If the slow
+weight vanishes at $\lambda_a=c_{\rm h}a^2$ in the sense
+specified below, the resulting physical rate in units
+$\hbar=c_{\rm light}=1$ is
+$$
+      \gamma_{\rm link}=
+          \lim_{a\downarrow0}\frac{\operatorname{arcosh}
+                      (1+c_{\rm h}a^2/12)}{2a}
+          =\frac12\sqrt{c_{\rm h}/6}.
+ \tag{35}
+$$
+A bound linear in $\lambda_a$ per lattice step would lose
+this rate. There is no factor $\beta$ in (35). This generator
+uses conditional resampling rather than the link metric in
+(14). No comparison of the two relaxation thresholds is assumed.
+
+For **overlapping physical blocks**, partition the torus into
+cells of side $\ell_a=M_a a\to\ell>0$, assigning each positive
+link by its initial site. Take compatible periodic tilings on the
+chosen history, with many cells in each direction on the volume
+tail. One update at $z$ resamples all links of the sixteen cells
+$z+\{0,1\}^4$ jointly, conditional on their exterior. Use rate
+$1/16$ for each update, hence unit covering rate per cell.
+The anchor offsets of adjacent updates have sup norm at most
+two. With labels $z_4/2$ and the corresponding periodic metric,
+at most $4\cdot 5^3=500$ offsets change the time label. Thus
+$J_{\rm h}=500/16$ suffices. For fixed temporal support widths
+and delay $t$, $d_0\ge t/(2\ell_a)-O(1)$ once the period is
+large enough at that delay. A fixed dimensionless $\lambda>0$
+gives
+$$
+      \gamma_{\rm block}=
+       \frac1{4\ell}\operatorname{arcosh}(1+2\lambda/125).
+ \tag{36}
+$$
+Scaling every update rate and threshold by the same positive
+factor leaves $\alpha$ unchanged.
+
+**Corollary 6.** Under the matching and phase hypotheses of
+Section 5, use the same $D_k=P_k-\tau_uP_k$. For either heat
+bath require one common threshold as above and
+$$
+ \limsup_R\limsup_a
+       \|\mathbf1_{[0,\lambda_a)}(A_{\rm h})D_k\|_2^2=0
+ \tag{37}
+$$
+for every sufficiently large fixed $k$, with $\lambda_a=\lambda$
+for (36). It suffices to test the original placement of $D_k$.
+Indeed translate the entire reflected pairing by $-nu$ under
+the Wilson law, leaving $D_k$ on the right. On the other side
+the slow norm is bounded by the ordinary norm, at most
+$2C_{F,k}$, even if the tiling breaks reflection and fine
+translation symmetry. For complex words take the conjugation
+required by the Hilbert-space pairing. The bath commutes with
+complex conjugation.
+
+For all matched words the conclusion is $\Delta\ge\gamma$,
+using (35) or (36). For just the matched total $T^E_{44}$
+increment, under the [local charge and spectral hypotheses of
+the energy-density theorem](https://github.com/arivero/piongap/blob/786ea7edeb4cc284fcaedb425eba928bd148f025/papers/energy-density-gap/paper.md#L657-L783),
+it is $\Delta\ge\gamma/2$. Multiply these rates by
+$\hbar c_{\rm light}$ to express the bound as energy.
+
+Indeed (33) gives the exponential estimate for the reflected
+second differences at fixed $k$. The finite constant from
+the support offset and the two variances may depend on $k$.
+Reflection positivity of the **Wilson law** gives (19) as in
+Section 5, independently of any symmetry breaking by the
+update schedule. Only then remove $k$ at fixed delays. The
+filter $(1-e^{-uE})^2$ also kills a stationary contribution
+from mixing vacuum phases. The full-family proof uses density.
+For the single label apply the factor-two theorem after
+recovering the threshold in each phase. Neither conclusion
+requires a cutoff-independent supremum bound as $k$ grows.
+
+For example, write $v_s=e^{-sA_{\rm h}/\lambda_a}D_k$.
+One sufficient input for a threshold $\theta\lambda_a$ with
+any fixed $0<\theta<1$ is
+$$
+ \lambda_a^{-1}\sum_i r_i\|Q_i v_s\|^2
+      \ge \|v_s\|^2-\epsilon_{k,a,R}
+      \qquad(s\ge0),\qquad
+ \limsup_R\limsup_a\epsilon_{k,a,R}=0 .
+ \tag{38}
+$$
+Use the reduced threshold also in (35) or (36).
+The squared norm is bounded by
+$e^{-2s}\|D_k\|^2+(1-e^{-2s})\epsilon_{k,a,R}$.
+The projection weight below $\theta\lambda_a$ is at most
+$e^{2\theta s}\|v_s\|^2$. Take the ordered limits first and
+then let $s$ grow. Checking (38) at $s=0$ alone gives no such
+conclusion. All these weak-coupling Wilson inputs remain open.
+
+### An exact test of the interfaces
+
+Take the periodic one-dimensional Gaussian chain with action
+$$
+     \frac1{2a}\sum_j(\phi_{j+1}-\phi_j)^2+
+             \frac{m^2a}{2}\sum_j\phi_j^2,\qquad m>0 .
+$$
+Use at least four cells of $M$ sites, with $Ma\to\ell>0$.
+Let $w=1,2$ and update each window of $w$ consecutive whole
+cells at rate $1/w$. The physical transfer exponent
+$\kappa/a$, where $\kappa=2\operatorname{arsinh}(ma/2)$,
+tends to $m$ in both cases.
+
+For $w=1$ put $F=\phi_0+\phi_1$ across a cell seam.
+The conditional variance of either endpoint when its cell is
+resampled is at most $a$, by the crossing spring with its
+outside endpoint fixed. Equivalently minimize the positive
+quadratic form over the other interior values. The conditional
+variance bound passes to $W=\tanh F$ by applying the Lipschitz
+bound to two independent conditional copies. Hence
+$\langle W,A_{\rm h}W\rangle\le2a$. For the difference
+$D=W-\tau_{Ma}W$ across two consecutive seams,
+$$
+      \|\mathbf1_{[\lambda,\infty)}(A_{\rm h})D\|^2
+             \le 8a/\lambda ,\qquad \lambda>0 .
+ \tag{39}
+$$
+This follows by the triangle inequality for the form norm.
+The variance of $D$ stays positive. For example, on a period
+of $n$ sites the covariance at separation $0\le j\le n$ is
+$$
+  \frac{a}{2\sinh\kappa}
+     \frac{e^{-j\kappa}+e^{-(n-j)\kappa}}{1-e^{-n\kappa}},
+$$
+by solving the three-term recurrence. The two limiting seam
+values have correlation strictly below one, also on the
+subsequent infinite line. Thus even a bounded time difference
+can keep all its limiting weight below every fixed positive
+threshold. This example concerns a particular family of
+observables. It does not rule out all choices of probes.
+
+**Proposition 7.** At unit covering rate the full Gaussian
+heat-bath gap is $1-q_w$, where
+$$
+ \begin{split}
+ q_1&=\frac{\cosh((M-1)\kappa/2)}
+                  {\cosh((M+1)\kappa/2)},\\
+ q_2&=\frac{\cosh((M-1/2)\kappa)+\cosh(\kappa/2)}
+                  {2\cosh((M+1/2)\kappa)} .
+ \end{split}
+ \tag{40}
+$$
+Consequently the disjoint gap tends to zero and the overlapping
+gap tends to $(1-\operatorname{sech}(m\ell))/2>0$ uniformly
+in the number of cells.
+
+*Proof.* On linear functions each update replaces the interior
+values by their conditional means. Let $P$ denote the matrix
+mapping the vector of site values to the means averaged over
+the $w$ windows covering each site. Thus $A_{\rm h}$ applied
+to the column of site variables gives $(I-P)\phi$.
+In a window of $wM$ sites the mean at interior offset
+$j=1,\ldots,wM$ is the solution of the homogeneous precision
+recurrence with given exterior endpoints. The coefficients
+of the left and right endpoint values are respectively
+$$
+  \frac{\sinh((wM+1-j)\kappa)}{\sinh((wM+1)\kappa)},
+  \qquad
+  \frac{\sinh(j\kappa)}{\sinh((wM+1)\kappa)} .
+$$
+Their sum is
+$\cosh((j-(wM+1)/2)\kappa)/\cosh((wM+1)\kappa/2)$.
+Average it at offsets $j=i+lM$, $0\le l<w$, for site
+$i=1,\ldots,M$ in its cell. Convexity and symmetry give a
+maximum at the first and last sites, exactly $q_w$ in (40).
+Only such sites occur as columns with nonzero entries of
+$P$. Its restriction to these rows and columns therefore
+has constant row sum $q_w$. Ordering those sites first gives
+a block triangular matrix with other diagonal block zero.
+Nonnegativity and the row-sum bound show that its spectral
+radius is $q_w$, attained as an eigenvalue.
+
+For completeness let $P_z$ be the orthogonal projection on
+linear variables spanned by the exterior of window $z$, with
+inner product from the covariance. On homogeneous Gaussian
+chaos of degree $n\ge1$, conditional expectation acts as the
+restriction of $P_z^{\otimes n}$ to symmetric tensors. Indeed
+conditioning the Wick exponential of a linear variable
+replaces that variable by its orthogonal projection, since
+the independent residual exponential has mean one. Compare
+coefficients and polarize. On the full tensor power,
+$$
+       I-P_z^{\otimes n}\ \ge\ (I-P_z)\otimes I^{\otimes(n-1)} .
+$$
+Sum with weights $1/w$ before restricting the forms.
+The linear gap therefore bounds every nonconstant chaos from
+below. The linear eigenfunction attains it. Gaussian polynomial
+density and (40) give the result. $\square$
+
+The exact overlap result is for a Gaussian field. On the Wilson
+law one still has to control the conditional means or the slow
+weight of the matched increments. The existence of a conditional
+draw at every finite cutoff gives neither estimate.
+
+## 10. What would move the Yang–Mills question?
 
 For a specified vacuum, either (3), (27) or (28) would
 answer the gap question exactly. For a possible proof
@@ -1179,8 +1487,12 @@ physical gap question open.
 The conditional prediction tests (21) and (24) are
 alternative sufficient estimates at one physical grid
 spacing. They avoid the choice of a Langevin metric.
-All the Wilson tests require control on a family reaching
-the full physical space. A bound for the scalar stress
+The heat-bath tests (35)–(38) give a further choice of
+dynamics, including overlapping updates at a fixed physical
+scale. The all-word versions use density. For each of these
+routes one can instead test the matched total energy density
+under the implementing-charge hypotheses, paying a factor
+of two in the lower bound. A bound for the scalar stress
 trace alone addresses only its spectral support. The
 pointwise curvature calculation in Section 4 does not yet
 give the needed estimate on the weak-coupling histories.
@@ -1188,7 +1500,7 @@ No pion mass, quark mass or positive probability of an
 individual gauge configuration is an input to a solution
 of that remaining problem.
 
-## 10. Finite checks
+## 11. Finite checks
 
 The companion `checks.py` verifies the shifted inverse
 identity on an inhomogeneous Gaussian ring, including
@@ -1228,3 +1540,21 @@ $1/8,1/16,1/32,1/64$, the exact first Wilson energy from
 (30) decreases from $1.005221$ to $1.000081$.
 This tests the normalization of a specific gauge example.
 No four-dimensional Wilson measurement is inferred.
+
+For (32)–(34) the script constructs every conditional
+projection for an interacting six-spin Ising ring with
+one- and two-site updates. It checks cancellation, the
+intertwining identity, the weighted form bound and the
+resolvent remainder. For (40) it independently assembles
+conditional covariances by inverting precision submatrices
+on a six-cell Gaussian ring at $m=\ell=1$. The generalized
+eigenvalues relative to the full covariance give the linear
+gap. The last column uses the difference of two linear seam
+sums separated by two cells with disjoint updates.
+
+| Sites per cell | Disjoint gap | Overlapping gap | Increment quotient |
+|---:|---:|---:|---:|
+| 4 | 0.108197 | 0.289518 | 0.250750 |
+| 16 | 0.028454 | 0.206695 | 0.070305 |
+| 64 | 0.007194 | 0.183801 | 0.018157 |
+| Limit | 0 | 0.175973 | 0 |

@@ -132,7 +132,108 @@ def clamped_doubling():
     print("Threshold test and suppressed light level: pass")
 
 
+def heat_bath_projections():
+    """Build the whole probability space of a six-site interacting Ising ring."""
+    n = 6
+    states = np.array(list(product((-1., 1.), repeat=n)))
+    prob = np.exp(.84 * np.sum(states * np.roll(states, 1, axis=1), axis=1))
+    root = np.sqrt(prob / prob.sum())
+    dim = len(states)
+    eye = np.eye(dim)
+    for width in (1, 2):
+        regions = [{(i + j) % n for j in range(width)} for i in range(n)]
+        # In counting coordinates, a conditional average on each exterior
+        # fibre is the orthogonal projection onto its square-root density.
+        ds = []
+        for region in regions:
+            exterior = states[:, sorted(set(range(n)) - region)]
+            same = (exterior[:, None] == exterior[None, :]).all(axis=-1)
+            e = same * np.outer(root, root) / (same @ (root**2))[:, None]
+            np.testing.assert_allclose(e @ e, e, atol=1e-14)
+            ds.append(eye - e)
+        d = np.vstack(ds) / np.sqrt(width)
+        a = d.T @ d
+        b = d @ d.T
+        distance = np.minimum(np.arange(n), n - np.arange(n))
+        for i in range(n):
+            for j in range(i):
+                if distance[i-j] > width:
+                    curl = np.zeros((dim, n*dim))
+                    curl[:, i*dim:(i+1)*dim] = ds[j] / np.sqrt(width)
+                    curl[:, j*dim:(j+1)*dim] = -ds[i] / np.sqrt(width)
+                    b += curl.T @ curl
+        np.testing.assert_allclose(b @ d, d @ a, atol=2e-14)
+        assert linalg.eigvalsh(b, subset_by_index=[0, 0])[0] > -1e-12
+        for i in range(n):
+            for j in range(i):
+                if distance[i-j] > width:
+                    block = b[i*dim:(i+1)*dim, j*dim:(j+1)*dim]
+                    np.testing.assert_allclose(block, 0., atol=1e-14)
+
+        # A nonempty low interval. Check the weighted inverse before
+        # estimating the covariance with its actual spectral remainder.
+        vals, vecs = linalg.eigh(a)
+        lam = (vals[1] + vals[vals > vals[1] + 1e-8][0]) / 2
+        alpha = np.arccosh(1 + lam / 4)  # J = 2*width/width
+        weights = np.exp(alpha * np.repeat(distance / width, dim))
+        m = b + lam * np.eye(n*dim)
+        wm = weights[:, None] * m / weights[None, :]
+        coercive = (wm + wm.T - m) / 2
+        assert linalg.eigvalsh(coercive, subset_by_index=[0, 0])[0] >= -1e-12
+        f, g = (root * states[:, i] for i in (0, n // 2))
+        low = vecs[:, vals < lam]
+        slow = np.linalg.norm(low.T @ f) * np.linalg.norm(low.T @ g)
+        assert 0 < slow < 1
+        dist = min(distance[(i-j) % n] for i, ri in enumerate(regions) if 0 in ri
+                   for j, rj in enumerate(regions) if n//2 in rj) / width
+        assert abs(f @ g) <= 4 * np.exp(-alpha * dist / 2) + slow
+        term, remainder, total = d @ g, g, 0.
+        for _ in range(4):
+            term = linalg.solve(m, term, assume_a="pos")
+            total += (d @ f) @ term
+            term *= lam
+            remainder = lam * linalg.solve(a + lam * eye, remainder, assume_a="pos")
+            np.testing.assert_allclose(total + f @ remainder, f @ g, atol=1e-12)
+    print("Conditional projections, curl cancellation and shifted inverse passed")
+
+
+def gaussian_cells():
+    """Compute heat-bath spectra from Gaussian precision submatrices."""
+    print("Sites per cell, disjoint gap, overlapping gap, disjoint increment quotient")
+    for size in (2, 4, 8, 16, 32, 64):
+        n = 6 * size
+        spacing = 1. / size  # mass and physical cell side both one
+        kappa = 2 * np.arcsinh(spacing / 2)
+        eye = np.eye(n)
+        precision = ((2 + spacing**2)*eye - np.roll(eye, 1, axis=0)
+                     - np.roll(eye, -1, axis=0)) / spacing
+        cov = linalg.inv(precision)
+        f = eye[0] + eye[-1]
+        f -= np.roll(f, 2*size)
+        gaps = []
+        for width in (1, 2):
+            form = np.zeros_like(precision)
+            for cell in range(6):
+                idx = (cell*size + np.arange(width*size)) % n
+                ix = np.ix_(idx, idx)
+                form[ix] += linalg.inv(precision[ix]) / width
+            gap = linalg.eigvalsh(form, cov)[0]
+            if width == 1:
+                q = np.cosh(kappa*(size-1)/2) / np.cosh(kappa*(size+1)/2)
+                assert f @ form @ f <= 8 * spacing
+                quotient = f @ form @ f / (f @ cov @ f)
+            else:
+                q = ((np.cosh(kappa*(size-.5)) + np.cosh(kappa/2))
+                     / (2*np.cosh(kappa*(size+.5))))
+            np.testing.assert_allclose(gap, 1-q, atol=2e-12, rtol=0)
+            gaps.append(gap)
+        print(size, *gaps, quotient)
+    assert gaps[0] < .01 and gaps[1] > .17 and quotient < .025
+
+
 if __name__=="__main__":
+    heat_bath_projections()
+    gaussian_cells()
     clamped_doubling()
     shifted_inverse()
     gaussian()
