@@ -7,7 +7,7 @@ CHAINS = lattice/staggered-hadrons
 CHAIN_NOTES = $(COLOUR_BOX)/massive-determinant.pdf $(COLOUR_BOX)/complementary-minors.pdf $(CHAINS)/folded-baryon.pdf $(COLOUR_BOX)/baryon-resolution.pdf $(COLOUR_BOX)/charge-supercurrent.pdf
 FLAVOUR_NOTES = papers/charged-supercurrents/paper.pdf models/su3_nf3_4d_chiral/anomalous-residues.pdf models/su3_nf3_4d_chiral/axial-volumes.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf
 DENSITY_NOTES = $(addprefix $(COLOUR_BOX)/,single-slice-density.pdf density-response.pdf local-density.pdf bulk-density.pdf)
-EQUIVALENCE = papers/pion-algebra/paper.pdf papers/schwinger-pions/paper.pdf papers/two-pion-energy/paper.pdf
+EQUIVALENCE = papers/pion-algebra/paper.pdf papers/schwinger-pions/paper.pdf papers/two-pion-energy/paper.pdf models/su2_nf2_4d_wilson/fiveplet.pdf
 .PHONY: papers
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
