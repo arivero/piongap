@@ -6,8 +6,9 @@ COLOUR_BOX = papers/fixed-box-continuum
 CHAINS = lattice/staggered-hadrons
 CHAIN_NOTES = $(COLOUR_BOX)/massive-determinant.pdf $(COLOUR_BOX)/complementary-minors.pdf $(CHAINS)/folded-baryon.pdf $(COLOUR_BOX)/baryon-resolution.pdf $(COLOUR_BOX)/charge-supercurrent.pdf
 FLAVOUR_NOTES = papers/charged-supercurrents/paper.pdf models/su3_nf3_4d_chiral/anomalous-residues.pdf models/su3_nf3_4d_chiral/axial-volumes.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf
+DENSITY_NOTES = $(addprefix $(COLOUR_BOX)/,single-slice-density.pdf density-response.pdf local-density.pdf bulk-density.pdf)
 .PHONY: papers
-papers: $(PDFS) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
+papers: $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/reverse-link-meson/paper.pdf: papers/reverse-link-meson/paper.md
@@ -41,7 +42,7 @@ papers/%.pdf: %.md
 	$(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o "$@" "$<"
 lattice/staggered-hadrons/susy-crossing.pdf: lattice/staggered-hadrons/susy-crossing.md
 	cd lattice/staggered-hadrons && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o susy-crossing.pdf susy-crossing.md
-$(CHAIN_NOTES) $(FLAVOUR_NOTES): %.pdf: %.md
+$(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES): %.pdf: %.md
 	cd $(@D) && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o $(@F) $(<F)
 lattice/staggered-hadrons/light-chain.pdf: lattice/staggered-hadrons/light-chain.md lattice/staggered-hadrons/light-comparison.png
 	cd $(@D) && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o $(@F) $(<F)
@@ -50,3 +51,6 @@ lattice/staggered-hadrons/light-comparison.png: lattice/staggered-hadrons/light_
 $(COLOUR_BOX)/baryon-resolution.pdf: $(COLOUR_BOX)/baryon-filter.png
 $(COLOUR_BOX)/baryon-filter.png: $(COLOUR_BOX)/baryon_filter.py
 	python3 $<
+$(COLOUR_BOX)/local-density.pdf: $(COLOUR_BOX)/local-density.png
+$(COLOUR_BOX)/local-density.png: $(COLOUR_BOX)/local_density_plot.py $(COLOUR_BOX)/local_density_exact.py
+	python3 $(COLOUR_BOX)/local_density_plot.py
