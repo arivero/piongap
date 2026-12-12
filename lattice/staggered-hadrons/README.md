@@ -72,3 +72,5 @@ The [mild SUSY-breaking test](susy-crossing.md) reuses the [mass brackets](resul
 ~~~sh
 OPENBLAS_NUM_THREADS=1 python3 susy_crossing.py
 ~~~
+
+[The tangent crossings](tangent-crossing.md) test the two logarithmic mass responses as well as equality of the two gaps. The [solver](tangent_crossing.py) checks curvature by two methods and tests the predicted splitting into two crossings. The [Fock oracle](tangent_oracle.py) supplies an independent dense calculation on four sites. [Data](results/tangent-crossings.jsonl) · [PDF](tangent-crossing.pdf)

@@ -56,6 +56,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **Testing mild SUSY breaking at a meson–baryon crossing.** At eight finite-chain crossings we vary a local odd operator, test its energy mismatch in both directions and measure the fraction of its strength on the degenerate pair. Fixing the transition amplitude exposes solutions with small mismatch but negligible pair weight. [Calculation](lattice/staggered-hadrons/susy-crossing.md) · [PDF](lattice/staggered-hadrons/susy-crossing.pdf) · [Reproducer](lattice/staggered-hadrons/susy_crossing.py)
 
+**Equal energies and equal mass response.** Tuning length and quark mass produces a tangent meson–baryon crossing on four through ten sites. Two nearby crossings separate as the square root of the length change. On ten sites, the best local pair share remains below one half. [Calculation](lattice/staggered-hadrons/tangent-crossing.md) · [PDF](lattice/staggered-hadrons/tangent-crossing.pdf) · [Four sizes](lattice/staggered-hadrons/results/tangent-crossings.jsonl)
+
 ## Four-dimensional flavour tests
 
 **What two pions reveal about a diquark pair.** In two-colour theory with equal Dirac masses, two pion-pair correlators determine the neutral diquark-pair correlator and its mixing with the pions. In a positive vacuum theory the two diagonal pair sources have the same spectral support. A four-dimensional Wilson calculation tests Gaussian factorization on 19,456 replayed configurations. The fifth component supplies an independent orientation test. [Derivation and data](models/su2_nf2_4d_wilson/fiveplet.md) · [PDF](models/su2_nf2_4d_wilson/fiveplet.pdf) · [Reproduction](models/su2_nf2_4d_wilson/README.md#reproducing-the-pair-test)
