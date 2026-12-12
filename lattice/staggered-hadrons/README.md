@@ -38,3 +38,11 @@ OPENBLAS_NUM_THREADS=1 python3 free_comparison.py --output /tmp/free-comparison.
 OPENBLAS_NUM_THREADS=2 python3 twelve_site_frame.py --output /tmp/twelve-site-frame.json
 OPENBLAS_NUM_THREADS=2 python3 twelve_site_angles.py --caps 160 185 210 230 250 --output /tmp/twelve-site-angles.json
 ~~~
+
+## Odd transitions between the neutral and baryon sectors
+
+The [mild SUSY-breaking test](susy-crossing.md) reuses the [mass brackets](results/crossings-small.json) from [the sector scan](sector_crossing.py). A normalized commutator measures the energy mismatch of the whole operator image. A second minimization fixes the desired meson–baryon matrix element to unit strength. The [vortex residue calculation](https://github.com/arivero/qcdstring/blob/1bddf719c065d3c8af22d284c2dee0dff71f8b31/outputs/1995-electric-string-corollary/massive-superpartner.md#a-residue-test-for-mild-susy-breaking) supplies a comparison where a specified supersymmetric theory fixes the leading pole splittings.
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 susy_crossing.py
+~~~
