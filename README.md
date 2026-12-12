@@ -6,6 +6,10 @@ Can the low-energy spectrum of massive QCD be bounded from below by matching gau
 
 Choose a gauge group, number of dynamical flavours and dimension in the [model directory](models/). It covers Abelian mesons and mass mixing, one- and two-flavour two-colour theory, gauged electric charges on the colour doublets, and the three-colour chains and continuum targets.
 
+**Can two baryon-charged supercurrents translate the full theory?** The massless interval gives an exact doublet. In four dimensions the cubic flavour anomaly tests a symmetric endpoint, while a five-pion amplitude and a thermal inequality test proposed massless partners. [Analysis](papers/charged-supercurrents/paper.md) · [PDF](papers/charged-supercurrents/paper.pdf) · [Checks](papers/charged-supercurrents/checks.py) · [DualSM current test](https://github.com/arivero/dualsm/blob/c084cd667c4334e32b3e3c155f97aed751f79abc/papers/paper-3-emergent-susy-lattice/FERMION-WARD.md)
+
+**Reading the cubic anomaly from two neutral poles.** Two external vector sources and a specified axial combination cancel the first chiral correction on the positive $1:4:9$ ray. The level is also accessible at two spacelike momenta. [Derivation](models/su3_nf3_4d_chiral/anomalous-residues.md) · [PDF](models/su3_nf3_4d_chiral/anomalous-residues.pdf)
+
 **The baryon current at positive mass.** The squared norm of the bare mode grows as $3(mL/\pi)^2\log(N+1)/4$. Its strength spreads uniformly in log energy. Rotating the signed orbitals restores a finite meson–baryon transition. [Spectral law and order of limits](papers/fixed-box-continuum/massive-determinant.md) · [PDF](papers/fixed-box-continuum/massive-determinant.pdf) · [Free calculation](lattice/staggered-hadrons/massive_determinant.py)
 
 **A bilinear and a four-quark probe in the massless box.** Complementary colour minors have identical colour dynamics. Their charge oscillators give a positive sum of shifted copies of the bilinear spectrum, with a calculable wall term. [Derivation and mesh prescription](papers/fixed-box-continuum/complementary-minors.md) · [PDF](papers/fixed-box-continuum/complementary-minors.pdf)
