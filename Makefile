@@ -8,7 +8,7 @@ CHAIN_NOTES = $(CHAINS)/tangent-crossing.pdf $(COLOUR_BOX)/massive-determinant.p
 FLAVOUR_NOTES = papers/charged-supercurrents/paper.pdf models/su3_nf3_4d_chiral/anomalous-residues.pdf models/su3_nf3_4d_chiral/axial-volumes.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf
 DENSITY_NOTES = $(addprefix $(COLOUR_BOX)/,single-slice-density.pdf density-response.pdf local-density.pdf bulk-density.pdf)
 EQUIVALENCE = papers/pion-algebra/paper.pdf papers/schwinger-pions/paper.pdf papers/two-pion-energy/paper.pdf models/su2_nf2_4d_wilson/fiveplet.pdf
-UV_NOTES = papers/pion-uv/paper.pdf papers/pion-loops/paper.pdf papers/four-dimensions/paper.pdf lattice/pion-spin/gap.pdf papers/pion-range/paper.pdf
+UV_NOTES = papers/pion-uv/paper.pdf papers/pion-loops/paper.pdf papers/four-dimensions/paper.pdf lattice/pion-spin/gap.pdf papers/pion-range/paper.pdf papers/ym-gap/paper.pdf
 .PHONY: papers
 papers: $(UV_NOTES)
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
