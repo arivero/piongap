@@ -23,6 +23,18 @@ Run in this directory:
 OPENBLAS_NUM_THREADS=1 python3 certified_bands.py --heat --output /tmp/pion-bands.json
 ```
 
+## Three light quark masses
+
+The [light-chain calculation](light-chain.md) tests the two gaps on six, eight and ten sites at $m/g=0.1,0.05,0.025$. At fixed $ga=1$ the neutral slope on the largest box comes close to $3/5$ while the charged slope changes substantially. A separate exact massless continuum comparison and a test of wall and interior determinants identify what is needed to measure the bulk ratio. [PDF](light-chain.pdf) · [Ordered energies](results/light-chain.json) · [Charge and source intervals](results/light-profiles.json)
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 python3 light_chain.py --output /tmp/light-chain.json
+OPENBLAS_NUM_THREADS=1 python3 light_profiles.py > /tmp/light-profiles.json
+python3 light_comparison.py
+~~~
+
+The second command reads the checked-in energy intervals. The figure reads both checked-in tables.
+
 ## Fixed physical length and string radius
 
 At length eight the lattice spacing is $a=8/N$. The electric coefficient is $a/2$ and the hopping magnitude is $1/(2a)$. Below neutral excitation energy 7.4, the [integer Schur test](refinement_count.py) certifies counts of 3, 8, 12 and 21 at four through ten sites. The [full-sector calculation](fixed_radius.py) measures the worst squared projection for both endpoint orientations at radius caps three and four. At twelve sites a [variational lower bound](twelve_site_count.py), [two-stage Schur upper bound](twelve_site_schur.py) and [free-fermion comparison](free-comparison.md) establish exactly 27 neutral excitations. The [nested-subspace angles](twelve_site_angles.py) compare shorter and longer strings on that band. The [two-moment certificate](radius-moments.md) determines the exact minimum physical radius for both orientations on each of the five meshes. The sharp common radius is $12/5$, with worst squared projection above 0.09 on all five. At twelve sites radius two gives a lower bound of 0.134. Its variational witness uses only the interacting vacuum. The [whole-band projection proof](twelve-site-frame.md) gives a lower bound above 0.18 for radius four. [Derivations and comparison](../../papers/hadron-coverage/paper.md#fixed-physical-radius-and-both-endpoint-orientations)
