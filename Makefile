@@ -3,7 +3,7 @@ NOTES = nuclear-mechanics staggered-hadron-coverage wilson-determinant-box glue-
 PDFS = $(NOTES:%=papers/%.pdf)
 TEACHING = papers/gauge-to-hadrons/teaching
 .PHONY: papers
-papers: $(PDFS) lattice/staggered-hadrons/light-chain.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
+papers: $(PDFS) models/su3_nf3_4d_chiral/axial-volumes.pdf lattice/staggered-hadrons/light-chain.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/reverse-link-meson/paper.pdf: papers/reverse-link-meson/paper.md
@@ -37,7 +37,7 @@ papers/%.pdf: %.md
 	$(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o "$@" "$<"
 lattice/staggered-hadrons/susy-crossing.pdf: lattice/staggered-hadrons/susy-crossing.md
 	cd lattice/staggered-hadrons && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o susy-crossing.pdf susy-crossing.md
-models/su3_nf3_4d_chiral/positive-volumes.pdf: models/su3_nf3_4d_chiral/positive-volumes.md
+models/su3_nf3_4d_chiral/%.pdf: models/su3_nf3_4d_chiral/%.md
 	cd $(@D) && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o $(@F) $(<F)
 lattice/staggered-hadrons/light-chain.pdf: lattice/staggered-hadrons/light-chain.md lattice/staggered-hadrons/light-comparison.png
 	cd $(@D) && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o $(@F) $(<F)

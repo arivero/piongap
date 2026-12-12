@@ -8,6 +8,10 @@ The [Kähler flag comparison](flag_matching.md) tests the two-derivative pion ch
 
 At sea-mass ratios $1:4:9$ the five squared energies give a limiting volume-difference ratio of $2.86579469$. Repeating the test at three scales cancels the order-six contribution to both differences. [Analysis and ensemble design](positive-volumes.md) · [PDF](positive-volumes.pdf) · [Independent pole calculation](positive_volumes.py) · [Covariance and tolerances](volume_precision.py)
 
+## Temporal axial currents and neutral mixing
+
+For distinct positive masses with both neutral poles stable, the leading off-diagonal row product of their decay matrix has a definite sign. It probes a combination of tadpole functions invisible to the five masses. At a specified time the two pole weights coincide. On the $1:4:9$ ray the scaled two-box contrast tends to $0.1860242721$. [Derivation](axial-volumes.md) · [PDF](axial-volumes.pdf) · [Three-Goldstone correction and precision test](axial_volumes.py)
+
 ## Neutral poles at the Dashen boundary
 
 With one negative quark mass, tune the light neutral pole to zero at fixed charged pion and kaon masses. The other two squared masses receive local corrections along just one direction. The orthogonal combination has a calculable one-loop shift. [Derivation](dashen_boundary.md) · [PDF](dashen_boundary.pdf) · [Symbolic check](dashen_boundary.py)
