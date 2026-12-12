@@ -1,0 +1,23 @@
+{
+  "date_utc": "2026-12-12 18:23:24",
+  "status": "Held-out comparison specified after the 48 run started and before any of its measurements were inspected.",
+  "theory": "nearest-neighbour O(4) unit spins on the periodic four-torus",
+  "matched_quantities": {
+    "m2_times_L": 2,
+    "h_M_V": 4
+  },
+  "observable": "minus connected transverse fourth susceptibility divided by transverse susceptibility squared times correlation length to power four",
+  "reference": {
+    "side": 24,
+    "g4": 4.8466047,
+    "standard_error": 0.0517937
+  },
+  "target": {
+    "side": 48,
+    "logarithmic_weakening": "1/g(48) = 1/g(24) + log(2)/(4 pi^2)",
+    "predicted_g4": 4.4665263,
+    "reference_standard_error": 0.043989,
+    "constant_coupling_g4": 4.8466047
+  },
+  "comparison": "Use independent block-128 errors including the retuning of both parameters. Propagation of the reference error does not include cutoff effects or higher orders."
+}
