@@ -1,21 +1,105 @@
 # PionGap
 
-**When can a pionic theory replace a quark gauge theory, and when does that equivalence require a mass gap?** PionGap compares gauge groups, matter content and spacetime dimension. In each comparison we specify which fields are matched, which states they reach and what happens as the box grows or the cutoff is removed.
+**Can we start with pions alone, remove the short-distance cutoff, and recover the same physics as a theory of quarks and gauge fields? Where would that argument need a mass gap?**
 
-The answer depends on what is being identified. **A positive vacuum gap is neither necessary nor sufficient for pion equivalence.** A gapless pion can belong to an exact description. Conversely, an extra channel at the same energy as two pions can reverse their interaction while the vacuum remains gapped. Eliminating a field from an energy window requires control of the states that would be left out.
+There are three different achievements here. We can construct a continuum pion theory without quarks. We can sometimes show that pion measurements reproduce an entire sector of a quark theory. And we can sometimes determine the lowest excitation from pion measurements. Each requires its own proof. In particular **an interacting, autonomous four-dimensional continuum theory of the standard nearest-neighbour chiral action remains open here**. So does the pure Yang–Mills gap.
 
-[Compare the models and their limits](models/README.md) · [Research priorities](NEXT.md) · [How to transfer a gap bound](#the-matching-test)
+[First example](#one-example-to-keep-in-mind) · [Continuum proofs](#what-each-continuum-proof-establishes) · [Four dimensions](#what-changes-in-four-dimensions) · [Implications for Yang–Mills](#how-the-pion-proofs-could-help-with-yang-mills) · [Models by gauge group](models/README.md) · [Teaching notes and exercises](#reading-guide) · [Open questions](NEXT.md)
 
-## Can pions stand on their own in the ultraviolet?
+## A first reading of the proofs
 
-The starting action is the **standalone two-flavour pion theory**
-$U=\sigma\,1+i\boldsymbol\tau\cdot\boldsymbol\pi\in SU(2)$.
-The group is the space of pion coordinates. The path integral contains no quarks or colour links. We study its zero-density vacuum, separately from the binding of nuclei at fixed baryon number.
+A **pion** can be a coordinate in an action specified from scratch, or a measurement made in a microscopic theory, such as a smeared pseudoscalar quark bilinear. The second definition already assumes the microscopic theory exists. Restrict its vacuum correlations to pion measurements and positivity follows automatically. Constructing the first theory independently and then matching the two is the harder direction.
 
-* **A gap test in pion variables.** For the ferromagnetic nearest-neighbour action, a single pion correlator gives the full gap on each infinite-time cylinder. In a reflection-positive continuum limit with the stated local moment bounds, one fixed, nonnegative pion smear again measures the full gap, including the constraint from the scalar sector. At zero source the even spectrum starts at least twice as high. The proof tests the limiting law directly, so a change of overlaps under refinement is allowed. [Proof](lattice/pion-spin/gap.md) · [PDF](lattice/pion-spin/gap.pdf) · [Independent transfer calculations](lattice/pion-spin/transfer.py)
-* **A test against microscopic pion fields.** The released six-flavour theory already gives an ultraviolet theory of its pseudoscalar observables. Its normalized alternating four-point function for two real pion directions approaches $-1391/331776$. The direct coordinate correlation of the standalone action is nonnegative. At a common short-distance scale the pion words recover $9/17$ of the total shear norm squared. A separate two-scale calculation tests how mixing could evade this bound. [Derivations and hypotheses](papers/pion-uv/paper.md) · [PDF](papers/pion-uv/paper.pdf) · [Spin traces](papers/pion-uv/shear.py)
-* **When can pion data imply a quark realization?** For a specified Dirac cycle formula for every moment, positivity quantizes the number of copies. With three or more flavours it must be an integer. A massless doublet in four dimensions also admits real fermion multiplets carrying half the weight of a Dirac copy. No inference to dynamical gauge fields follows from positivity alone. [Proof by dimension](papers/pion-loops/paper.md) · [PDF](papers/pion-loops/paper.pdf)
-* **What specifically changes in four dimensions?** A third spin axis, a finite-distance measurement of five fields and the loss of two-body binding give different answers. The leading two-colour electric model loses its bound state at an interplane hopping ratio of $0.26574534\ldots$. [Analysis](papers/four-dimensions/paper.md) · [PDF](papers/four-dimensions/paper.pdf) · [Rational threshold test](papers/four-dimensions/binding.py)
+Our simplest independent example has one matrix per lattice site,
+$$
+ U_x=\sigma_x\,1+i\boldsymbol\tau\cdot\boldsymbol\pi_x,\qquad
+ \sigma_x^2+|\boldsymbol\pi_x|^2=1 .
+$$
+Here $\boldsymbol\tau$ are Pauli matrices. The three pion coordinates and the sign of $\sigma$ specify a point of $SU(2)$. This group describes the possible values of a field. There are no colour links or quarks in the integral. The simplest bond favours neighbouring spins pointing the same way. A source $h\sigma$ selects a direction. The continuum measurements average these spins over **fixed physical regions** and rescale their amplitudes as the spacing $a$ tends to zero.
+
+To read a proof, ask four questions.
+
+1. **What survives at short distance?** Remove $a$ at fixed physical measurements. A model can reproduce low-energy data at one cutoff and still lose all interactions as the cutoff rises.
+2. **Do the pions interact?** Subtract the three products of two-point functions from a centred four-pion correlation. A nonzero remainder at separated points distinguishes the fields from Gaussian fields. Proving scattering requires additional work.
+3. **Which states can the measurements create?** A *history* is a product of fields inserted at different times. Matching every inner product makes the dictionary an isometry. It covers the target sector only if the resulting states span it after closure.
+4. **How low does the spectrum go?** Take the vacuum energy to be zero. The mass gap $\Delta$ is the infimum of the positive energies. Check the box size and the time direction. A discrete spectrum at fixed length can develop arbitrarily low excitations as the length grows.
+
+The vacuum here has zero matter density. Comparing iron and nickel by binding energy **per nucleon** presupposes baryons. Nuclear ground states at fixed baryon number and the onset of matter at a chemical potential answer different questions from the first excitation above this vacuum. [Where nuclear mechanics enters](#from-fields-to-nuclei)
+
+### One example to keep in mind
+
+For a vacuum-subtracted state $v$, Euclidean time gives
+$$
+ C_v(t)=\langle v,e^{-tH}v\rangle=\int e^{-tE}\,d\nu_v(E),\qquad
+ -\lim_{t\to\infty}\frac{\log C_v(t)}{t}=\inf\operatorname{supp}\nu_v .
+$$
+The slowest exponential present wins. A state of energy one that has zero overlap with $v$ contributes nothing, even if a state of energy two is easy to see. A measured rate therefore gives an **upper bound** on the full gap. Proving a lower bound means ruling out every lighter state, including those invisible to this measurement.
+
+In [two-dimensional electrodynamics](papers/schwinger-pions/paper.md#6-a-positive-pion-threshold-hiding-a-gapless-theory) two massless Dirac flavours give a relative field of mass $\mu$ and a singlet of mass $M$. Close the singlet gap at fixed $\mu>0$. One pion density still decays with threshold $\mu$. A centred **pair** of pion densities has a $t^{-4}$ tail, exposing the gapless sector. Now close the relative gap at fixed $M>0$. The one-field theory still reproduces every state and every projected pion insertion below the first singlet energy, even though the large-volume gap vanishes. It is the energy of the **omitted** states that protects this description.
+
+## What each continuum proof establishes
+
+$D$ counts space **and** time. A continuum construction, a formula for the gap if a limit exists, and a finite-box energy calculation have different scopes.
+
+### Starting from compact pion fields alone
+
+| Action and limit | What is proved | What the result leaves open |
+|---|---|---|
+| [Nearest-neighbour transfer on an infinite-time cylinder](lattice/pion-spin/gap.md#5-a-direct-lower-bound-and-an-equivalence-with-susceptibility), finite spatial graph | One transverse pion sum gives the full gap, including the scalar sector. On homogeneous tori at fixed temporal coupling a uniform gap is equivalent to bounded transverse susceptibility. | This is a regulated theorem. In physical units the rate must be divided by the time spacing. Ordinary susceptibility need not stay bounded under refinement. |
+| [After removing the cutoff](lattice/pion-spin/gap.md#8-the-gap-of-the-limiting-field-from-one-local-pion), any $D$ under the spin hypotheses | For a reflection-positive limit with common normalization, bounded local moments and a nonzero pion state, **one fixed nonnegative pion smear** gives the full spin-field gap. At exactly zero source the even excited spectrum starts at least twice as high. | This identifies the rate to prove. It allows a zero rate and assumes the limiting field theory. It gives no such single-field assertion for gluons. |
+| [Longer positive bonds, Theorem 1](papers/pion-range/paper.md#3-finite-stiffness-and-a-gaussian-continuum-theory), $D\ge2$ | A quark-free route to a **free** massive continuum triplet with finite two-point stiffness and gap $m$. The full spin law also has an independent scalar of mass $m$. In $D>2$ taking $m$ to zero afterwards gives gapless free pions. | The three pions alone miss the scalar states even though they have the right gap. |
+| [Mass generation from the constraint, Theorem 2](papers/pion-range/paper.md#4-a-mass-from-the-spin-constraint-including-in-four-dimensions), $D>2$ | With $b=B/a$ and zero bare quadratic mass, the full regulated gap tends to $\sqrt{c_D}/B$. In $D=4$ this is $0.39361579\ldots/B$, even at zero source. The limit is Gaussian. | $B$ sets a physical scale. The bond length grows in lattice sites while shrinking in physical units. This changes the ultraviolet prescription. |
+| [Interacting construction, Theorems 3 and 4](papers/pion-range/paper.md#5-a-nonzero-coupling-in-two-dimensions), $D=2$ | With a different mass adjustment the same spin variables give the four-component Wick-ordered quartic field. At weak coupling the plane limit has a unique reconstructed vacuum, a positive gap and a nonzero connected four-pion function. | A collective longitudinal field survives. The construction proves an interaction of the fields and does not compute a scattering matrix. |
+
+The [matched comparison](papers/pion-range/paper.md#7-matching-a-mass-and-a-stiffness-while-changing-the-interaction) makes the distinction concrete. An interacting and a free theory can have the **same positive gap and stiffness**. A four-pion measurement distinguishes them. The estimates also cover [other spheres](papers/pion-range/paper.md#appendix-c-other-numbers-of-pion-coordinates), including the five transverse fields of the two-colour doublet symmetry pattern.
+
+[Gap proof PDF](lattice/pion-spin/gap.pdf) · [Continuum constructions PDF](papers/pion-range/paper.pdf) · [Numerical checks and reproduction](papers/pion-range/)
+
+### Starting from quarks, gauge fields or prescribed microscopic moments
+
+| Theory | Continuum conclusion | Limit on the gap inference |
+|---|---|---|
+| [$1+1$ dimensional $U(1)$](models/u1_nf1_2d_schwinger/) and [$U(1)\times U(1)$](papers/schwinger-pions/paper.md#three-different-thresholds) | Bosonization identifies the stated charge and flux sectors. One massless Dirac flavour gives the anomalous scalar of mass $e/\sqrt\pi$. With two massless flavours and $M,\mu>0$, the bulk full gap is $\min(M,\mu)$ and the neutral pion-history gap is $\min(2M,\mu)$. | These are bosonic representations of specified microscopic theories. Boundary conditions, winding numbers and projections matter. |
+| [Open one-flavour $SU(3)$ colour chain](papers/fixed-box-continuum/paper.md), $1+1$ | At fixed length the regulated excitation energies converge to a Hamiltonian with compact resolvent. At zero quark mass the [exact charge tower](papers/fixed-box-continuum/massless-charge-tower.md) gives a neutral excitation at $\pi/L$ and the [lowest baryon](lattice/staggered-hadrons/light-chain.md) costs $3\pi/(2L)$. | The neutral gap is **at most** $\pi/L$ at zero mass. A fixed-length proof supplies no positive bulk gap at positive quark mass. This one-species model has no flavour triplet. |
+| [Four-dimensional six-flavour pseudoscalars](papers/pion-uv/paper.md#4-a-four-dimensional-answer-for-actual-pseudoscalar-fields) | Restricting the specified continuum quark theory gives an all-scale pion subtheory without a gap assumption. A [Ward identity](ward-spectral-weight.md) excludes a massless atom and suppresses soft weight. | Arbitrarily small positive masses are still allowed. Identifying this subtheory with an independent pion action requires a field dictionary. |
+| [Free Dirac cycles](papers/pion-loops/paper.md), $D\ge2$ | If all connected pion moments have the specified cycle form, positivity restricts the allowed copy counts. At least three flavours force an integer. The massive neutral free threshold is $2m$ and the massless one is zero. | This reverse implication uses the complete moment formula. Neither a gap nor consistent bosonic fields alone force a microscopic gauge connection. |
+
+## What changes in four dimensions?
+
+With a fixed physical mass and stiffness the quartic scalar coupling is marginal in $D=4$. The same loop integral that is ultraviolet finite below four dimensions grows logarithmically in four. For the [specified positive longer bonds](papers/pion-range/paper.md#appendix-a-how-much-can-the-bonds-be-shortened) we can prove more than power counting. For $b=a^{-\alpha}$ with $2/3<\alpha<2$, **every matched branch** has a Gaussian limit. The result requires a range diverging in lattice sites. The nearest-neighbour action is still a separate problem.
+
+A different test asks whether the short-distance correlations are even compatible with the proposed quark fields. In the [specified six-flavour comparison](papers/pion-uv/paper.md), the normalized alternating four-point function for two real pion directions approaches $-1391/331776$. The direct spin-coordinate moment is nonnegative. At one common short-distance scale the pion words recover $9/17$ of the total shear norm squared. The order of taking the limit and closing the span matters. [Spin traces](papers/pion-uv/shear.py) · [PDF](papers/pion-uv/paper.pdf)
+
+Four dimensions also supply a third spatial spin axis and change whether a two-body state binds. In the [leading two-colour electric model](papers/four-dimensions/paper.md) the bound state disappears at an interplane hopping ratio of $0.26574534\ldots$. This threshold concerns two-body dynamics at fixed cutoff. [PDF](papers/four-dimensions/paper.pdf) · [Rational threshold test](papers/four-dimensions/binding.py)
+
+
+## How the pion proofs could help with Yang-Mills
+
+Pure Yang–Mills has **no quark flavours and no pion triplet**. A proton, a nucleus and a quark bilinear all belong to other problems. The part worth transferring is the way the proofs handle invisible states, field normalization and long times.
+
+**What we can already use.** Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into one finite positive measure,
+$$
+ C_*(t)=\sum_{j\ge1}\frac{2^{-j}}{1+\lVert v_j\rVert^2}
+                      \langle v_j,e^{-tH}v_j\rangle .
+$$
+For a nontrivial excited space the following are [equivalent gap tests](lattice/pion-spin/gap.md#7-after-cutoff-removal).
+
+* The physical spectrum has a gap $\Delta>0$.
+* For **one** $\mu>0$, the integral of $e^{\mu t}C_*(t)$ over positive time is finite.
+* All $b_n=\int_0^\infty t^{2n}C_*(t)\,dt/(2n)!$ are finite and the ratios $b_{n+1}/b_n$ have a **common** finite upper bound. Their supremum then equals $1/\Delta^2$.
+
+Why use a total family? Positive spectral weights cannot cancel. Every open energy interval containing states contributes to one of these readings. The pion proof earns the right to use one field by controlling the scalar and all other sectors. For pure gauge theory even a successful gap calculation in the [stress trace](glue-trace-matching.md) needs a coverage argument before it can replace the whole family.
+
+**What a new proof would have to supply.** The [November Wilson construction](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/README.md) removes the cutoff at fixed volume and takes an admitted infinite-volume subsequence. Its [low-energy and Euclidean-time estimates](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YM/EveryPhase/Extension.lean#L44-L68) bound the positive weight below $u$ by $C_v u^2$ and the vacuum-subtracted reading by $C'_v/t^2$ for the stated words. A density proportional to $E\,dE$ near zero obeys both bounds and has no gap.
+
+The longer-bond pion proof gives a strategy. It first bounds fluctuations inside a finite region, then controls a covariance between distant regions, and finally proves that the decay rate remains positive in physical units. A gauge calculation has to do this on the actual Wilson measure, with Gauss's law and the same order of limits. The positive curvature estimate for the spin integral uses a single-site potential that the plaquette action does not share. The [finite-volume spectral test](spectral-matching.md#2-a-certificate-in-the-physical-hilbert-space) gives a second route if an independent heat trace can bound the weight missed by the chosen operators.
+
+### Research context on 12 December 2026
+
+The [December 12 update to `openai/math`](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026) added twelve manuscripts with results reported on transcendence, Diophantine problems and zeros of Dedekind zeta functions. The [last manuscript's statement](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L87-L108) concerns zeros in a complex strip. The Wilson estimate we need concerns the support of a physical energy measure. The new manuscripts supply no such estimate, and none of our proofs depends on the new arithmetic claims.
+
+The directly relevant comparison in the same catalogue is the earlier [family 215](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/overview.tex#L525). Here the numeral in $O(N)$ counts **spin components**. Both models live in **two spacetime dimensions**. The [three-component manuscript](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf) reports a non-Gaussian massive continuum theory. The [four-component manuscript](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/exact-mass-o4.pdf) reports the full zero-field lattice gap $m_{\rm lat}\sim32e^{\pi/4-1/2}\sqrt{\beta}\,e^{-\pi\beta}$. Its finite-graph comparison is an input to the method in our [smeared-field proof](lattice/pion-spin/gap.md#8-the-gap-of-the-limiting-field-from-one-local-pion). A mass asymptotic specifies how to choose a physical spacing. Convergence of all renormalized fields is an additional construction.
+
 
 ## Three tests of pion–quark equivalence
 
@@ -103,13 +187,13 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **When two continuum field theories exist and their fields fail to match** compares an elementary scalar, a Dirac bilinear and a generalized free scalar in four dimensions. Two fields can have identical two-point distributions and different connected four-point functions. Six solved exercises cover charge, spectral thresholds, reconstruction and matter parity. [Paper](papers/field-matching-counterexample/paper.pdf) · [TeX source](papers/field-matching-counterexample/paper.tex)
 
-**From hadrons to nuclei and electrons** takes the next step to a quantum mechanics of coupled nuclear channels. A specified rest-frame Hamiltonian with relativistic kinetic energies and bounded interactions has a self-adjoint realization. The alpha channel can already open at the parent’s rest energy; predicting its lifetime requires a transition amplitude. [Particle action and continuum proof](nuclear-mechanics.md) · [PDF](papers/nuclear-mechanics.pdf) · [Lean results](lean/NuclearDynamics.lean)
+**From hadrons to nuclei and electrons** takes the next step to a quantum mechanics of coupled nuclear channels. A specified rest-frame Hamiltonian with relativistic kinetic energies and bounded interactions has a self-adjoint realization. The alpha channel can already open at the parent’s rest energy. Predicting its lifetime requires a transition amplitude. [Particle action and continuum proof](nuclear-mechanics.md) · [PDF](papers/nuclear-mechanics.pdf) · [Lean results](lean/NuclearDynamics.lean)
 
 ## What has already been constructed
 
 The released Lean theorem `YM.Massive.interacting_six` supplies one Wilson construction with six positive, distinct **fitted** quark masses in its specified calibration scheme. In the same witness it supplies a scaling hierarchy of gauge-invariant fields, off-diagonal axial and vector identities, reflected Euclidean correlators, and a Wightman reconstruction in a selected vacuum. It also supplies a nonzero odd baryon field with a specified flavour character. These are concrete interpolating fields on which a matching estimate can be stated. A fitted mass in a Ward identity and a spectral mass measured by the time decay of a state are different observables. [Proved endpoint](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Plata/Massive.lean) · [Quantifiers and limits](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Statement.lean) · [Meson and baryon fields](https://github.com/yang-mills-group/OpenAI-QCD-20261104/blob/53f81cafe5cb9cd18cd0d5b49b8364cce50a0fe7/proof/YM/Massive/Target/Physics.lean) · [Mass and current normalization assessment](https://github.com/yang-mills-group/QCD/blob/9b2971888b9d525431bdb398ae2cb3ac33bf28e5/docs/mass-current-normalization.md)
 
-The pure Yang–Mills release constructs a separate Wilson history and a physical gauge-invariant field hierarchy. It supplies a useful glue-sector comparison, including the stress trace, positive energy and requirements for passing limits. Adding sea quarks changes the measure through the determinant. The pure-gauge and massive-QCD Hilbert spaces require their own matching; a pure Yang–Mills gap also remains open. [Pure Yang–Mills endpoint](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/Existence.lean) · [November combined manuscript, parts I–VI](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+The pure Yang–Mills release constructs a separate Wilson history and a physical gauge-invariant field hierarchy. It supplies a useful glue-sector comparison, including the stress trace, positive energy and requirements for passing limits. Adding sea quarks changes the measure through the determinant. The pure-gauge and massive-QCD Hilbert spaces require their own matching. A pure Yang–Mills gap also remains open. [Pure Yang–Mills endpoint](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/Existence.lean) · [November combined manuscript, parts I–VI](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
 
 [Compiled client of the OpenAI theorem](lean/ReleaseChannels.lean) · [Release interface and normalization](openai-wilson-interface.md) · [Positive bare Wilson masses and flavour-sector thresholds](wilson-charged-sectors.md)
 
@@ -119,7 +203,7 @@ The pure Yang–Mills release constructs a separate Wilson history and a physica
 
 The calibrated off-diagonal pseudoscalar satisfies a smeared real-time operator identity with the axial current and a strictly positive fitted mass sum. Combining this identity with Wightman positivity and Lorentz covariance excludes a massless atom in the pseudoscalar invariant-mass measure and gives $\int_{0<s<s_0}s^{-2}\,d\rho_P(s)<\infty$. The zero-spatial-momentum correlation consequently decays faster than $t^{-3}$. A local counterexample satisfying this spectral and Ward structure has arbitrarily small positive invariant masses. The construction thus distinguishes **suppression of soft weight** from a positive gap on the full physical space. [Written proof and counterexample](ward-spectral-weight.md) · [PDF](papers/ward-spectral-weight.pdf) · [Compiled Ward identity](lean/WardProbe.lean)
 
-There is a second way to reuse the vacuum decomposition. A common exponential bound on positive, vacuum-filtered mixed correlators for a phasewise total family would exclude an open soft band even in zero-measure phases. The proof uses continuity and full support of the phase measure; a single averaged signed inequality for one hadron cannot do this. [Quantitative phase-transfer argument](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reports/qcd-phase-gap-transfer.md) · [Lean components](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reader/checks/QCDPhaseTransfer.lean)
+There is a second way to reuse the vacuum decomposition. A common exponential bound on positive, vacuum-filtered mixed correlators for a phasewise total family would exclude an open soft band even in zero-measure phases. The proof uses continuity and full support of the phase measure. A single averaged signed inequality for one hadron cannot do this. [Quantitative phase-transfer argument](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reports/qcd-phase-gap-transfer.md) · [Lean components](https://github.com/arivero/OpenAI-YM-20261028/blob/19eeb2b/independent-review/reader/checks/QCDPhaseTransfer.lean)
 
 The [pure Yang–Mills trace calculation](glue-trace-matching.md) uses the conserved stress tensor and the release’s short-distance coefficient on a single volume refinement. It gives an infrared inverse moment and fixes the total hadronic scalar residue in high invariant-mass bins. A decoupled massless photon leaves this trace unchanged, illustrating why even exact agreement here cannot certify the full spectrum of an enlarged gauge theory. [PDF](papers/glue-trace-matching.pdf) · [Lean client of the pure-gauge theorem](lean/PureTrace.lean)
 
