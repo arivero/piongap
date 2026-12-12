@@ -4,6 +4,10 @@ With $u,d,s$ sufficiently light, matching the eight axial currents gives the thr
 
 The [Kähler flag comparison](flag_matching.md) tests the two-derivative pion charge-exchange amplitude and the decay constants. A complexified two-flavour target recovers the chiral scattering slope with additional scalar directions.
 
+## Positive masses in three periodic boxes
+
+At sea-mass ratios $1:4:9$ the five squared energies give a limiting volume-difference ratio of $2.86579469$. Repeating the test at three scales cancels the order-six contribution to both differences. [Analysis and ensemble design](positive-volumes.md) · [PDF](positive-volumes.pdf) · [Independent pole calculation](positive_volumes.py) · [Covariance and tolerances](volume_precision.py)
+
 ## Neutral poles at the Dashen boundary
 
 With one negative quark mass, tune the light neutral pole to zero at fixed charged pion and kaon masses. The other two squared masses receive local corrections along just one direction. The orthogonal combination has a calculable one-loop shift. [Derivation](dashen_boundary.md) · [PDF](dashen_boundary.pdf) · [Symbolic check](dashen_boundary.py)
