@@ -11,6 +11,20 @@
 
 Matching two-point functions alone can even miss a connected four-point function. [Explicit continuum counterexample](../papers/field-matching-counterexample/paper.pdf) · [Quantitative coverage and error test](../spectral-matching.md)
 
+## Following the ultraviolet postulate
+
+The [standalone spin action](../lattice/pion-spin/) has only pion variables. Its [gap theorem](../lattice/pion-spin/gap.md) concerns the entire vacuum spectrum on a cylinder. Its continuum limit needs separate estimates. For the [microscopic field comparison](../papers/pion-uv/paper.md), the pion theory is inherited from existing renormalized fields. In the reverse direction, the [Dirac cycle theorem](../papers/pion-loops/paper.md) requires a particular form of all moments.
+
+| Spacetime | What can be defined without quarks? | What an additional identification needs |
+|---|---|---|
+| $0+1$ | A compact rotor is well defined with bounded coordinate operators. | A choice of levels, operators and charges. |
+| $1+1$ | Compact scalar currents and vertices, including gapless examples. | The radius, winding sectors, electric branch and vertex dictionary. |
+| $2+1$ | Scalar interactions can be superrenormalizable. A proposed critical limit requires evidence at its own couplings. | The spinor doubling, parity, matter content and target space must be specified. |
+| $3+1$ | A continuum theory of scalar fields and an interacting completion of the chiral action are distinct claims. | The [signed separated-point test](../papers/pion-uv/paper.md#a-signed-test-of-a-particular-pionic-action) rules out a direct coordinate identification with the six-flavour ultraviolet fields. |
+| $D>4$ | Free fields and composite fields still give examples. | Both the conventional Yang–Mills and two-derivative nonlinear pion actions require an additional ultraviolet prescription for generic interactions. |
+
+[Spin, fixed-distance and binding comparisons for the fourth dimension](../papers/four-dimensions/paper.md) · [PDF](../papers/four-dimensions/paper.pdf)
+
 ## Continuum in one spatial dimension
 
 | Theory | Bosonic description | Scope and first missing state |

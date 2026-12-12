@@ -7,6 +7,8 @@ $$
 $$
 There are no quarks, colour links or independent radial fields. The target is the continuum distribution of **renormalized** pion coordinates at fixed physical scales. We separately test the gap in the vacuum sector.
 
+**The full transfer gap from one pion correlator.** For a finite connected spatial graph and infinite time the transverse pion sum sees the full gap. The proof includes the rotation-invariant sector and explicit bounds in terms of susceptibility. [Manuscript](gap.md) · [PDF](gap.pdf) · [Independent rotor and two-site calculations](transfer.py)
+
 ## Matched comparison
 
 On periodic $L^D$ boxes tune the second-moment transverse mass to $m_{2,T}L=2$ and the uniform source to $hM L^D=4$, where $M=\langle\sigma\rangle$. These hold a two-point definition of the axial stiffness fixed. The interaction test uses
