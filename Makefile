@@ -4,7 +4,7 @@ PDFS = $(NOTES:%=papers/%.pdf)
 TEACHING = papers/gauge-to-hadrons/teaching
 COLOUR_BOX = papers/fixed-box-continuum
 CHAINS = lattice/staggered-hadrons
-CHAIN_NOTES = $(CHAINS)/folded-baryon.pdf $(COLOUR_BOX)/baryon-resolution.pdf $(COLOUR_BOX)/charge-supercurrent.pdf
+CHAIN_NOTES = $(COLOUR_BOX)/massive-determinant.pdf $(COLOUR_BOX)/complementary-minors.pdf $(CHAINS)/folded-baryon.pdf $(COLOUR_BOX)/baryon-resolution.pdf $(COLOUR_BOX)/charge-supercurrent.pdf
 .PHONY: papers
 papers: $(PDFS) $(CHAIN_NOTES) models/su3_nf3_4d_chiral/axial-volumes.pdf lattice/staggered-hadrons/light-chain.pdf models/su3_nf3_4d_chiral/positive-volumes.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md

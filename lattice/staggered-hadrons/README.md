@@ -35,6 +35,8 @@ python3 folded_bounds.py --output /tmp/folded-bounds.json
 
 The second program reads the checked-in energy intervals and uses mpmath interval arithmetic for the rotations.
 
+The [positive-mass continuation](../../papers/fixed-box-continuum/massive-determinant.md) gives a logarithmic growth law in the interacting box, a different source with a finite norm, and an exact zero of the original transition at zero gauge coupling. Run `OPENBLAS_NUM_THREADS=1 python3 massive_determinant.py` for the independent free-fermion check and meshes through $2^{20}$ sites.
+
 ## Three light quark masses
 
 The [light-chain calculation](light-chain.md) tests the two gaps on six, eight and ten sites at $m/g=0.1,0.05,0.025$. At fixed $ga=1$ the neutral slope on the largest box comes close to $3/5$ while the charged slope changes substantially. A separate exact massless continuum comparison and a test of wall and interior determinants identify what is needed to measure the bulk ratio. [PDF](light-chain.pdf) · [Ordered energies](results/light-chain.json) · [Charge and source intervals](results/light-profiles.json)
