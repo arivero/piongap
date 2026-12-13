@@ -117,6 +117,8 @@ $$
 
 [A momentum window for the vacuum energy gap](papers/sharp-support/paper.md) proves the factor two directly with displaced Fourier cones. At any fixed momentum resolution the total energy density detects positivity of the full gap. [Article PDF](papers/sharp-support/paper.pdf) · [Checks](papers/sharp-support/check.py) · [External review](https://github.com/arivero/piongap/issues/7)
 
+[Half the window suffices for a state at rest](papers/sharp-support/half-window.md) is a supplement by Fable 5.2 xmax. Keeping the whole region where the second ordering vanishes, no joint spectral point has $E\lt M_\Lambda/2$ and $E+\lvert\mathbf a\rvert\lt2\Lambda$. The theorem above is the case $\lvert\mathbf a\rvert\le E$, and under boost invariance every mass obeys $m\ge\min(2\Lambda,M_\Lambda/2)$. One step of the argument is new and awaits a second reading. [Geometry check](papers/sharp-support/half_window_check.py)
+
 Our [energy-density threshold theorem](papers/energy-density-gap/paper.md) gives
 $$
                 \boxed{\quad M_{00}/2\le\Delta\le M_{00}.\quad}
