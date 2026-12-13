@@ -115,6 +115,8 @@ $$
  M_{00}=-\lim_{t\to\infty}\frac{\log C_{00}(t)}t .
 $$
 
+[A momentum window for the vacuum energy gap](papers/sharp-support/paper.md) proves the factor two directly with displaced Fourier cones. At any fixed momentum resolution the total energy density detects positivity of the full gap. [Article PDF](papers/sharp-support/paper.pdf) · [Checks](papers/sharp-support/check.py) · [External review](https://github.com/arivero/piongap/issues/7)
+
 Our [energy-density threshold theorem](papers/energy-density-gap/paper.md) gives
 $$
                 \boxed{\quad M_{00}/2\le\Delta\le M_{00}.\quad}
