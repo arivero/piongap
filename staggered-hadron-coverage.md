@@ -3,10 +3,12 @@
 The [finite open colour chain](lattice/staggered-hadrons/README.md) provides a test of a specific proposed matching from hadron operators to the gauge-invariant quark Hilbert space. Gauss's law, the Hamiltonian and the interacting ground state stay fixed within each comparison. Extend a meson trial operator by transporting a quark between staggered sublattices with the straight colour Wilson line. Apply it to the interacting vacuum and remove its vacuum component.
 
 On an open chain with an even number $N$ of sites use just one directed bilinear per unlike-sublattice pair, from the even site to the odd site. There are $N-j$ such pairs at odd separation $j$. For maximum range $2q-1\le N-1$ the number of columns is therefore
+
 $$
  d_{\rm trial}(q)=\sum_{j=1}^q[N-(2j-1)]=q(N-q).
 $$
-For an observed neutral band of dimension $d$, every family with $q(N-q)<d$ has zero lower frame bound. If $d>N^2/4$, even this unrestricted one-string family cannot cover the band. Above the counting threshold one must still test the overlap. Write $U$ for orthonormal columns spanning the measured band, $V$ for the trial columns and $P_V$ for their orthogonal projection. The smallest eigenvalue of $U^*P_V U$ measures the least squared overlap over all unit vectors in that band. This test permits a different linear combination of trial operators for each physical state.
+
+For an observed neutral band of dimension $d$, every family with $q(N-q)<d$ has zero lower frame bound. If $d>N^2/4$, even this unrestricted one-string family cannot cover the band. Above the counting threshold one must still test the overlap. Write $U$ for orthonormal columns spanning the measured band, $V$ for the trial columns and $P_V$ for their orthogonal projection. The smallest eigenvalue of $U^\ast P_V U$ measures the least squared overlap over all unit vectors in that band. This test permits a different linear combination of trial operators for each physical state.
 
 At physical length 8 in the normalization of the [refinement calculation](lattice/staggered-hadrons/refinement.py), the numerical neutral spectrum below excitation energy 7.4 gives the following results. In each row the first range allowed by counting actually works.
 

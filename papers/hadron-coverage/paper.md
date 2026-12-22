@@ -16,56 +16,67 @@ We start in the physical, gauge-invariant Hilbert space. Matching a hadronic eff
 
 ## 2. A finite-time coverage certificate
 
-Subtract the vacuum energy. Let $H\ge0$, let $P_0$ project onto the full ground space, and set $S=1_{(0,E_*)}(H)$ on its orthogonal complement. Choose $\ell>0$, $T=e^{-\ell H}$ and $q_*=e^{-\ell E_*}$. Let $V$ be the matrix of the vacuum-subtracted trial columns. Discard exact null combinations, set $G=V^*V$ and $W=VG^{-1/2}$. With $P=WW^*$, define the least squared projection
+Subtract the vacuum energy. Let $H\ge0$, let $P_0$ project onto the full ground space, and set $S=1_{(0,E_\ast)}(H)$ on its orthogonal complement. Choose $\ell>0$, $T=e^{-\ell H}$ and $q_\ast =e^{-\ell E_\ast}$. Let $V$ be the matrix of the vacuum-subtracted trial columns. Discard exact null combinations, set $G=V^\ast V$ and $W=VG^{-1/2}$. With $P=WW^\ast$, define the least squared projection
+
 $$
  \alpha=\inf_{u\in\mathrm{ran}\,S,\ \|u\|=1}\|W^*u\|^2 .
 $$
-For a nonempty finite-dimensional band this is the smallest eigenvalue of $U^*P U$, where $U$ is *any* orthonormal basis for the band. It is independent of basis rotations on either side. An invertible rescaling of the original fields, including finite multiplicative field normalization, leaves their span fixed.
+
+For a nonempty finite-dimensional band this is the smallest eigenvalue of $U^\ast P U$, where $U$ is *any* orthonormal basis for the band. It is independent of basis rotations on either side. An invertible rescaling of the original fields, including finite multiplicative field normalization, leaves their span fixed.
 
 **Proposition.** Suppose a self-adjoint trial transfer $T_h$ satisfies $T_h\le q_h I$ and $\|TW-WT_h\|\le r$. A positive lower bound $\alpha$ gives
+
 $$
  \|T|_{(\ker H)^\perp}\|\le\min\{1,\max(q_*,q_h+r/\sqrt\alpha)\}.
  \tag{1}
 $$
-With $T_h=W^*TW$, three matrices $C_j=V^*T^jV$, $j=0,1,2$, determine both inputs:
+
+With $T_h=W^\ast TW$, three matrices $C_j=V^\ast T^jV$, $j=0,1,2$, determine both inputs:
+
 $$
  M=G^{-1/2}C_1G^{-1/2},\qquad q_h=\lambda_{\max}(M),\qquad
  r^2=\lambda_{\max}(G^{-1/2}C_2G^{-1/2}-M^2).
 $$
 
-*Proof.* Write $R=TW-WT_h$. For $b>\max(q_h,q_*)$ let $J$ include the range of $1_{[b,1]}(T)$ on the vacuum complement and $D=J^*TJ$. For $X=W^*J$ one has $XD-T_h X=R^*J$. Integrating $e^{sT_h}R^*J e^{-sD}$ for $s\ge0$ gives $X$ and $\|X\|\le r/(b-q_h)$. If the range is nonempty, it belongs to the low band and $\|X\|\ge\sqrt\alpha$. Taking $b$ down to the claimed bound proves (1). For compression, the residual Gram operator is $W^*T(I-P)TW$, which yields the displayed expression. An estimate below one in (1) gives a positive finite-box energy in units $-\ell^{-1}\log\|T\|$ on the complement.
+*Proof.* Write $R=TW-WT_h$. For $b>\max(q_h,q_\ast)$ let $J$ include the range of $1_{[b,1]}(T)$ on the vacuum complement and $D=J^\ast TJ$. For $X=W^\ast J$ one has $XD-T_h X=R^\ast J$. Integrating $e^{sT_h}R^\ast J e^{-sD}$ for $s\ge0$ gives $X$ and $\|X\|\le r/(b-q_h)$. If the range is nonempty, it belongs to the low band and $\|X\|\ge\sqrt\alpha$. Taking $b$ down to the claimed bound proves (1). For compression, the residual Gram operator is $W^\ast T(I-P)TW$, which yields the displayed expression. An estimate below one in (1) gives a positive finite-box energy in units $-\ell^{-1}\log\|T\|$ on the complement.
 
-**A second route to $\alpha$.** Suppose $Z(s)=\mathrm{Tr}\,e^{-sH}$ exists and is evaluated independently in the same Hilbert space. With $C(s)=V^*e^{-sH}V$ set
+**A second route to $\alpha$.** Suppose $Z(s)=\mathrm{Tr}\,e^{-sH}$ exists and is evaluated independently in the same Hilbert space. With $C(s)=V^\ast e^{-sH}V$ set
+
 $$
  D(s)=Z(s)-\dim\ker H-\mathrm{tr}\big(G^{-1} C(s)\big).
 $$
-On the vacuum complement put $Q=I-P$. Spectral calculus gives $Q S Q\le e^{sE_*}Qe^{-sH}Q$, whose right-hand trace is $e^{sE_*}D(s)$. Consequently $\alpha\ge1-e^{sE_*}D(s)$. The estimate is useful if the missed heat trace is below $e^{-sE_*}$. Even a highly accurate vacuum correlator cannot supply the trace contribution of a sector on which all its matrix elements vanish. With sampled data, joint uncertainty in the trace and the subtractions matters, as does a lower bound for the smallest retained eigenvalue of $G$. [Detailed certificate and a number-conserving gauge Hamiltonian](https://github.com/arivero/piongap/blob/caf8316/spectral-matching.md)
+
+On the vacuum complement put $Q=I-P$. Spectral calculus gives $Q S Q\le e^{sE_\ast}Qe^{-sH}Q$, whose right-hand trace is $e^{sE_\ast}D(s)$. Consequently $\alpha\ge1-e^{sE_\ast}D(s)$. The estimate is useful if the missed heat trace is below $e^{-sE_\ast}$. Even a highly accurate vacuum correlator cannot supply the trace contribution of a sector on which all its matrix elements vanish. With sampled data, joint uncertainty in the trace and the subtractions matters, as does a lower bound for the smallest retained eigenvalue of $G$. [Detailed certificate and a number-conserving gauge Hamiltonian](https://github.com/arivero/piongap/blob/caf8316/spectral-matching.md)
 
 **A count and two moments of the same sources.** Suppose the band has
-independently established dimension $d>0$, and $b<E_*$ is a lower
+independently established dimension $d>0$, and $b<E_\ast$ is a lower
 bound on the excitation energies. One may always take $b=0$.
 Choose a $d$-dimensional subspace $M$ of the trial span. If its
-largest Rayleigh quotient is $r<E_*$, then
+largest Rayleigh quotient is $r<E_\ast$, then
+
 $$
  \alpha\ \ge\ \frac{E_*-r}{E_*-b} . \tag{2}
 $$
-Indeed $H\ge bS+E_*(I-S)$ on the vacuum complement. Every unit
-$x\in M$ therefore has $\|Sx\|^2\ge(E_*-r)/(E_*-b)$. The map from
+
+Indeed $H\ge bS+E_\ast (I-S)$ on the vacuum complement. Every unit
+$x\in M$ therefore has $\|Sx\|^2\ge(E_\ast -r)/(E_\ast -b)$. The map from
 $M$ to the band and its adjoint have the same least singular value
 because both spaces have dimension $d$. Projecting a band vector
 onto the larger trial span can only increase its squared projection.
-The two source moments $V^*V$ and $V^*HV$ suffice to check $r$.
+The two source moments $V^\ast V$ and $V^\ast HV$ suffice to check $r$.
 The independent count is essential for reversing the projection.
 
 There is also a test entirely at two Euclidean times. Let $\theta_d$
-be the $d$th largest generalized eigenvalue of $C(\ell)$ relative to
+be the $d$-th largest generalized eigenvalue of $C(\ell)$ relative to
 $C(0)$ after removing null directions. On the vacuum complement,
-$e^{-\ell H}\le e^{-\ell E_*} I+(e^{-\ell b}-e^{-\ell E_*})S$.
-Compressing to the trial span and taking the $d$th eigenvalue gives
+$e^{-\ell H}\le e^{-\ell E_\ast} I+(e^{-\ell b}-e^{-\ell E_\ast})S$.
+Compressing to the trial span and taking the $d$-th eigenvalue gives
+
 $$
  \alpha\ \ge\ \frac{\theta_d-e^{-\ell E_*}}
                          {e^{-\ell b}-e^{-\ell E_*}} . \tag{3}
 $$
+
 The variational witness for (2) also gives $\theta_d\ge e^{-\ell r}$
 by Jensen's inequality in the spectral measure of each unit vector
 in $M$. A strict energy margin thus implies a positive two-time test
@@ -77,23 +88,27 @@ still depends on its coefficients.
 ## 3. An open colour chain and its sources
 
 Take an even number $N$ of staggered sites, three colours, one species, open boundaries and zero exterior electric flux. Use $\mathrm{tr}(T^aT^b)=\delta^{ab}/2$, local charges $q_x^a=c_x^\dagger T^a c_x$, and impose the global singlet constraint. After axial gauge fixing the Hamiltonian is
+
 $$
  H=K\sum_{j=0}^{N-2}\Big(\sum_{x\le j}q_x\Big)^2
  +m\left[\sum_{x\ {\rm even}}(3-n_x)+\sum_{x\ {\rm odd}}n_x\right]
  +t\sum_{x=0}^{N-2}(c_{x+1}^\dagger c_x+c_x^\dagger c_{x+1}).
 $$
+
 The electric term keeps the actual intermediate colour Casimir on every cut. The total occupation is $3(N/2+B)$ with integer baryon number $B$. The physical space can be enumerated by interlacing colour shapes. At each mass the trial operators act on the interacting vacuum. The hopping term can create particle–hole pairs relative to the filled even sublattice. With one species, the neutral density is a flavour singlet. The four-dimensional two-flavour isovector pion is a target for applying the method in another model. [Hamiltonian and independent colour-Fock comparison](https://github.com/arivero/piongap/tree/caf8316/lattice/staggered-hadrons) · [Kadam, Raychowdhury and Stryker on the $SU(3)$ physical basis](https://arxiv.org/abs/2212.04490)
 
 For every even-to-odd pair use one directed bilinear with the straight colour transporter between the two sites. Subtract its vacuum component after applying it. If the longest allowed string has $2q-1$ bonds, the number of columns is
+
 $$
  \sum_{j=1}^q \big[N-(2j-1)\big]=q(N-q).
  \tag{4}
 $$
-Each two-endpoint operator occurs once. If a sector has more states below $E_*$ than this number, a band vector orthogonal to all the columns exists by dimension. Conversely, having enough columns is compatible with linear dependence or with a very small least projection. We therefore compute the smallest eigenvalue directly when (4) permits coverage. The same test applies to a site-local baryon made by contracting three quarks with the colour tensor. Moving one or more quarks to another site with the specified colour transport enlarges that trial family.
+
+Each two-endpoint operator occurs once. If a sector has more states below $E_\ast$ than this number, a band vector orthogonal to all the columns exists by dimension. Conversely, having enough columns is compatible with linear dependence or with a very small least projection. We therefore compute the smallest eigenvalue directly when (4) permits coverage. The same test applies to a site-local baryon made by contracting three quarks with the colour tensor. Moving one or more quarks to another site with the specified colour transport enlarges that trial family.
 
 ## 4. How the required radius changes
 
-Set the cell length $L=Na$, the fermion mass to $m=2$, the electric coefficient to $K=a/2$ and $|t|=1/(2a)$. Energies below are vacuum-subtracted in the same units. The following spectra and least squared projections are numerical sparse-eigensolver results at cutoff $E_*=7.4$.
+Set the cell length $L=Na$, the fermion mass to $m=2$, the electric coefficient to $K=a/2$ and $|t|=1/(2a)$. Energies below are vacuum-subtracted in the same units. The following spectra and least squared projections are numerical sparse-eigensolver results at cutoff $E_\ast =7.4$.
 
 | $N$ | $L$ | Sector | Measured states | Smaller trial space | Enlarged trial space | Least squared projection after enlargement |
 |---:|---:|:---:|---:|:---|:---|---:|
@@ -111,7 +126,7 @@ An independent failure occurs when the lightest sector changes. At $N=10,L=12$, 
 ### Fixed physical radius and both endpoint orientations
 
 A spatial range and an operator span can be varied separately. Keep
-$L=8$, $E_*=7.4$, $m=2$, $K=a/2$ and $t=1/(2a)$ throughout. On each
+$L=8$, $E_\ast =7.4$, $m=2$, $K=a/2$ and $t=1/(2a)$ throughout. On each
 refinement include every odd distance $d$ with $ad\le R$. The forward
 source is $E_{oe}=\sum_c c^\dagger_{oc}c_{ec}$ with the straight
 transporter understood, and its adjoint is $E_{eo}$. Both act on the
@@ -188,7 +203,7 @@ Only the vacuum and its source images enter these moment bounds.
 At the common Euclidean time $\ell=0.1$, (3) gives a lower bound
 above 0.05 on every mesh. Integrating the exponential over the two
 energy intervals bounds their ratio from below by
-$e^{-\ell(E_*-b)}(E_*-r)/(E_*-b)$. The certified excitation floors
+$e^{-\ell(E_\ast -b)}(E_\ast -r)/(E_\ast -b)$. The certified excitation floors
 have $b>2.9$, and every energy-moment lower bound in the table exceeds 0.09.
 [Vacuum, moment and arithmetic bounds](https://github.com/arivero/piongap/blob/main/lattice/staggered-hadrons/radius-moments.md) · [Recorded certificates](https://github.com/arivero/piongap/blob/main/lattice/staggered-hadrons/results/radius-moments.json)
 
@@ -205,11 +220,13 @@ and the left factor on the band is invertible. In particular any
 dimension deficit survives this common time average.
 
 If $\alpha>0$, the quantitative result improves with the suppression of the exterior according to
+
 $$
  \alpha_r \ge
  \left[1+\frac{1-\alpha}{\alpha}
       \left(\frac{g_r(E_+)}{g_r(E_-)}\right)^2\right]^{-1}.
 $$
+
 Indeed, the projection from the trial space onto the band has
 smallest surjective singular value $\sqrt\alpha$. Every band vector
 $y$ therefore has a trial lift with projection $y$ and outside
@@ -233,7 +250,7 @@ in the chain is the worst projection across all states in a band.
 
 ## 5. Counting the unseen states independently
 
-A different calculation fixes the lattice couplings at $m=2$, $K=1$, $|t|=1/4$ as $N$ varies. It encloses ordered eigenvalues and the vacuum energy. Split a baryon sector into a low electric-and-mass core and its complement, with Hamiltonian blocks $A,B^*,B,C$. Choose a switch energy $\lambda_s$ below a certified exterior floor $\beta$. For $\lambda\le\lambda_s$ the exact reduced problem has the Schur term $B^*(C-\lambda)^{-1}B$, bounded above by $B^*B/(\beta-\lambda_s)$. The core by itself gives variational upper eigenvalues. The reduced lower matrix, together with the switch cutoff, gives lower eigenvalues for the corresponding low indices by the min–max principle or Schur inertia. Nearest-neighbor hopping makes the one-hop exterior sufficient to form $B^*B$. This is an inequality on the full complement, including the couplings within it.
+A different calculation fixes the lattice couplings at $m=2$, $K=1$, $|t|=1/4$ as $N$ varies. It encloses ordered eigenvalues and the vacuum energy. Split a baryon sector into a low electric-and-mass core and its complement, with Hamiltonian blocks $A,B^\ast,B,C$. Choose a switch energy $\lambda_s$ below a certified exterior floor $\beta$. For $\lambda\le\lambda_s$ the exact reduced problem has the Schur term $B^\ast (C-\lambda)^{-1}B$, bounded above by $B^\ast B/(\beta-\lambda_s)$. The core by itself gives variational upper eigenvalues. The reduced lower matrix, together with the switch cutoff, gives lower eigenvalues for the corresponding low indices by the min–max principle or Schur inertia. Nearest-neighbor hopping makes the one-hop exterior sufficient to form $B^\ast B$. This is an inequality on the full complement, including the couplings within it.
 
 The calculation bounds rounding errors in core and reduced matrices. Floating-point eigenvectors propose witnesses. The verifier rounds them to integer coordinates, bounds their Gram error and residual with integer products, and expands the eigenvalue intervals accordingly. Sector floors bound the discarded charges. The count is accepted only when the upper and lower numbers of levels below the *vacuum-subtracted* cutoff agree. The reported global gap interval likewise uses both ends of the ground-state enclosure.
 
@@ -267,12 +284,14 @@ integer comparison vector $w$ with $(C-z)w\ge\delta w$. Conjugation
 by $\mathrm{diag}(w)$ and the row-sum bound for matrices with
 nonpositive off-diagonals give $C-z\ge\delta I$ in spectrum.
 The inertia of the full shifted problem is then determined by
-$A-z-B^*(C-z)^{-1}B$. To bound this small matrix, propose solutions
+$A-z-B^\ast (C-z)^{-1}B$. To bound this small matrix, propose solutions
 $Y$ to $(C-z)Y=B$ on a larger shell, extend them by zero, and form
 $D=B-(C-z)Y$ over the *full* exterior. The identity
+
 $$
  B^*(C-z)^{-1}B=B^*Y+Y^*D+D^*(C-z)^{-1}D
 $$
+
 bounds the last term by $\|D\|^2/\delta$. All residuals, shifts from
 vacuum and Hamiltonian uncertainty, and core eigenvalue enclosures
 are included in the integer witness test.
@@ -292,7 +311,7 @@ At $N=12$ the neutral singlet dimension is 24,293,412. Take the
 24,460 interlacing paths with diagonal energy at most $179/9$.
 Let $X$ contain 28 rounded Ritz vectors supported on those paths.
 After allowing for entry rounding, positive strict diagonal dominance
-of $X^*(185139/65536-H)X$ proves that every nonzero vector in their
+of $X^\ast (185139/65536-H)X$ proves that every nonzero vector in their
 span has Rayleigh quotient below $185139/65536$. This upper bound
 on the ordered energy holds in the full Hilbert space.
 
@@ -312,13 +331,15 @@ Keep a fraction $1-\eta$ of that diagonal, drop the remaining
 nonnegative electric energy and bound the hopping plus staggered
 mass $2\eta$ by its free sea energy. The same cosine sum gives the
 following lower bound on the exterior for $\eta=1/12$:
+
 $$
  (1-\eta)271/9 + 18\left(2\eta-\sqrt{4\eta^2+33/32}\right)>12.
 $$
+
 Write $B_+$ for an entrywise upper bound on the absolute couplings
 from the retained paths to their one-hop exterior. At the switch,
 the far Schur term is bounded above in quadratic form by the
-diagonal of row sums of $B_+^*B_+/(12-z)$. Indeed take absolute
+diagonal of row sums of $B_+^\ast B_+/(12-z)$. Indeed take absolute
 values of each quadratic term and use $2|u_i u_j|\le
 |u_i|^2+|u_j|^2$. Subtract that diagonal and the entry-rounding
 allowance from the retained Hamiltonian. This gives a lower
@@ -342,8 +363,8 @@ the free energy matrix on those columns, and write $V$ for the
 electric energy. The free two-pair floor exceeds $\mu=3.772$.
 A sharper vacuum trial puts the desired absolute threshold below
 $s=3.504$. With $D=\mu I-L$ and $\delta=\mu-s$, one has
-$H-s\ge \delta+V-FDF^*$. A Schur complement reduces its negative
-index to that of $D^{-1}-F^*(\delta+V)^{-1}F$. This matrix has
+$H-s\ge \delta+V-FDF^\ast$. A Schur complement reduces its negative
+index to that of $D^{-1}-F^\ast (\delta+V)^{-1}F$. This matrix has
 size 37. Averaging the electric energy of the two diagonal colour
 generators over global colour rotations recovers the full Casimir
 after multiplying by four. The inverse-compression inequality
@@ -396,9 +417,11 @@ The energy margins also quantify the time average of Section 4.
 They give $E_+-E_->225/64-185139/65536>0.69$. With $r=10$ in the
 chain's physical units, averaging each directed radius-four
 source over times five to ten therefore gives
+
 $$
  \alpha_{10}>[1+(1/0.18-1)e^{-6.9}]^{-1}>0.99.
 $$
+
 This bound concerns the span after propagation. It assumes access to
 the propagated columns with their actual normalization. The same
 average preserves the dimension deficit of the forward sources at radius three. At twelve sites the distinct endpoints selected at radius three already occur at radius two. The lower bound of 0.134 for both orientations there also gives $\alpha_{10}>0.99$ on this twelve-site chain.

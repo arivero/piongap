@@ -17,10 +17,12 @@ A **pion** can be a coordinate in an action specified from scratch, or a measure
 Throughout, **ultraviolet** means the short-distance limit and **infrared** means the long-distance limit. A continuum ultraviolet construction needs a definition at every resolution. A positive gap asks whether there is an empty energy interval directly above the vacuum. These two limits can behave quite differently in the same model.
 
 Our simplest independent example has one matrix per lattice site,
+
 $$
  U_x=\sigma_x\,1+i\boldsymbol\tau\cdot\boldsymbol\pi_x,\qquad
  \sigma_x^2+|\boldsymbol\pi_x|^2=1 .
 $$
+
 Here $\boldsymbol\tau$ are Pauli matrices. The three pion coordinates and the sign of $\sigma$ specify a point of $SU(2)$. This group describes the possible values of a field. There are no colour links or quarks in the integral. The simplest bond favours neighbouring spins pointing the same way. A source $h\sigma$ selects a direction. The continuum measurements average these spins over **fixed physical regions** and rescale their amplitudes as the spacing $a$ tends to zero.
 
 To read a proof, ask four questions.
@@ -35,10 +37,12 @@ The vacuum here has zero matter density. Comparing iron and nickel by binding en
 ### One example to keep in mind
 
 For a vacuum-subtracted state $v$, Euclidean time gives
+
 $$
  C_v(t)=\langle v,e^{-tH}v\rangle=\int e^{-tE}\,d\nu_v(E),\qquad
  -\lim_{t\to\infty}\frac{\log C_v(t)}{t}=\inf\operatorname{supp}\nu_v .
 $$
+
 The slowest exponential present wins. A state of energy one that has zero overlap with $v$ contributes nothing, even if a state of energy two is easy to see. A measured rate therefore gives an **upper bound** on the full gap. Proving a lower bound means ruling out every lighter state, including those invisible to this measurement.
 
 In [two-dimensional electrodynamics](papers/schwinger-pions/paper.md#6-a-positive-pion-threshold-hiding-a-gapless-theory) two massless Dirac flavours give a relative field of mass $\mu$ and a singlet of mass $M$. Close the singlet gap at fixed $\mu>0$. One pion density still decays with threshold $\mu$. A centred **pair** of pion densities has a $t^{-4}$ tail, exposing the gapless sector. Now close the relative gap at fixed $M>0$. The one-field theory still reproduces every state and every projected pion insertion below the first singlet energy, even though the large-volume gap vanishes. It is the energy of the **omitted** states that protects this description.
@@ -109,6 +113,7 @@ Pure Yang–Mills has **no quark flavours and no pion triplet**. A proton, a nuc
 ### One measurement equivalent to positivity of the full gap
 
 There is a way to narrow the Yang–Mills problem considerably. Use the **total energy density** $T_{00}$ whose spatial charge generates time translations of every local field. For the [continued stress in the Wilson construction](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/VacuumReconstruction.lean#L52-L88), take the Euclidean time-time component $T^E_{44}$ in the same vacuum phase. Measure at the **same spatial point**, keeping all spatial momenta. Write
+
 $$
  C_{00}(t)=\langle T^E_{44}(t,\mathbf0)T^E_{44}(0,\mathbf0)\rangle
                   -\langle T^E_{44}\rangle^2,\qquad
@@ -122,9 +127,11 @@ $$
 [Half the window suffices for a state at rest](papers/sharp-support/half-window.md) is a supplement by Fable 5.2 xmax. Keeping the whole region where the second ordering vanishes, no joint spectral point has $E\lt M_\Lambda/2$ and $E+\lvert\mathbf a\rvert\lt2\Lambda$. The theorem above is the case $\lvert\mathbf a\rvert\le E$, and under boost invariance every mass obeys $m\ge\min(2\Lambda,M_\Lambda/2)$. One step of the argument is new; a [second reading by Opus 5.5](https://github.com/arivero/piongap/issues/7#issuecomment-7782989125) found it correct. [Geometry check](papers/sharp-support/half_window_check.py)
 
 Our [energy-density threshold theorem](papers/energy-density-gap/paper.md) gives
+
 $$
                 \boxed{\quad M_{00}/2\le\Delta\le M_{00}.\quad}
 $$
+
 Thus **a strictly positive exponential rate in this one correlation is equivalent to a positive physical gap**. The deduction uses locality, the relativistic spectrum and the released local translation identity in infinite space. A finite periodic lattice alone lacks the required boost symmetry. Proving that rate on the four-dimensional Wilson trajectory remains open. [Proof PDF](papers/energy-density-gap/paper.pdf) · [Causal geometry and checks](papers/energy-density-gap/geometry.py)
 
 Why can this field detect a problem that an ordinary pion or a glueball probe could miss? Suppose a local word had weight at positive energies below $M_{00}/2$. In a suitable frame, locality and the forward energy cone would force the commutator of that word with the energy density, tested against a low-energy packet, to have no frequency support near zero four-momentum. But the spatial integral of the commutator generates the time derivative of the word. It cannot vanish on every such excitation. [The proof of this step](papers/energy-density-gap/paper.md#2-a-causal-support-lemma) includes spatially extended measurements.
@@ -132,20 +139,22 @@ Why can this field detect a problem that an ordinary pion or a glueball probe co
 The factor of two is necessary. A free scalar of mass $m$ and the theory restricted to its even fields have identical energy-density correlations starting at $2m$. Their full gaps are $m$ and $2m$ respectively. Even a perfect measurement of this correlation need not give the exact value of the full gap. Two details matter in applications.
 
 * The [stress trace](glue-trace-matching.md) can miss a massless traceless sector. The theorem uses the component implementing **time translations**. Integrating over space to project onto exactly zero spatial momentum can also kill the vacuum transition.
-* In a theory with quarks, [Corollary 4](papers/energy-density-gap/paper.md#6-what-a-pion-theory-would-have-to-recover) gives a sufficient target for pion equivalence. If the pion histories detect every open energy interval below $E_*$ where the total energy density has weight, then $\Delta\ge\min(\Delta_\pi,E_*)/2$. This could transfer a gap without reconstructing every charged state. The interval-by-interval coverage remains to be proved for QCD.
+* In a theory with quarks, [Corollary 4](papers/energy-density-gap/paper.md#6-what-a-pion-theory-would-have-to-recover) gives a sufficient target for pion equivalence. If the pion histories detect every open energy interval below $E_\ast$ where the total energy density has weight, then $\Delta\ge\min(\Delta_\pi,E_\ast)/2$. This could transfer a gap without reconstructing every charged state. The interval-by-interval coverage remains to be proved for QCD.
 
 ### A test that works without a local translation density
 
 Pick the physical gauge-invariant vacuum space and let $v_j$ be a countable total family of states prepared by smeared gauge-invariant field histories, with the entire ground space projected out. Combine their positive autocorrelations into a function with a finite positive spectral measure,
+
 $$
  C_*(t)=\sum_{j\ge1}\frac{2^{-j}}{1+\lVert v_j\rVert^2}
                       \langle v_j,e^{-tH}v_j\rangle .
 $$
+
 For a nontrivial excited space the following are [equivalent gap tests](lattice/pion-spin/gap.md#7-after-cutoff-removal).
 
 * The physical spectrum has a gap $\Delta>0$.
-* For **one** $\mu>0$, the integral of $e^{\mu t}C_*(t)$ over positive time is finite.
-* All $b_n=\int_0^\infty t^{2n}C_*(t)\,dt/(2n)!$ are finite and the ratios $b_{n+1}/b_n$ have a **common** finite upper bound. Their supremum then equals $1/\Delta^2$.
+* For **one** $\mu>0$, the integral of $e^{\mu t}C_\ast (t)$ over positive time is finite.
+* All $b_n=\int_0^\infty t^{2n}C_\ast (t)\,dt/(2n)!$ are finite and the ratios $b_{n+1}/b_n$ have a **common** finite upper bound. Their supremum then equals $1/\Delta^2$.
 
 Why use a total family? Positive spectral weights cannot cancel. Every open energy interval containing states contributes to one of these readings. The pion proof earns the right to use one field by controlling the scalar and all other sectors. For pure gauge theory even a successful gap calculation in the [stress trace](glue-trace-matching.md) needs a coverage argument before it can replace the whole family.
 
@@ -285,7 +294,7 @@ The [pure Yang–Mills trace calculation](glue-trace-matching.md) uses the conse
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. For the mass-gap application the target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
 
-One direction of inference runs from equivalence to a gap. If a separate pion Hamiltonian is unitarily identified with the entire physical band below $E_*$, a gap $\Delta_\pi$ in that model gives $\Delta_{\rm phys}\ge\min(E_*,\Delta_\pi)$, with the ground spaces identified. In infinite volume, neutral observations can sometimes test charged states by separating a particle and its charge reverse. Under the generation, symmetry and clustering hypotheses of [Theorem 4](papers/pion-algebra/paper.md#10-detecting-a-gap-even-when-a-single-state-is-invisible), the gap seen by all pion histories satisfies $\Delta_\pi/2\le\Delta_{\rm loc}\le\Delta_\pi$, where $\Delta_{\rm loc}$ includes the local charged fields. This conclusion needs no one-particle pole. It excludes sectors requiring an external flux or infinite dressing.
+One direction of inference runs from equivalence to a gap. If a separate pion Hamiltonian is unitarily identified with the entire physical band below $E_\ast$, a gap $\Delta_\pi$ in that model gives $\Delta_{\rm phys}\ge\min(E_\ast,\Delta_\pi)$, with the ground spaces identified. In infinite volume, neutral observations can sometimes test charged states by separating a particle and its charge reverse. Under the generation, symmetry and clustering hypotheses of [Theorem 4](papers/pion-algebra/paper.md#10-detecting-a-gap-even-when-a-single-state-is-invisible), the gap seen by all pion histories satisfies $\Delta_\pi/2\le\Delta_{\rm loc}\le\Delta_\pi$, where $\Delta_{\rm loc}$ includes the local charged fields. This conclusion needs no one-particle pole. It excludes sectors requiring an external flux or infinite dressing.
 
 A candidate hadron theory must predict more than matching correlators for a few operators. For example, take its isometric direct sum with a state of energy $\delta>0$ orthogonal to all the matched fields. Every one of those correlators agrees at every time as $\delta$ is lowered. A successful construction needs a lower overlap bound on **every** low QCD state, an independent energy bound on the invisible complement, or a completeness result up to a stated energy. The bounds have to survive cutoff removal and volume growth in the order admitted by the same QCD witness.
 
