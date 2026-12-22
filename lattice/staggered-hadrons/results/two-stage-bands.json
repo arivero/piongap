@@ -1,0 +1,576 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "rows": [
+    {
+      "sites": 8,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        1222,
+        694
+      ],
+      "far_floor": [
+        "283/16",
+        "287/16"
+      ],
+      "vacuum": [
+        -0.24481,
+        -0.244791
+      ],
+      "window_shift": "229/32",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 7,
+          "per_abs_one_sign": 4,
+          "total_excited": 15
+        }
+      ],
+      "first_neutral_absolute": [
+        5.095703125,
+        5.09649658203125
+      ],
+      "first_baryon_absolute": [
+        5.789937,
+        5.790074
+      ],
+      "abs_B_at_least_two_floor": 11.671875,
+      "global_gap": [
+        5.340495,
+        5.341306
+      ],
+      "neutral_window_inertia": {
+        "core_size": 13,
+        "localized_exterior_size": 1209,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -2.17309,
+        "schur_first_positive_lower": 0.642713
+      },
+      "first_neutral_inertia": {
+        "core_size": 8,
+        "localized_exterior_size": 1214,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.351058,
+        "schur_first_positive_lower": 0.000671
+      },
+      "baryon_window_inertia": {
+        "core_size": 10,
+        "localized_exterior_size": 684,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 0,
+        "schur_last_negative_upper": -1.390532,
+        "schur_first_positive_lower": 1.320645
+      },
+      "seconds": 0.1
+    },
+    {
+      "sites": 12,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        5657,
+        3242
+      ],
+      "far_floor": [
+        "257/16",
+        "133/8"
+      ],
+      "vacuum": [
+        -0.384611,
+        -0.384587
+      ],
+      "window_shift": "449/64",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 11,
+          "per_abs_one_sign": 6,
+          "total_excited": 23
+        }
+      ],
+      "first_neutral_absolute": [
+        4.95556640625,
+        4.9566650390625
+      ],
+      "first_baryon_absolute": [
+        5.649812,
+        5.650622
+      ],
+      "abs_B_at_least_two_floor": 11.484375,
+      "global_gap": [
+        5.340153,
+        5.341276
+      ],
+      "neutral_window_inertia": {
+        "core_size": 21,
+        "localized_exterior_size": 5636,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -2.257436,
+        "schur_first_positive_lower": 0.658327
+      },
+      "first_neutral_inertia": {
+        "core_size": 12,
+        "localized_exterior_size": 5645,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.367632,
+        "schur_first_positive_lower": 0.000991
+      },
+      "baryon_window_inertia": {
+        "core_size": 16,
+        "localized_exterior_size": 3226,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.439427,
+        "schur_first_positive_lower": 1.349123
+      },
+      "seconds": 0.4
+    },
+    {
+      "sites": 16,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        15297,
+        8464
+      ],
+      "far_floor": [
+        "473/32",
+        "499/32"
+      ],
+      "vacuum": [
+        -0.524412,
+        -0.524382
+      ],
+      "window_shift": "441/64",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 15,
+          "per_abs_one_sign": 8,
+          "total_excited": 31
+        }
+      ],
+      "first_neutral_absolute": [
+        4.81591796875,
+        4.81689453125
+      ],
+      "first_baryon_absolute": [
+        5.509021,
+        5.51167
+      ],
+      "abs_B_at_least_two_floor": 11.296875,
+      "global_gap": [
+        5.3403,
+        5.341306
+      ],
+      "neutral_window_inertia": {
+        "core_size": 29,
+        "localized_exterior_size": 15268,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -2.372961,
+        "schur_first_positive_lower": 0.65657
+      },
+      "first_neutral_inertia": {
+        "core_size": 16,
+        "localized_exterior_size": 15281,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.393524,
+        "schur_first_positive_lower": 0.000727
+      },
+      "baryon_window_inertia": {
+        "core_size": 22,
+        "localized_exterior_size": 8442,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.509887,
+        "schur_first_positive_lower": 1.360946
+      },
+      "seconds": 1.3
+    },
+    {
+      "sites": 24,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        59359,
+        30272
+      ],
+      "far_floor": [
+        "815/64",
+        "889/64"
+      ],
+      "vacuum": [
+        -0.804022,
+        -0.803965
+      ],
+      "window_shift": "423/64",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 23,
+          "per_abs_one_sign": 12,
+          "total_excited": 47
+        }
+      ],
+      "first_neutral_absolute": [
+        4.53564453125,
+        4.53759765625
+      ],
+      "first_baryon_absolute": [
+        5.22277,
+        5.23596
+      ],
+      "abs_B_at_least_two_floor": 10.921875,
+      "global_gap": [
+        5.33961,
+        5.34162
+      ],
+      "neutral_window_inertia": {
+        "core_size": 45,
+        "localized_exterior_size": 59314,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -2.592016,
+        "schur_first_positive_lower": 0.680637
+      },
+      "first_neutral_inertia": {
+        "core_size": 24,
+        "localized_exterior_size": 59335,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.474269,
+        "schur_first_positive_lower": 0.000597
+      },
+      "baryon_window_inertia": {
+        "core_size": 34,
+        "localized_exterior_size": 30238,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.63453,
+        "schur_first_positive_lower": 1.415602
+      },
+      "seconds": 9.8
+    },
+    {
+      "sites": 26,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        77427,
+        38704
+      ],
+      "far_floor": [
+        "787/64",
+        "865/64"
+      ],
+      "vacuum": [
+        -0.87393,
+        -0.873857
+      ],
+      "window_shift": "209/32",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 25,
+          "per_abs_one_sign": 13,
+          "total_excited": 51
+        }
+      ],
+      "first_neutral_absolute": [
+        4.46533203125,
+        4.4677734375
+      ],
+      "first_baryon_absolute": [
+        5.149513,
+        5.167591
+      ],
+      "abs_B_at_least_two_floor": 10.828125,
+      "global_gap": [
+        5.339189,
+        5.341704
+      ],
+      "neutral_window_inertia": {
+        "core_size": 49,
+        "localized_exterior_size": 77378,
+        "exterior_gap_lower": 0.03125,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -2.641757,
+        "schur_first_positive_lower": 0.693116
+      },
+      "first_neutral_inertia": {
+        "core_size": 26,
+        "localized_exterior_size": 77401,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.501302,
+        "schur_first_positive_lower": 0.000563
+      },
+      "baryon_window_inertia": {
+        "core_size": 37,
+        "localized_exterior_size": 38667,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.661647,
+        "schur_first_positive_lower": 1.437086
+      },
+      "seconds": 14.3
+    },
+    {
+      "sites": 28,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        99028,
+        48538
+      ],
+      "far_floor": [
+        "95/8",
+        "843/64"
+      ],
+      "vacuum": [
+        -0.943841,
+        -0.943748
+      ],
+      "window_shift": "207/32",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 27,
+          "per_abs_one_sign": 14,
+          "total_excited": 55
+        }
+      ],
+      "first_neutral_absolute": [
+        4.39501953125,
+        4.3980712890625
+      ],
+      "first_baryon_absolute": [
+        5.075221,
+        5.099473
+      ],
+      "abs_B_at_least_two_floor": 10.734375,
+      "global_gap": [
+        5.338768,
+        5.341913
+      ],
+      "neutral_window_inertia": {
+        "core_size": 53,
+        "localized_exterior_size": 98975,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 8,
+        "schur_last_negative_upper": -2.720546,
+        "schur_first_positive_lower": 0.685698
+      },
+      "first_neutral_inertia": {
+        "core_size": 28,
+        "localized_exterior_size": 99000,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.531564,
+        "schur_first_positive_lower": 0.000303
+      },
+      "baryon_window_inertia": {
+        "core_size": 40,
+        "localized_exterior_size": 48498,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.713516,
+        "schur_first_positive_lower": 1.440466
+      },
+      "seconds": 17.9
+    },
+    {
+      "sites": 32,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        154381,
+        72832
+      ],
+      "far_floor": [
+        "355/32",
+        "25/2"
+      ],
+      "vacuum": [
+        -1.083682,
+        -1.083521
+      ],
+      "window_shift": "405/64",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 31,
+          "per_abs_one_sign": 16,
+          "total_excited": 63
+        }
+      ],
+      "first_neutral_absolute": [
+        4.2529296875,
+        4.2586669921875
+      ],
+      "first_baryon_absolute": [
+        4.922406,
+        4.964036
+      ],
+      "abs_B_at_least_two_floor": 10.546875,
+      "global_gap": [
+        5.336451,
+        5.342349
+      ],
+      "neutral_window_inertia": {
+        "core_size": 61,
+        "localized_exterior_size": 154320,
+        "exterior_gap_lower": 0.25,
+        "comparison_iterations": 12,
+        "schur_last_negative_upper": -2.87507,
+        "schur_first_positive_lower": 0.680208
+      },
+      "first_neutral_inertia": {
+        "core_size": 32,
+        "localized_exterior_size": 154349,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.601383,
+        "schur_first_positive_lower": 0.000617
+      },
+      "baryon_window_inertia": {
+        "core_size": 46,
+        "localized_exterior_size": 72786,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.813232,
+        "schur_first_positive_lower": 1.461905
+      },
+      "seconds": 36.4
+    },
+    {
+      "sites": 36,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        228682,
+        103994
+      ],
+      "far_floor": [
+        "331/32",
+        "761/64"
+      ],
+      "vacuum": [
+        -1.223561,
+        -1.223279
+      ],
+      "window_shift": "99/16",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 35,
+          "per_abs_one_sign": 18,
+          "total_excited": 71
+        }
+      ],
+      "first_neutral_absolute": [
+        4.109375,
+        4.11944580078125
+      ],
+      "first_baryon_absolute": [
+        4.761813,
+        4.829723
+      ],
+      "abs_B_at_least_two_floor": 10.359375,
+      "global_gap": [
+        5.332654,
+        5.343007
+      ],
+      "neutral_window_inertia": {
+        "core_size": 69,
+        "localized_exterior_size": 228613,
+        "exterior_gap_lower": 0.0625,
+        "comparison_iterations": 16,
+        "schur_last_negative_upper": -3.092509,
+        "schur_first_positive_lower": 0.651335
+      },
+      "first_neutral_inertia": {
+        "core_size": 36,
+        "localized_exterior_size": 228646,
+        "exterior_gap_lower": 0.0625,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -5.68712,
+        "schur_first_positive_lower": 0.000575
+      },
+      "baryon_window_inertia": {
+        "core_size": 52,
+        "localized_exterior_size": 103942,
+        "exterior_gap_lower": 0.25,
+        "comparison_iterations": 4,
+        "schur_last_negative_upper": -1.947034,
+        "schur_first_positive_lower": 1.477854
+      },
+      "seconds": 91.0
+    },
+    {
+      "sites": 40,
+      "retained_bare_energy_cap": "64/3",
+      "retained_states": [
+        325451,
+        142864
+      ],
+      "far_floor": [
+        "309/32",
+        "181/16"
+      ],
+      "vacuum": [
+        -1.363507,
+        -1.363018
+      ],
+      "window_shift": "387/64",
+      "bands": [
+        {
+          "cutoff": 7.4,
+          "neutral": 39,
+          "per_abs_one_sign": 20,
+          "total_excited": 79
+        }
+      ],
+      "first_neutral_absolute": [
+        3.962890625,
+        3.98046875
+      ],
+      "first_baryon_absolute": [
+        4.588996,
+        4.696593
+      ],
+      "abs_B_at_least_two_floor": 10.171875,
+      "global_gap": [
+        5.325909,
+        5.343976
+      ],
+      "neutral_window_inertia": {
+        "core_size": 77,
+        "localized_exterior_size": 325374,
+        "exterior_gap_lower": 0.03125,
+        "comparison_iterations": 76,
+        "schur_last_negative_upper": -3.549979,
+        "schur_first_positive_lower": 0.56701
+      },
+      "first_neutral_inertia": {
+        "core_size": 40,
+        "localized_exterior_size": 325411,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 8,
+        "schur_last_negative_upper": -5.793643,
+        "schur_first_positive_lower": 0.000535
+      },
+      "baryon_window_inertia": {
+        "core_size": 58,
+        "localized_exterior_size": 142806,
+        "exterior_gap_lower": 0.5,
+        "comparison_iterations": 8,
+        "schur_last_negative_upper": -2.143004,
+        "schur_first_positive_lower": 1.48434
+      },
+      "seconds": 171.7
+    }
+  ]
+}
