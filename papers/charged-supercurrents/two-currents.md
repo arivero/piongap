@@ -231,6 +231,8 @@ $$
 
 With $A(0)=1$ and $D_{\rm reg}(0)=0$ this defines a reference scale $\sqrt{F_\ast}=0.26$ GeV. In the same reference $F_\ast=m_n^2$ would need $g=0.98$, a factor $13$ below the measured coupling. No small parameter supports the reference. The pole at $m_n^2$ lies next to the $\pi N$ cut, and its continuation to $s=0$ depends on the form of the vertex away from the pole. The overlap itself can be obtained independently. For the charge $\Lambda^{-1}\int J$ it is $F_\ast=\beta/\Lambda$ with the [lattice value](https://arxiv.org/abs/2111.01608) $\beta=0.0127(11)\ {\rm GeV}^3$ of the operator of three quarks of equal chirality.
 
+For this charge the regular part follows from known numbers. Take the matrix element of $J$ between a nucleon of momentum $k$ and a pion, with $q=k-p$ and $s=q^2$. It is $P_\chi[W_0(s)+W_1(s)\thinspace q\!\!\!/m]\gamma_5u(k)$ up to phases, with the form factors of nucleon decay and a chiral projector. The divergence of $\gamma^\mu J$ has $W_0(s)$ as the coefficient of $q\!\!\!/$. The nucleon pole gives both form factors the term $m\thinspace\beta\thinspace g/(m^2-s)$, with $g=\sqrt2\thinspace g_{\pi NN}$ for a charged pion, and its value at $s=0$ is $\beta g/m=0.25\ {\rm GeV}^2$. At leading chiral order $W_0(0)=\beta(1+g_A)/f$ with $f=131$ MeV, and the pole contributes $2\beta g_A/f$. So the regular part at $s=0$ is $-\beta(g_A-1)/f=-0.03\ {\rm GeV}^2$. The lattice calculation gives $\lvert W_0(0)\rvert=0.151(31)$ and $0.159(35)\ {\rm GeV}^2$ for the two chiralities, hence $-0.10(4)$ and $-0.09(4)\ {\rm GeV}^2$. This uses the relative sign of $W_0$ and the pole. It is the one of leading order, and the lattice supports it: the ratio $W_1/W_0$ is $1$ for a pure pole, $1.12$ at leading order, and $0.9(2)$ and $1.1(3)$ in the two lattice channels, in the convention used here (the $W_1$ of the reference has the opposite sign). The pole is the larger term in the divergence of the composite charge at $s=0$.
+
 **One vacuum energy.** The two charges close on the same momentum, so a spontaneous breaking gives both Goldstinos the same constant $F$. The Goldstino of $Q_L$ opens $M^-\to\ell^-\tilde G$. With the coupling $g=(m_M^2-m_\ell^2)/F$ the lifetime of the $B$ meson requires $\sqrt F$ above $3$ to $4$ TeV ([earlier estimate](https://github.com/arivero/physres2/blob/f75655ecc9689277806929ef7c841c974eb07142/results/goldstino-pairs/README.md)). If the kaon is the partner of the electron, the [NA62 measurement](https://arxiv.org/abs/1212.4012) of $R_K$ raises this to about $100$ TeV. A charge between baryons and mesons with a hadronic scale then needs an explicit breaking, or a constant term in the current algebra as in partial breaking.
 
 ## 5. When is the charge conserved?
@@ -309,6 +311,7 @@ and this has two terms, $s'J$ and the product $TTTF$. So $J$ is the operator tha
 | The relations (6) | **New as a test**, to our knowledge, under exact flavour $SU(3)$ and factorization. They follow from the two-spinor identity |
 | The flavour rule and the counting of doublets | **New to our knowledge**, in the settings of §3. The contraction is the one of $R$-parity violation. The rule for a conserved $B$ and $L$ and the exclusion of the pion were not found |
 | Proposition 3 | **Application** of a known theorem. No earlier use for a supercurrent was found |
+| The regular part of the divergence of the composite charge | **Known numbers** for nucleon decay. Their reading as a divergence with a pole and a rest is new within this programme |
 | Formula (13) | **Exercise in anomaly matching.** The statement for general $n$ was not found |
 
 The search covered arXiv, INSPIRE and the 1966–1988 literature on hadronic supersymmetry, starting from [Miyazawa](https://doi.org/10.1143/PTP.36.1266) and from [Hwa and Nuyts](https://doi.org/10.1103/PhysRev.151.1215). The latter built odd currents from three quark fields. Several older papers were available as abstracts only. Two other language models recomputed the numbers and criticized the proofs, and their corrections are included. No person has reviewed the note.
@@ -317,7 +320,7 @@ The search covered arXiv, INSPIRE and the 1966–1988 literature on hadronic sup
 
 * The matrix elements between hadrons, where (6) gives tests with one overlap per spin ([qcdstring #13](https://github.com/arivero/qcdstring/issues/13) to [#15](https://github.com/arivero/qcdstring/issues/15)).
 * A pair of charges $Q_B,Q_L$ in a theory with a stationary vacuum, with the flavours allowed by the rule ([dualsm #17](https://github.com/arivero/dualsm/issues/17)).
-* The regular part of the divergence in (12), and with it the relation between the neutron mass and the breaking scale ([chatpublic #13](https://github.com/arivero/chatpublic/issues/13)).
+* The regular part of the divergence in (12) for a charge with terms beyond the three quarks, and with it the relation between the neutron mass and the breaking scale ([chatpublic #13](https://github.com/arivero/chatpublic/issues/13)). For the composite charge it is given in §4.
 
 ## Checks
 
