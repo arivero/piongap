@@ -96,7 +96,7 @@ $P$ and $V$ stand for the pair $Q\thinspace d^c$ in spin zero and in spin one. A
 | base $(\tfrac12,\tfrac12)$, grade three | 1 | 1 | 2 |
 | current (1) | 1 | 1/9 | 2/9 |
 
-**The three-quark current has exactly the strengths of the base $(\tfrac12,\tfrac12)$ with the diquarks at grade one**, summed over the two antiquark doublets of that multiplet. The other bases differ from it by a factor of $3$ and of $9$ in the last column. In the selected multiplet a polarized $[dd]$ pair with $J_3=I_3=-1$ sends its strength under the spin-up charge in **three equal parts** to the antiquark, to isospin $3/2$ and to spin $3/2$. This fixes the split asked for in [qcdstring #15](https://github.com/arivero/qcdstring/issues/15).
+**The three-quark current has exactly the strengths of the base $(\tfrac12,\tfrac12)$ with the diquarks at grade one**, summed over the two antiquark doublets of that multiplet. The other bases differ from it by a factor of $3$ and of $9$ in the last column. In the selected multiplet a polarized $[dd]$ pair with $J_3=I_3=-1$ sends its strength under the spin-up charge in **three equal parts** to the antiquark, to isospin $3/2$ and to spin $3/2$. For this multiplet, and without the static line, this answers the question of the split raised in [qcdstring #15](https://github.com/arivero/qcdstring/issues/15).
 
 **Relations with a common overlap.** For three different flavours take the baryon row $C_\alpha=\tfrac n2\thinspace(u^\beta d_\alpha s_\beta+u^\beta d_\beta s_\alpha)+s\thinspace u_\alpha(ds)$, a sum of the two types with colour contracted by $\epsilon$. Let $a_S$ be the amplitude for removing a pair of spin $S$. Assume that its overlap $\varphi_S$ depends on the spin of the pair alone. This is exact flavour $SU(3)$ together with a factorization into pair and spectator, and for flavour-diagonal mesons in the final state also nonet symmetry. With cyclic ordering of the flavours
 
@@ -211,7 +211,7 @@ and the same with $b$ in place of $s$. For the right row of $uds$ the spectator 
 * **Orbitals.** Products smeared with mutually orthogonal orbitals can evade the rule, as in [the three-doublet construction](https://github.com/arivero/ym-gap/blob/b7aed85413881ba860e6257b6625ef567f0b8580/notes/lepton-frame.md), at the price of a nonlocal current. Of the three meson doublets used there with the left row of $uds$, $(\bar u_RQ_1)$ violates the second condition in (8), $(\bar Q_1b_R)$ violates the first, and $(\bar u_RQ_2)$ is allowed.
 * **The lepton is an elementary field.** A composite endpoint with $B=-1$ involves a single row.
 
-**A known relative.** The contraction in (7) is the one that ties the couplings of $Q\thinspace d^c\ell$ and $u^cd^cd^c$ in [theories with broken R parity](https://arxiv.org/abs/hep-ph/0406039), where a common $d^c$ index gives proton decay at tree level. In those theories [loops constrain all products](https://arxiv.org/abs/hep-ph/9601387), because the Lagrangian violates $B$ and $L$. Here the Hamiltonian conserves both and the rule is a condition on the charge.
+**A known relative.** In $SU(5)$ [theories with broken R parity](https://arxiv.org/abs/hep-ph/0406039) the couplings of $Q\thinspace d^c\ell$ and $u^cd^cd^c$ come from one term, $\overline{\mathbf5}\thinspace\overline{\mathbf5}\thinspace\mathbf{10}$, which is the contraction in (7). A common $d^c$ index then gives proton decay at tree level. For any broken R parity [loops constrain all products](https://arxiv.org/abs/hep-ph/9601387), because the Lagrangian violates $B$ and $L$. Here the Hamiltonian conserves both and the rule is a condition on the charge.
 
 ### Where the neutron pole can appear
 
@@ -315,7 +315,7 @@ The search covered arXiv, INSPIRE and the 1966–1988 literature on hadronic sup
 
 **Open.**
 
-* The matrix elements between hadrons, where (6) gives tests with one overlap per spin ([qcdstring #13](https://github.com/arivero/qcdstring/issues/13)–[#16](https://github.com/arivero/qcdstring/issues/16)).
+* The matrix elements between hadrons, where (6) gives tests with one overlap per spin ([qcdstring #13](https://github.com/arivero/qcdstring/issues/13) to [#15](https://github.com/arivero/qcdstring/issues/15)).
 * A pair of charges $Q_B,Q_L$ in a theory with a stationary vacuum, with the flavours allowed by the rule ([dualsm #17](https://github.com/arivero/dualsm/issues/17)).
 * The regular part of the divergence in (12), and with it the relation between the neutron mass and the breaking scale ([chatpublic #13](https://github.com/arivero/chatpublic/issues/13)).
 
