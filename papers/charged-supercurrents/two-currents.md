@@ -47,7 +47,7 @@ $$
 
 Both are known. $J$ is written with its spinor indices in [Peskin's Les Houches lectures, Eq. (6.24)](https://www.slac.stanford.edu/pubs/slacpubs/3000/slac-pub-3021.pdf) and by [Eichten and Preskill, Eq. (A.14)](https://doi.org/10.1016/0550-3213(86)90207-5), and the two singlets are listed together by [Cox, Gherghetta and Paul, Eqs. (6)–(7)](https://arxiv.org/abs/2310.08557). The first one is $u^cd^cd^c+Q\thinspace d^c\ell+e^c\ell\ell$. Its squared weights $3:6:1$ count the pairs $\lbrace a,b\rbrace$ with two, one and no colour index. The second one is $(QQ+u^ce^c)\thinspace d^{c\dagger}+u^cQ\thinspace\ell^\dagger$.
 
-The two $F$ in $J$ are antisymmetric in $SU(5)$. Fermi statistics leaves two types. In **type N** the pair is symmetric in the family label and has spin one. In **type S** it is antisymmetric in the family label and has spin zero. For the total spin one half both follow from one composite scalar $H_j^b=(T^{ab}F_{ja})$,
+The two $F$ in $J$ are antisymmetric in $SU(5)$. Fermi statistics leaves two types. In **type N** the pair is symmetric in the family label and has spin one. In **type S** it is antisymmetric in the family label and has spin zero. A pair of spin one also forms a singlet of total spin $\frac32$ with $T$. So one family has exactly one singlet $TFF$ of spin one half, which is $J$, and one of spin $\frac32$. For the total spin one half both follow from one composite scalar $H_j^b=(T^{ab}F_{ja})$,
 
 $$
  J^N=H_1^bF_{2b}+H_2^bF_{1b},\qquad J^S=H_1^bF_{2b}-H_2^bF_{1b},              \tag{3}
@@ -283,7 +283,7 @@ $$
  \ell_K=-\frac{6}{n(n+3)} .                                                 \tag{13}
 $$
 
-This is a fraction for every $n\ge2$. The condition from $SU(n)_F^2\thinspace U(1)$,
+This is a fraction for every $n\ge2$. (For $n=2$ the global anomaly of $SU(2)$ would ask in addition for an odd $\ell_K$ and an even $\ell_N+\ell_S$. The gauge theory is asymptotically free for $n\le13$.) The condition from $SU(n)_F^2\thinspace U(1)$,
 
 $$
  n(n+2)\ell_N+n(n-2)\ell_S+\tfrac{n(n+1)}2\ell_K=3,
