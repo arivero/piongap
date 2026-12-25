@@ -310,11 +310,21 @@ and this has two terms, $s'J$ and the product $TTTF$. So $J$ is the operator tha
 | Agreement of (1) with the base $(\tfrac12,\tfrac12)$ of the multiplet of two supersymmetries, and the three equal parts | **New within this programme**, a short calculation |
 | The relations (6) | **New as a test**, to our knowledge, under exact flavour $SU(3)$ and factorization. They follow from the two-spinor identity |
 | The flavour rule and the counting of doublets | **New to our knowledge**, in the settings of §3. The contraction is the one of $R$-parity violation. The rule for a conserved $B$ and $L$ and the exclusion of the pion were not found |
-| Proposition 3 | **Application** of a known theorem. No earlier use for a supercurrent was found |
+| Proposition 3 | **Application** of a known theorem. No earlier use for a supercurrent was found. Close to it is [Weinberg 2012](https://arxiv.org/abs/1210.3864): in a scale-invariant theory a field of spin $j$ and dimension $j+1$ is free |
 | The regular part of the divergence of the composite charge | **Known numbers** for nucleon decay. Their reading as a divergence with a pole and a rest is new within this programme |
 | Formula (13) | **Exercise in anomaly matching.** The statement for general $n$ was not found |
 
 The search covered arXiv, INSPIRE and the 1966–1988 literature on hadronic supersymmetry, starting from [Miyazawa](https://doi.org/10.1143/PTP.36.1266) and from [Hwa and Nuyts](https://doi.org/10.1103/PhysRev.151.1215). The latter built odd currents from three quark fields. Several older papers were available as abstracts only. Two other language models recomputed the numbers and criticized the proofs, and their corrections are included. No person has reviewed the note.
+
+**Further sources from the search.** The first three were opened again on 25 December. The others were read by the agent that made the search.
+
+* [Csáki, Murayama and Telem](https://arxiv.org/abs/2104.10171) find the composite of charge $-5$ of §6 in $SU(5)$ with one family also with supersymmetry. It exists there in addition to the Goldstino.
+* [Bolognesi, Konishi and Luzio](https://arxiv.org/abs/2110.02104) quote the view that the agreement between the confining and the Higgs description of this theory is a coincidence. This is a caveat for reading the composite as the neutrino of the Higgs phase.
+* [Armoni, Shifman and Veneziano](https://arxiv.org/abs/hep-th/0403071) remark after their Eq. 4.4 that a daughter theory with two unitary groups has no colour-singlet supercurrent. This is a special case of the count of dimensions in §5.
+* The two types N and S correspond to the two flavour symmetries of the operators of three quarks and a singlet neutrino in effective theories, [Alonso et al.](https://arxiv.org/abs/1405.0486) and [Li et al.](https://arxiv.org/abs/2105.09329), Eqs. 4.17 to 4.26. No relation between their coefficients from $SU(5)$ was found.
+* The identity that turns a pair of spin one into a scalar pair for quarks of one chirality is in [Leinweber](https://arxiv.org/abs/nucl-th/9406001), Eq. 2.4, and in [Nagata, Hosaka and Dmitrašinović](https://arxiv.org/abs/0705.1896), Eq. 22. It is another form of the weights $3:1$.
+* Kane and Karl, Phys. Rev. D 22, 2808 (1980), Table V, correct the static ratio $3:1$ of nucleon decays into $\pi^0$ and $\rho^0$. With the recoil of the antiquark it becomes $49:41$, and for a relativistic antiquark $32:44$.
+* de Wit and Freedman, Phys. Rev. Lett. 35, 827 (1975): the amplitude for a Goldstone neutrino vanishes at zero momentum, against the observed end of the beta spectrum. Every reading of a neutrino as a Goldstino has to meet this.
 
 **Open.**
 
