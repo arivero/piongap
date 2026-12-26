@@ -15,6 +15,8 @@ There are no quarks, colour links or independent radial fields. The target is th
 
 ## Matched comparison
 
+[A spacelike test for a surviving four-pion interaction](bubble/README.md) · [PDF](bubble/paper.pdf) · [Measurements](bubble/analyse.py). A non-Gaussian relativistic limit must have a longitudinal propagator above the free curve of the matched mass at all sufficiently high Euclidean momenta. On three new finite tori, a local anisotropy measures the signed response averaged over all lattice momenta. Its ratio to the zero-mode response would have to collapse for the interaction to survive.
+
 On periodic $L^D$ boxes tune the second-moment transverse mass to $m_{2,T}L=2$ and the uniform source to $hM L^D=4$, where $M=\langle\sigma\rangle$. These hold a two-point definition of the axial stiffness fixed. The interaction test uses
 $$
         g_4=-\chi_{4,T}/(\chi_T^2\xi_T^D)

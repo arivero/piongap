@@ -4,6 +4,8 @@ The [model comparison](models/README.md) records which observables and states ma
 
 ## Does a four-dimensional nearest-neighbour pion interaction survive?
 
+The [spacelike test](lattice/pion-spin/bubble/README.md) bounds a signed average of the longitudinal and transverse response by $O(1/\log\xi)$ on the matched tori. Control the ratio $J$ of this average to the susceptibility deficit, measured near 3.7 on the first three sizes at $z=4$. A lower bound uniform in refinement would force Gaussianity. For a relativistic limit with a proposed positive deficit, test the required crossover of the longitudinal propagator above the matched free curve using equation (5).
+
 On the [matched action](lattice/pion-spin/paper.md#5-removing-the-volume-cutoff-as-well), keep the transverse second-moment mass $m$ and the stiffness $F^2$ fixed. The difference $1-\chi_L/\chi_T$ tests every limiting pion field for Gaussianity. In the growing-box limit a strictly positive deficit forces an interaction on separated supports. A bound tending to zero forces Gaussianity. Determine which occurs for four components. One possible first step is to bound the cumulative spectral weights in Section 6 or to extend the [positive longer-bond estimates](papers/pion-range/paper.md#appendix-a-how-much-can-the-bonds-be-shortened) to shorter interaction ranges.
 
 For the gap, the needed estimate is a positive exponential moment of the limiting transverse time displacement in (B9). A bound at the cutoff that is uniform in physical units would pass to the limit. Test the order of the volume and spacing limits explicitly. The current [two-sampler data](lattice/pion-spin/) keep the physical side at two, four or six correlation lengths within a refinement series.
