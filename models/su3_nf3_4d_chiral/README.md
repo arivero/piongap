@@ -22,6 +22,8 @@ With one negative quark mass, tune the light neutral pole to zero at fixed charg
 
 **The retuned Dashen double logarithm** has coefficient $845/9$ in units $(XY)^{3/2}/(16\pi^2 F_0^2)^2$. Four scales test it without an independent decay constant. [Derivation](dashen_double_log.md) · [PDF](dashen_double_log.pdf) · [Exact calculation](dashen_double_log.py) · [Numerical retuning](dashen_displacement.py)
 
+[How precisely can a mass scan resolve the double logarithm?](dashen_design.md) · [PDF](dashen_design.pdf) · [Design](dashen_design.py) · [Rational certificate](dashen_bound.py)
+
 ## An angle-independent two-photon matching test
 
 The archived Sakurai calculation supplies an observable for the singlet–octet extension. Let $r_P=g_{P\gamma\gamma}/g_{\pi^0\gamma\gamma}$ with the amplitudes obtained from $\Gamma(P\to\gamma\gamma)/m_P^3$. Under one-angle quark-flavour mixing and the anomaly normalization, with no additional two-photon contact term, the two-component amplitude vector is an orthogonal rotation of $(5 f_\pi/(3 f_q),\sqrt{2} f_\pi/(3 f_s))$. This gives
