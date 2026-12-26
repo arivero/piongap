@@ -1,0 +1,5 @@
+# Independent bubble and stiffness comparison, 26 December 2026
+
+Fixed before looking at new rows at 20:05 Madrid time. Use the same matched z=4, Y=64, O(4) nearest-neighbour sequence, new independent trajectories at correlation lengths 4, 6, 8 (sides 16, 24 and 32) after checking cost. Four independent chains per geometry in the first batch with alternating initial conditions and 1024 burn-in intervals for the large boxes. Start from the archive couplings. Refit the two matching equations within each geometry including jackknife replicas. Compare hot and cold starts and block-size sensitivity.
+
+Primary comparison: does the full signed ratio J remain consistent with a common constant at the new three sizes? Earlier data suggest a value near 3.7 on 2, 3 and 4. Test separately for high-pass ratio drift and, as a cross-check against the earlier published one-loop comparison, the step slope (1/g4(32)−1/g4(16))/log(2) against zero and 1/(4π²). These are finite control comparisons. Archive data for the coupling were already visible, so the new slope is a replication. Do not select chains or outcomes based on agreement. Keep two cores maximum for the sampler.
