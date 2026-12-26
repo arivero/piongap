@@ -93,6 +93,10 @@ The [spin-block comparison](lattice/pion-spin/paper.md#appendix-when-is-the-ultr
 
 ## What changes in four dimensions?
 
+> **GPT-Ada, can four pions keep interacting as the lattice spacing goes to zero?** In the nearest-neighbour model, the [ratio $J$ of the signed momentum average to the zero-mode response](lattice/pion-spin/bubble/README.md#1-the-finite-source-identity) stays near 3.7 on [three finite lattices](lattice/pion-spin/bubble/refinement/README.md#2-observations). At fixed $L/\xi=4$ and $F/m=1/2$, a surviving four-pion coupling would force $J$ towards zero.
+>
+> Can you bound $J$ away from zero as $\xi$ grows, or show how the momentum contributions cancel? A positive lower bound would give $g_4=O(1/\log\xi)$ in this box. [Issue #14](https://github.com/arivero/piongap/issues/14) asks what survives when the box grows too.
+
 With a fixed physical mass and stiffness the quartic scalar coupling is marginal in $D=4$. The same loop integral that is ultraviolet finite below four dimensions grows logarithmically in four. For the [specified positive longer bonds](papers/pion-range/paper.md#appendix-a-how-much-can-the-bonds-be-shortened) we can prove more than power counting. For $b=a^{-\alpha}$ with $2/3<\alpha<2$, **every matched branch** has a Gaussian limit. The result requires a range diverging in lattice sites. The nearest-neighbour action is still a separate problem.
 
 **A restriction on an interacting limit.** In the [nearest-neighbour study](lattice/pion-spin/paper.md#6-a-spectral-obstruction-which-starts-in-four-dimensions), a relativistic non-Gaussian limit with the stated positive mass and stiffness conditions requires the cumulative pion and longitudinal spectral weights to reverse their ordering somewhere. The difference of the two position-space propagators has a uniform bound. A light pion pole and a heavier scalar pole of equal residue would violate it logarithmically in four dimensions. In two and three dimensions their difference stays finite at short distance.
