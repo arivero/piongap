@@ -40,6 +40,7 @@ T = ([F(0), F(1)] + [F(k, 7) for k in range(1, 7)]
 choices = 0
 for j in (1, 5, 20, 60):
     eps = F(1, 2**j)
+    fractions = sorted({eps, F(1, 2), 1 - eps})
     for D, a in ((2*L - eps, 0), (3*L/2 - eps, L/2), (3*L/2 - eps, -L/2),
                  (0, 2*L - eps), (0, eps - 2*L), (0, 0), (L/3, L/4),
                  (L/3, -L/4), (L - eps, eps/2)):
@@ -48,10 +49,11 @@ for j in (1, 5, 20, 60):
         for Mp in sorted({m0 + eps, m0 + 1, 5*L, 20*L}):
             if Mp <= m0:
                 continue
-            for b in ((Mp - 2*D)*(1 - eps), (Mp - 2*D)/2, (Mp - 2*D)*eps):
+            for fraction in fractions:
+                b = (Mp - 2*D)*fraction
                 D1, D2, W, M2, M1, lo, hi, P = setup(L, D, abs(a), Mp, b)
                 choices += 1
-                for f in (eps, F(1, 2), 1 - eps):
+                for f in fractions:
                     wN = lo + f*(hi - lo)
                     assert lo < wN < hi and wN < L and wN < M1      # corner
                     for sg in (1, -1):

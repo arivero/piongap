@@ -29,11 +29,10 @@ From the repository root, recompute the full summary from the measured contracti
 cd models/su2_nf2_4d_wilson
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 python3 analyse_pairs.py
-python3 check_pairs.py
 python3 check_orientation.py
 ~~~
 
-For a fresh replay, continue in the same directory. The long step regenerates 19,456 gauge configurations for the four-point functions and the first 256 configurations of each of the 12 chains separately for the orientation control. It needs the original C++17 heat bath and seeds. Use a fresh output directory so no old chunks can enter the result. The programs read the original [measurement archive](../../lattice/determinant-test/measurements.tar.gz) directly.
+For a quick check with synthetic fields, run `python3 check_pairs.py`. Skip this command for a fresh replay since the library invocation below includes the same fields. Continue in the same directory. The long step regenerates 19,456 gauge configurations for the four-point functions and the first 256 configurations of each of the 12 chains separately for the orientation control. It needs the original C++17 heat bath and seeds. Use a fresh output directory so no old chunks can enter the result. The programs read the original [measurement archive](../../lattice/determinant-test/measurements.tar.gz) directly.
 
 ~~~sh
 work=$(mktemp -d)
