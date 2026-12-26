@@ -254,6 +254,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **A one-loop mass relation on the three-flavour Dashen boundary** gives a combination of neutral squared masses independent of the order-four couplings after retuning the charged poles and the neutral zero. The test uses a negative up-quark mass with electromagnetism switched off. [Derivation](models/su3_nf3_4d_chiral/dashen_boundary.md) · [PDF](models/su3_nf3_4d_chiral/dashen_boundary.pdf) · [Symbolic check](models/su3_nf3_4d_chiral/dashen_boundary.py)
 
+**The retuned Dashen double logarithm** has coefficient $845/9$ in units $(XY)^{3/2}/(16\pi^2 F_0^2)^2$. Four scales test it without an independent decay constant. [Derivation](models/su3_nf3_4d_chiral/dashen_double_log.md) · [PDF](models/su3_nf3_4d_chiral/dashen_double_log.pdf) · [Exact calculation](models/su3_nf3_4d_chiral/dashen_double_log.py) · [Numerical retuning](models/su3_nf3_4d_chiral/dashen_displacement.py)
+
 ## Heavy-meson bands
 
 **Which states do hadronic operators miss?** compares hadron operators against independently counted bands. For both meson-string orientations the sharp common physical radius is $12/5$ across five meshes at length eight. It covers the entire neutral band below 7.4 with certified worst squared projection above 0.09. At twelve sites the forward sources miss at least seven of the 27 dimensions. Adding their adjoints at the same endpoints gives a certified lower bound of 0.134. [Manuscript](papers/hadron-coverage/paper.md) · [PDF](papers/hadron-coverage/paper.pdf)
