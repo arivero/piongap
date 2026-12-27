@@ -16,6 +16,7 @@ papers: $(UV_NOTES)
 papers: papers/energy-density-gap/spin-window.pdf
 papers: papers/energy-density-gap/pion-band.pdf
 papers: papers/energy-density-gap/neutral-force.pdf
+papers: lattice/pion-spin/bubble/local-four.pdf lattice/pion-spin/bubble/mode-response.pdf
 papers: models/su3_nf3_4d_chiral/dashen_regulator.pdf
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
@@ -82,6 +83,16 @@ papers/energy-density-gap/spin-window.pdf: papers/energy-density-gap/spin-window
 papers/energy-density-gap/paper.pdf: papers/energy-density-gap/support.png
 papers/energy-density-gap/support.png: papers/energy-density-gap/geometry.py
 	python3 $<
+lattice/pion-spin/bubble/local-four.pdf: lattice/pion-spin/bubble/local-four.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd lattice/pion-spin/bubble && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" local-four.tex || exit 1; done && \
+	cp "$$build_dir/local-four.pdf" local-four.pdf
+lattice/pion-spin/bubble/mode-response.pdf: lattice/pion-spin/bubble/mode-response.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd lattice/pion-spin/bubble && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" mode-response.tex || exit 1; done && \
+	cp "$$build_dir/mode-response.pdf" mode-response.pdf
 lattice/pion-spin/paper.pdf: lattice/pion-spin/flow.png lattice/pion-spin/volumes.png
 lattice/pion-spin/flow.png: lattice/pion-spin/flow.py lattice/pion-spin/spin-results.json lattice/pion-spin/prediction.json
 	python3 $< --figure "$@"

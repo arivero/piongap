@@ -49,7 +49,7 @@ $$
           0\le G_T(x)-G_L(x)=M^2-Q(x)\le M^2 .
  \tag{2}
 $$
-Fourier inversion at zero gives (1). Individual $U_k$ need no sign. Replacing the sum of absolute contributions by the signed sum is essential.
+Fourier inversion at zero gives (1). This calculation uses only the signed sum. The [site covariance comparison](mode-response.md) additionally gives $U_k\ge0$ at every momentum under the stated Lee–Yang input.
 
 For the logarithm put $b=2\pi/z$ and $q=bj$ for integer momentum labels $j$. For $|q|\le\xi$ one has $\xi^2\widehat k^2\le |q|^2$. The lower bound on $S/z^4$ from this ball is a Riemann sum with element $b^4/(2\pi)^4$ for $(1+|q|^2)^{-2}$. For $z\ge z_0>0$ the mesh $b$ is bounded above. Outside a fixed ball larger than twice the maximum cell diameter, the cell errors are bounded in total by a constant times $\int_1^\infty r^3 r^{-5}dr$. Boundary cells cost $O_{z_0}(1)$ as well. Hence
 $$
@@ -191,6 +191,10 @@ Parentheses are one block-jackknife standard error at 128 intervals, statistical
 Separately, on the [existing positive-field archive](../volume-data.npz) the thirty first, second and third axial responses $U_k/D$ on ten four-dimensional geometries all have central estimates above one. The smallest is $1.437\pm0.022$ at $z=6,\xi=6$ on the first mode. The true inverse difference $K_k=1/B_k-1/A_k$ there gives $K_k/K_0=0.964\pm0.033$. These uncertainties include the correlated fit of the source and bond parameters, using the existing influence functions with blocks of 128. The response and the inverse difference cannot be interchanged in the data.
 
 ## 5. Scope and next test
+
+[Four-pion response at every momentum](mode-response.md) proves a nonnegative difference at every momentum conditional on a finite-graph Lee–Yang cone. A surviving interaction must give a signal on almost every mode in each fixed physical momentum box in the joint limit. Control across a growing logarithmic range remains open. [PDF](mode-response.pdf) · [TeX source](mode-response.tex) · [Six archived ensembles](compare-fields.md)
+
+[A local four-pion test on matched tori](local-four.md) gives a complementary measurement of the deficit using transverse fields alone. It controls the omitted part of the fourth leg uniformly in the torus size. [PDF](local-four.pdf) · [TeX source](local-four.tex)
 
 The [fixed critical spin study, Theorems 1.2–1.4](https://hexagonmath.org/pdf/2612.07484v1#page=3) treats a positive field-strength case for four components in a fixed state. Its §8.3 identifies a missing estimate on a walk in a random environment for the other case. The [single-logarithm study, Theorems 1.1–1.2](https://hexagonmath.org/pdf/2612.08195v1#page=6) treats a homogeneous two-component measure without the longitudinal source, with an infinite-volume subcritical coupling in the integrated bound. The proofs above do not import either triviality claim. Conditioning on two coordinates here leaves random bonds in the other plane. The inverse-propagator argument works on the unconditional four-component measure.
 
