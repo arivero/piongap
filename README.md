@@ -308,6 +308,8 @@ How much scalar stress must light hadrons carry below a proposed gluonic scale? 
 
 [A fixed pion pair in a prescribed invariant-mass band](papers/energy-density-gap/pion-band.md) constructs one outgoing pair with a guaranteed overlap with the energy density above the two-pion threshold. Local stress readings bound the overlap under stable-pion, crossing and analyticity assumptions. The pair can be chosen before the timelike form factor is known. [PDF](papers/energy-density-gap/pion-band.pdf) · [TeX source](papers/energy-density-gap/pion-band.tex)
 
+[The reach of the force between two neutral stress probes](papers/energy-density-gap/neutral-force.md) relates the weak static interaction to the shear and trace correlators at zero spatial momentum. For identical probes with a nonzero energy-density coupling, the local translation identities imply attraction at quadratic order and an inverse range between $\Delta$ and $2\Delta$ in a vacuum with gap $\Delta$. A separate two-flavour calculation predicts the long-distance pion contribution. [PDF](papers/energy-density-gap/neutral-force.pdf) · [TeX source](papers/energy-density-gap/neutral-force.tex)
+
 ## The matching test
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. For the mass-gap application the target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.
