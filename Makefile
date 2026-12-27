@@ -14,6 +14,7 @@ UV_NOTES = papers/pion-uv/paper.pdf papers/pion-loops/paper.pdf papers/four-dime
 .PHONY: papers
 papers: $(UV_NOTES)
 papers: papers/energy-density-gap/spin-window.pdf
+papers: papers/energy-density-gap/pion-band.pdf
 papers: models/su3_nf3_4d_chiral/dashen_regulator.pdf
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
@@ -62,6 +63,11 @@ models/su3_nf3_4d_chiral/dashen_regulator.pdf: models/su3_nf3_4d_chiral/dashen_r
 	cd models/su3_nf3_4d_chiral && \
 	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" dashen_regulator.tex || exit 1; done && \
 	cp "$$build_dir/dashen_regulator.pdf" dashen_regulator.pdf
+papers/energy-density-gap/pion-band.pdf: papers/energy-density-gap/pion-band.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd papers/energy-density-gap && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" pion-band.tex || exit 1; done && \
+	cp "$$build_dir/pion-band.pdf" pion-band.pdf
 papers/energy-density-gap/spin-window.pdf: papers/energy-density-gap/spin-window.tex
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd papers/energy-density-gap && \

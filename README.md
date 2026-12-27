@@ -306,6 +306,8 @@ How much scalar stress must light hadrons carry below a proposed gluonic scale? 
 
 [Separating scalar and spin-two stress at one spatial point](papers/energy-density-gap/spin-window.md) uses the trace and energy density over a finite Euclidean time interval to isolate spin-two weight. In two-flavour QCD with soft pion dominance, the spin-two share of the ninth energy-density time moment tends to $1/18$. A weighted combination of four higher moments tests the one-loop slope from pion scattering. [PDF](papers/energy-density-gap/spin-window.pdf) · [TeX source](papers/energy-density-gap/spin-window.tex)
 
+[A fixed pion pair in a prescribed invariant-mass band](papers/energy-density-gap/pion-band.md) constructs one outgoing pair with a guaranteed overlap with the energy density above the two-pion threshold. Local stress readings bound the overlap under stable-pion, crossing and analyticity assumptions. The pair can be chosen before the timelike form factor is known. [PDF](papers/energy-density-gap/pion-band.pdf) · [TeX source](papers/energy-density-gap/pion-band.tex)
+
 ## The matching test
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. For the mass-gap application the target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.

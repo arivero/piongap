@@ -28,6 +28,8 @@ The [angular shear test](papers/energy-density-gap/pion-shear.md) · [PDF](paper
 
 For the [local spin-two filter](papers/energy-density-gap/spin-window.md), measure the trace and energy density together at one spatial point. In two-flavour QCD without electromagnetism, test whether the spin-two fraction of the ninth time moment approaches $1/18$ as the pion mass decreases. Estimate the joint covariance and missing time tails of the moments with powers $11,13,15,17$ before testing the predicted slope of their weighted combination. This chiral test leaves the six-flavour coverage question open.
 
+For [a prescribed invariant-mass band](papers/energy-density-gap/pion-band.md), control the short-time part of the ninth spin-two moment and check for poles or cuts below the two-pion threshold in the crossed form factor. With an independent upper bound on the moment, choose the outgoing packet before comparing its overlap with the predicted minimum. This tests the stable-pion scattering channel and leaves possible lighter hidden stress open.
+
 ## What happens when the singlet and pion interact?
 
 Use the [two-flavour Schwinger calculation](papers/schwinger-pions/paper.md) as the zero-Dirac-mass calibration. With the sum current gauged, turn on equal light Dirac masses and compare a symmetry-preserving deformation with a small mass difference. Test the neutral one-pion density, the centered spatial pair and the singlet on the same interval. Locate the first failure of the one-field description by both a state count and a mixed matrix element. The gap of the whole system and the first allowed singlet contribution are distinct observables already at zero Dirac mass.
