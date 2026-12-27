@@ -260,6 +260,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **The retuned Dashen double logarithm** has coefficient $845/9$ in units $(XY)^{3/2}/(16\pi^2 F_0^2)^2$. Four scales test it without an independent decay constant. [Derivation](models/su3_nf3_4d_chiral/dashen_double_log.md) · [PDF](models/su3_nf3_4d_chiral/dashen_double_log.pdf) · [Exact calculation](models/su3_nf3_4d_chiral/dashen_double_log.py) · [Numerical retuning](models/su3_nf3_4d_chiral/dashen_displacement.py)
 
+[Can positive neutral masses test the Dashen double logarithm?](models/su3_nf3_4d_chiral/dashen_regulator.md) Two four-scale scans keep the light neutral pole above zero on the negative-up-mass branch. At order six their calibrated combination cancels the leading regulator bias. A finite-scale test still needs bounds on the remaining terms. [PDF](models/su3_nf3_4d_chiral/dashen_regulator.pdf) · [TeX source](models/su3_nf3_4d_chiral/dashen_regulator.tex)
+
 ## Heavy-meson bands
 
 **Which states do hadronic operators miss?** compares hadron operators against independently counted bands. For both meson-string orientations the sharp common physical radius is $12/5$ across five meshes at length eight. It covers the entire neutral band below 7.4 with certified worst squared projection above 0.09. At twelve sites the forward sources miss at least seven of the 27 dimensions. Adding their adjoints at the same endpoints gives a certified lower bound of 0.134. [Manuscript](papers/hadron-coverage/paper.md) · [PDF](papers/hadron-coverage/paper.pdf)
