@@ -302,6 +302,8 @@ The [pure Yang–Mills trace calculation](glue-trace-matching.md) uses the conse
 
 How much scalar stress must light hadrons carry below a proposed gluonic scale? [Five spacelike measurements](pion-trace-moments.md) test the threshold left after subtracting specified channels. A sixth bounds the fraction of a weighted trace integral above that scale. In two-flavour QCD with soft pion dominance the ratio of the fourth and fifth inverse moments approaches $306m_\pi^2/35$. Applying a pure-gauge scale to the remaining QCD channels requires independent matching. [PDF](papers/pion-trace-moments.pdf)
 
+[Separating scalar and spin-two stress at one spatial point](papers/energy-density-gap/spin-window.md) uses the trace and energy density over a finite Euclidean time interval to isolate spin-two weight. In two-flavour QCD with soft pion dominance, the spin-two share of the ninth energy-density time moment tends to $1/18$. A weighted combination of four higher moments tests the one-loop slope from pion scattering. [PDF](papers/energy-density-gap/spin-window.pdf) · [TeX source](papers/energy-density-gap/spin-window.tex)
+
 ## The matching test
 
 Fix a physical time step $\ell>0$, use units $\hbar=c=1$, and set $T=\exp(-\ell H_{\rm QCD})$. For the mass-gap application the target is a $q<1$ such that $T\le qI$ on the complement of the full ground space. It gives the physical energy bound $\Delta\ge-\log(q)/\ell$. Colour labels the microscopic fields used to construct observables. A colour-singlet baryon or meson can have electric charge. An isolated coloured quark pole is unnecessary for the comparison.

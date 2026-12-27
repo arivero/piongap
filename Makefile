@@ -13,6 +13,7 @@ EQUIVALENCE = papers/pion-algebra/paper.pdf papers/schwinger-pions/paper.pdf pap
 UV_NOTES = papers/pion-uv/paper.pdf papers/pion-loops/paper.pdf papers/four-dimensions/paper.pdf lattice/pion-spin/gap.pdf papers/pion-range/paper.pdf papers/ym-gap/paper.pdf papers/longitudinal-pion/paper.pdf papers/energy-density-gap/paper.pdf lattice/pion-spin/paper.pdf
 .PHONY: papers
 papers: $(UV_NOTES)
+papers: papers/energy-density-gap/spin-window.pdf
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
@@ -55,6 +56,11 @@ papers/pion-uv/shear.png: papers/pion-uv/figure.py papers/pion-uv/shear.py
 papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
+papers/energy-density-gap/spin-window.pdf: papers/energy-density-gap/spin-window.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd papers/energy-density-gap && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" spin-window.tex || exit 1; done && \
+	cp "$$build_dir/spin-window.pdf" spin-window.pdf
 papers/energy-density-gap/paper.pdf: papers/energy-density-gap/support.png
 papers/energy-density-gap/support.png: papers/energy-density-gap/geometry.py
 	python3 $<
