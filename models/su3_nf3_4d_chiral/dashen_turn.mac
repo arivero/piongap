@@ -1,0 +1,20 @@
+display2d:false$
+s:sqrt(3)$
+p:[7-4*s,7+4*s,16,0,20]$
+omega:[-16-25/s,-16+25/s,11/4,121/4,-1]$
+v:[-324-191/s,-324+191/s,451/2,905/2,-30]$
+vp:[0,0,264,0,-264]$
+w(k,z):=factor(sum(k[j]/(z+p[j]),j,1,5))$
+g:47/18$
+e:6*g*w(omega,z)+2*diff(w(v,z),z)+2*diff(w(vp,z),z,2)$
+print(factor(ratsimp(e)))$
+b:sum((g*omega[j]*(z+p[j])^3+v[j]*(z+p[j])^2+2*vp[j]*(z+p[j]))*log(z+p[j]),j,1,5)$
+fpprec:45$
+for zz in [3,4,6,10,20,30,40,50,60,70,80,100,150,200,300,400,500] do print(zz, makelist(float(bfloat(subst(zz,z,diff(b,z,j)))),j,1,4))$
+aa:sum(omega[j]*(z+p[j])^2*log(z+p[j]),j,1,5)$
+fpprec:60$
+for zz in [3,4,6,49,49.05b0,49.06b0,49.1b0,50,200,300] do print("z,a,b,b1",zz,bfloat(subst(zz,z,aa)),bfloat(subst(zz,z,b)),bfloat(subst(zz,z,diff(b,z))))$
+for zz in [49.052b0,49.053b0,49.055b0] do print("z,b1",zz,bfloat(subst(zz,z,diff(b,z))))$
+print("ratio",bfloat((subst(3,z,aa)-subst(4,z,aa))/(subst(4,z,aa)-subst(6,z,aa))),bfloat((subst(3,z,b)-subst(4,z,b))/(subst(4,z,b)-subst(6,z,b))))$
+for m in [6,10,12,16,20,24,32,40,50,60,100] do print("3,4,m",m,float(bfloat(subst(m,z,aa))),float(bfloat((subst(m,z,b)-subst(4,z,b))/2)),float(bfloat((subst(m,z,b)-subst(4,z,b))/2/(subst(m,z,aa)-subst(4,z,aa)))))$
+print("s34",bfloat((subst(4,z,b)-subst(3,z,b))/2/(subst(4,z,aa)-subst(3,z,aa))))$

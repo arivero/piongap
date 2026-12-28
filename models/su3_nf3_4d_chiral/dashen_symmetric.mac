@@ -1,0 +1,57 @@
+display2d:false$
+linel:180$
+ratprint:false$
+
+tr(B):=sum(B[jj,jj],jj,1,3)$
+ac(A,B):=A.B+B.A$
+cm(A,B):=A.B-B.A$
+sqr(A):=A.A$
+u22(A,C):=ac(sqr(A),sqr(C))/16+A.sqr(C).A/8$
+avec(A,C):=-(ac(A,cm(cm(A,C),C))+sqr(cm(A,C)))/4$
+lo(A,C,chi,p):=ratsimp(tr(chi.u22(A,C))/2+p*tr(avec(A,C))/4)$
+hi(A,C,chi,p,q):=block([D:sqr(A),E:sqr(C),r:cm(A,C),k1,k2,n1,n2,b2,b1,b11,b22,b21,b12,j4,j5,j6,j8,j12,xx,yy,tt],
+ k1:ac(A,r)/2,k2:avec(A,C),n1:cm(E,A)/2,n2:-cm(cm(E,A),A)/8,
+ b1:-tr(chi.D),b2:-tr(chi.E),b11:ac(A,C)/2,b22:u22(A,C),
+ b21:ac(D,C)/8+A.C.A/4,b12:ac(A,E)/4,
+ xx:tr(D)*tr(E),yy:tr(A.C)^2,tt:2*tr(chi),
+ j12:p*q*(3/32*(2*xx+yy)+3/16*(xx/2+5*yy/2)),
+ j4:p*(tt*tr(k2)+tr(D)*b2)+q*(tt*tr(n2)+tr(E)*b1),
+ j5:p*tr(2*chi.k2-cm(chi,C).k1-ac(chi,E).D/2)+q*tr(2*chi.n2-cm(chi,A).n1-ac(chi,D).E/2),
+ j6:2*tt*2*tr(chi.b22)+2*b1*b2+tr(chi.ac(A,C))^2,
+ j8:tr(4*chi.b22.chi+4*chi.b21.chi.C+4*chi.b12.chi.A+chi.D.chi.E+2*chi.b11.chi.b11),
+ ratsimp(j12+j4/8+3*j5/8+11*j6/144+5*j8/48))$
+d3(x,y,z):=matrix([x,0,0],[0,y,0],[0,0,z])$
+off(i,j,sign):=block([A:zeromatrix(3,3)],A[i,j]:1,A[j,i]:sign,A)$
+r:sqrt(3)$
+a:[off(1,2,1),off(1,3,1),off(2,3,1),d3(-4,2+r,2-r)/sqrt(15),d3(2,2*r-1,-1-2*r)/sqrt(15)]$
+oo:[off(1,2,-1),off(1,3,-1),off(2,3,-1)]$
+mu:[7-4*r+d,7+4*r+d,16+d,d,20+d]$
+mp:[0,0,96,0,264]$
+xx:d3(-1+d/2,8-4*r+d/2,8+4*r+d/2)$
+tt:tr(xx)$
+ee:d3(1,-1,-1)$
+zz:ratsimp(20*tt*xx/9-4*sqr(xx)/3-2*(tt^2-tr(sqr(xx)))*ident(3)/3-48*ee)$
+w:[16+25/r,16-25/r,-11/4,-121/4,1]$
+wp:[680+1190/r,680-1190/r,0,-1360,0]$
+omega:-w$
+vv:[-324-191/r,-324+191/r,451/2,905/2,-30]$
+rr(i):=if i<4 then 0 else if i=4 then -4/5 else 4/5$
+entry(i,j,C):=block([A:a[i],p:mu[i],q:mu[j],chi:2*xx,val,vd,val2],
+ val:lo(A,C,chi,p),
+ vd:lo(A,C,2*zz,mp[i])-(4*tt+3*p+3*q)*val+hi(A,C,chi,p,q),
+ if i>=4 then vd:vd+rr(i)*(lo(A+a[9-i],C,chi,p)-val-lo(a[9-i],C,chi,p)),
+ if j>=4 then vd:vd+rr(j)*(lo(A,C+a[9-j],chi,p)-val-lo(A,a[9-j],chi,p)),
+ ratsimp(-2*[w[i]*q*val,w[i]*(mp[j]*val+q*vd)+wp[i]*q*val]))$
+for j:1 thru 5 do block([row:[0,0],q:mu[j]],
+ for i:1 thru 5 do (row:row+entry(i,j,a[j]), if j<=3 then row:row-entry(i,j,oo[j])),
+ print(j,ratsimp(row-[omega[j]*q^2,47/18*omega[j]*q^3+vv[j]*q^2+2*omega[j]*q*mp[j]])))$
+/* Hellmann-Feynman check of projection differentiated in every quark direction */
+eigv(i):=block([D:a[i]],ratsimp(tr(zz.sqr(D))+4/9*tt*mu[i]-4/3*mu[i]^2+10/9*tr(xx.D)^2))$
+print("mass drift residuals",makelist(eigv(i)-mp[i],i,1,5))$
+print("mixing",ratsimp(tr(zz.a[4].a[5])+10/9*tr(xx.a[4])*tr(xx.a[5])))$
+dg(i,B):=tr(B.sqr(a[i]))$
+dgt(i,B):=block([D:a[i],p:mu[i]],ratsimp(
+ 22/9*(tr(B)*p+tt*dg(i,B))+10/3*p*dg(i,B)+20/9*tr(xx.D)*tr(B.D)
+ -p*(2*tr(B)+3*dg(i,B))-(2*tt+3*p)*dg(i,B)
+ +(if i>=4 then 2*rr(i)*tr(B.D.a[9-i]) else 0)))$
+for B in [d3(1,0,0),d3(0,1,0),d3(0,0,1)] do print("W.W' residuals",ratsimp(sum(w[i]*dg(i,B),i,1,5)),ratsimp(sum(wp[i]*dg(i,B)+w[i]*dgt(i,B),i,1,5)))$
