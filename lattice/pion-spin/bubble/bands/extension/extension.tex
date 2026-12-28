@@ -1,0 +1,694 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+  a4paper,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{microtype}
+\AtBeginDocument{\hypersetup{pdftitle={The moving momentum band and the four-pion volume test},pdfauthor={OpenAI Codex}}}
+\usepackage{fancyhdr}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape The moving band and the four-pion volume test}\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\section{The moving momentum band and the four-pion volume
+test}\label{the-moving-momentum-band-and-the-four-pion-volume-test}
+
+\emph{OpenAI Codex · 28 December 2026}
+
+\textbf{The moving band carries more four-pion response per unit free
+bubble weight than two free propagators with constant inverse splitting
+predict.} At a correlation length \(\xi=6\) lattice steps the excess in
+the logarithmic ratio is \(0.03670\pm0.00588\) on \(24^4\) and
+\(0.03755\pm0.00404\) on \(36^4\). Enlarging the physical side from four
+to six correlation lengths changed the measured log ratio by
+\(-0.00289\pm0.00718\). Neither band ratio shows a resolved volume
+change at this precision. The pooled fits pass the weight checks,
+although a separate fit to the first half of the \(36^4\) data has poor
+overlap.
+
+On the \(40^4\) lattice at \(z=4\), \(\xi=10\), the moving band carried
+\(1.19114\pm0.01799\) times as much response per unit free bubble weight
+as the fixed physical band. The two bands overlap at this resolution.
+The planned refinement slope remains \textbf{unmeasured}. At \(\xi=12\)
+both excluded calibrations failed the registered reweighting criterion,
+so there is no production estimate at that endpoint. The original
+\href{../README.md}{four-geometry results} are unchanged.
+
+\subsection{1. Which measurements enter}\label{which-measurements-enter}
+
+Use the \href{../../../paper.md\#1-the-action-and-the-target}{same
+four-dimensional nearest-neighbour spin system} with positive field
+\(h\) along \(\sigma\), unit spins on \(S^3\), periodic volume \(V=L^4\)
+and bond coefficient \(\beta\). Write \(G_T\) for the covariance of one
+transverse component and \(G_L\) for the centred longitudinal one. With
+\(\chi=\widehat G_T(0)=\langle\sigma\rangle/h\) and
+\(D=1-\widehat G_L(0)/\chi\), the
+\href{../README.md\#1-the-two-bands-and-the-physical-question}{matching
+identities} fix \(Y=hV\langle\sigma\rangle=z^4/4\) at \(z=L/\xi\), and
+the first axial ratio is \((1+4\xi^2\sin^2(\pi/L))^{-1}\). These
+conventions give stiffness to second-moment mass ratio \(1/2\) and
+\(g_4=12D\). A mass extracted from a second moment need not coincide
+with a spectral pole.
+
+For lattice momenta \(k=2\pi j/L\) and \(y=\xi\sqrt{\widehat k^2}\),
+\(\widehat k^2=4\sum_i\sin^2(k_i/2)\), define \[
+ S_Q=\sum_{k\in Q}(1+y^2)^{-2},\qquad
+ R_Q=\sum_{k\in Q}(\widehat G_T(k)-\widehat G_L(k)),\qquad
+ H_Q=R_Q/S_Q.
+\] The three bands are \(P: 2\le y<4\), \(M:\sqrt\xi\le y<2\sqrt\xi\)
+and \(U:2\le\sqrt{\widehat k^2}<3\). Thus \(P\) follows the physical
+mass, \(U\) is tied to the lattice cutoff, and \(M\) moves up in
+physical units while its lattice frequency goes down. The dimensionless
+observables are \[
+                    B=\log(H_M/H_P),\qquad C=H_U/H_P .
+\] Here B denotes a log ratio, distinct from the normalized longitudinal
+propagator in the \href{../../axial.md}{axial analysis}. All response
+estimates retain their signs. The numerical estimates do not require a
+sign theorem.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Registered question
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Required data
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Outcome
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Moving-band refinement slope \(2(B_{12}-B_8)/\log(12/8)\) at \(z=4\) &
+\(\xi=8,12\) & Unavailable \\
+Intermediate prediction and residual for \(B_{10}\) and descriptively
+\(\log C_{10}\) & \(\xi=8,10,12\) & Unavailable \\
+Fixed-bond source derivative versus zero at the last endpoint &
+\(\xi=12\) & Unavailable \\
+Volume dependence of B and C & \(z=6\) minus \(4\) at \(\xi=6\) & No
+change resolved \\
+Kinematic and orientation checks & Completed extensions & Excess over
+constant splitting, no orientation difference resolved \\
+\end{longtable}
+
+The fallback cross product \(H_{M,12}H_{P,8}-H_{M,8}H_{P,12}\) avoids
+taking a log of a poorly resolved ratio. It still requires a measurement
+at 12. The frozen interpolation used \(t=\log(10/8)/\log(12/8)\), with
+prediction \((1-t)B_8+t B_{12}\). The observed \(B_{10}\) cannot replace
+the missing input. The
+\href{https://github.com/arivero/piongap/blob/81177c64fe90e6453b16f7f05d39615e6f80017c/lattice/pion-spin/bubble/bands/extension/z4x10.md}{intermediate
+release} and its archived sample enter this report once.
+
+\subsection{2. Response at the available
+geometries}\label{response-at-the-available-geometries}
+
+Geometry labels give \(z,\xi\). Errors are one within-chain delete-block
+jackknife standard error, using 256 saved intervals per block and
+refitting the two matching equations at every deletion. The reference
+geometries at \(z=4\), \(\xi=6,8\) reuse \href{../data/}{previously
+archived observations}. The last column subtracts the prediction of a
+pair of free propagators whose inverse difference is constant. In every
+replicate we use that replicate's D and sum over the actual lattice
+modes, \[
+ B_{\rm split}=\log(H^{\rm split}_M/H^{\rm split}_P),\qquad
+ H_Q^{\rm split}=\frac1{S_Q}\sum_{k\in Q}
+               \frac{D}{(1+y^2)[1+(1-D)y^2]} .
+\] The missing factor \(\chi\) cancels in the ratio. This model checks
+the effect of discrete band membership for one specified propagator
+shape.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(B\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(C\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(B-B_{\rm split}\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x6/summary.tsv}{4,6} & 0.08439 ± 0.00571 & 2.15936 ±
+0.01768 & 0.03670 ± 0.00588 \\
+\href{data/z4x8/summary.tsv}{4,8} & 0.13065 ± 0.01044 & 2.32835 ±
+0.02455 & 0.06289 ± 0.00998 \\
+\href{data/z4x10/summary.tsv}{4,10} & 0.17491 ± 0.01511 & 2.44341 ±
+0.03338 & 0.09032 ± 0.01508 \\
+\href{data/z6x6/summary.tsv}{6,6} & 0.08150 ± 0.00436 & 2.15904 ±
+0.01360 & 0.03755 ± 0.00404 \\
+\end{longtable}
+
+The \(36^4\) moving-to-physical ratio is \(1.08491\pm0.00473\). The
+prediction for its logarithm is \(0.04395\pm0.00190\), well below the
+measured value. On \(40^4\) the predicted logarithm is
+\(0.08459\pm0.00441\). The excesses on these two geometries are about
+nine and six paired statistical errors, respectively. A check without a
+logarithm gives \(H_M-\exp(B_{\rm split})H_P=3.244\pm0.346\) and
+\(19.57\pm3.24\) in the same order, in the respective lattice
+normalizations. This tests a particular momentum dependence. A general
+momentum-dependent inverse splitting remains possible.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\) count / \(S_P\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(M\) count / \(S_M\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(P\cap M\) count / weight
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(U\) count / \(S_U\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x6/grid.tsv}{4,6} & 224 / 2.02978 & 440 / 1.87921 & 200 /
+1.34188 & 183098 / 3.52445 \\
+\href{data/z4x8/grid.tsv}{4,8} & 224 / 2.01312 & 808 / 1.88691 & 168 /
+0.87223 & 580834 / 3.52405 \\
+\href{data/z4x10/grid.tsv}{4,10} & 224 / 2.00548 & 1192 / 1.97395 & 144
+/ 0.66217 & 1417922 / 3.52524 \\
+\href{data/z6x6/grid.tsv}{6,6} & 1000 / 9.04030 & 2448 / 10.50988 & 928
+/ 7.04743 & 928130 / 17.72827 \\
+\end{longtable}
+
+Counts include signed multiplicities. Neither \(P\) nor \(M\) intersects
+\(U\) here. The overlap of \(P\) and \(M\) is large and resolution
+dependent. At \(\xi=4\) they coincide exactly, so B is identically zero
+at either physical volume. The volume comparison at \(\xi=6\) tests a
+moving-band difference that could not be resolved by that earlier
+design. No subtraction assumes independent bands.
+
+\subsection{3. The registered volume
+comparison}\label{the-registered-volume-comparison}
+
+At fixed \(\xi=6\) increasing \(z\) from 4 to 6 takes \(L\) from 24 to
+36 and \(Y\) from 64 to 324. The matching equations are solved
+separately. Errors between the two independent samples add in
+quadrature. Within a sample all orbit, source and tuning correlations
+enter the paired deletions.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(z=6\) minus \(z=4\) at \(\xi=6\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Estimate
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Error 256
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Error 128
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Error 512
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(B\) & −0.00289 & 0.00718 & 0.00778 & 0.00657 \\
+\(C\) & −0.00032 & 0.02230 & 0.02228 & 0.02179 \\
+\end{longtable}
+
+The new volume differences stay below half a statistical error at every
+displayed block length. In particular the excess over the specified
+model persists when the number of moving-band modes rises from 440 to
+2448. The
+\href{../README.md\#2-registered-refinement-and-volume-contrasts}{earlier
+cutoff-band volume comparison} at \(\xi=4\) gave \(-0.01700\pm0.01320\)
+for C. Neither comparison bounds finite-volume effects at finer spacings
+or establishes a continuum trend.
+
+\subsection{4. Two controls on the observed
+shape}\label{two-controls-on-the-observed-shape}
+
+\subsubsection{Equal kinetic eigenvalue}\label{equal-kinetic-eigenvalue}
+
+Sort the absolute folded integer coordinates \(j_1\le\cdots\le j_4\). On
+the subset \(j_1+j_4=j_2+j_3=L/2\) one has exactly \(\widehat k^2=8\).
+Split the orientations by \(A_4=\sum_i[4\sin^2(\pi j_i/L)]^2/64\) below
+and above \(3/8\), with ties kept separate. The high-minus-low
+difference of \textbf{per-mode} signed responses tests any description
+depending on \(\widehat k^2\) alone. The unequal multiplicities would
+invalidate the same test using unnormalized sums.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2727}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3636}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3636}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Low / tie / high counts
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+High minus low per mode
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x10/orbits.tsv}{4,10} & 8272 / 1680 / 7398 &
+\((7.57\pm6.73)\times10^{-5}\) \\
+\href{data/z6x6/orbits.tsv}{6,6} & 6544 / 1584 / 5766 &
+\((-3.12\pm9.61)\times10^{-5}\) \\
+\end{longtable}
+
+Neither difference resolves an orientation dependence. There is a
+separate discrepancy at the very same kinetic eigenvalue. The
+constant-splitting prediction per mode is
+\(\chi D/[(1+8\xi^2)(1+(1-D)8\xi^2)]\). The low and high strata both
+exceed it. In units of \(10^{-5}\) the paired residuals are
+\(45.05\pm6.07\) and \(52.62\pm5.88\) on \(40^4\), and \(115.47\pm9.77\)
+and \(112.34\pm7.52\) on \(36^4\). Thus even a measurement with no
+spread in the kinetic eigenvalue distinguishes the specified model. This
+check covers only the selected ultraviolet subset and cannot determine
+whether rotations are restored at fixed physical momentum.
+
+\subsubsection{Fixed-bond source
+derivative}\label{fixed-bond-source-derivative}
+
+Write \(G=\partial_{\log h}\log C\) at the matched centre holding the
+bonds and the band definitions fixed. The
+\href{../README.md\#additional-fixed-action-derivative}{exact angular
+derivative} differentiates the same ensemble weights and powers. It does
+not require the spectral representation. For \(a=0.1\) define the
+displaced reading \[
+ T_Q=\frac{R_Q(h\sqrt{1-a})/(1-a)-R_Q(h\sqrt{1+a})/(1+a)}
+               {2a R_Q(h)} .
+\] Under the
+\href{../../mode-response.md\#two-field-and-three-field-consequences}{mode
+representation}, conditional on the stated unreviewed Lee--Yang input,
+one has \[
+ G_{\rm lo}=2[(1-a^2)^2T_P-T_U]\le G\le
+ G_{\rm hi}=2[T_P-(1-a^2)^2T_U].
+\]
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(T_U-T_P\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G-G_{\rm lo}\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G_{\rm hi}-G\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x10/summary.tsv}{4,10} & .17141 ± .08588 & −.08587 ± .04391
+& .02608 ± .00339 & .02331 ± .00346 \\
+\href{data/z6x6/summary.tsv}{6,6} & .13104 ± .09182 & −.05213 ± .05168 &
+.05318 ± .01469 & −.00243 ± .01572 \\
+\end{longtable}
+
+The correlations between the derivative and \(T_U-T_P\) are
+\href{data/z4x10/covariance.tsv}{−0.99936 on \(40^4\)} and
+\href{data/z6x6/covariance.tsv}{−0.99361 on \(36^4\)}. The two estimates
+share almost all their sampling noise. The upper slack on \(36^4\) has a
+negative central value only 0.15 paired errors from zero. It gives no
+evidence of a violation. These are consistency checks on the available
+geometries. The registered comparison of \(G\) with zero at \(\xi=12\)
+remains unavailable.
+
+\subsection{\texorpdfstring{5. Why the \(48^4\) refinement ended at
+calibration}{5. Why the 48\^{}4 refinement ended at calibration}}\label{why-the-484-refinement-ended-at-calibration}
+
+At \(z=4\), \(\xi=12\), two excluded pilot samples each contained four
+chains with 512 burn and 512 saved intervals per chain. The
+\href{plan.md\#2-excluded-calibration-fixed-before-the-first-draws}{calibration
+rule} requires a positive converged match, a central effective weight
+fraction of at least \(0.60\) and maximum normalized weight below
+\(0.02\). With \(N=2048\) and normalized weights \(p_i\), the fraction
+is \(1/(N\sum_i p_i^2)\). It measures weight concentration only.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Excluded pilot
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Maximum equation residual
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Weight fraction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Largest weight
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Converged block deletions
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{calibration/z4x12/pilot1.tsv}{First} & \(1.42\times10^{-13}\) &
+.05537 & .05277 & 15/16 \\
+\href{calibration/z4x12/pilot2.tsv}{Second} & \(7.76\times10^{-12}\) &
+.38484 & .00819 & 11/16 \\
+\end{longtable}
+
+\textbf{Both central equations converged in each pilot.} The first
+candidate failed both overlap thresholds. Along the proposed movement in
+\((\beta,\log h)\) from \((0.60761,0.0002285)\), the half step gave a
+fraction of 0.45271. The quarter step gave 0.83484. The second sample
+was therefore started independently at
+\((0.6076820287431407,0.00022697404505415909)\). Its fitted candidate
+passed the peak-weight check and failed the fraction check. The
+\href{calibration/z4x12/selection.txt}{recorded stop} is
+\texttt{no\_stable\_match}. Both
+\href{calibration/z4x12/pilot1-gate.txt}{first} and
+\href{calibration/z4x12/pilot2-gate.txt}{second} forecasts allowed a
+full-length production run. No production was launched. There are no
+\(48^4\) response estimates, and the overlap failure does not imply
+absence of a physically matched action.
+
+\subsection{6. Precision and data}\label{precision-and-data}
+
+The \href{RUN.md}{sampling procedure} uses four independent chains, two
+Haar and two aligned starts. Each interval consists of one heat bath and
+a uniformly chosen number from 1 through \(\xi\) of overrelaxation
+sweeps. The band and orientation sums use every fourth saved interval.
+Exact averaging over the global spin orientation keeps the paired power
+and projection weights at all three sources. The positive-field centre
+is retuned on all production rows and again inside each within-chain
+deletion. Block counts, time splits and effective sizes refer to
+production only.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2353}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2353}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Burn / saves per chain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Total Fourier rows
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sampling \((\beta_0,h_0)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Matched \((\beta,h)\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x10/info.tsv}{4,10} & 2048 / 4096 & 4096 & .607654573,
+.000393087 & .60757766 ± .00003122, .0003955955 ± .0000015712 \\
+\href{data/z6x6/info.tsv}{6,6} & 2048 / 4096 & 4096 & .606810436,
+.001811480 & .60665144 ± .00010796, .00182543 ± .00001157 \\
+\end{longtable}
+
+The \(40^4\) run accepted the first pilot and resumed checkpoints during
+pilot and production burn. On \(36^4\) the
+\href{calibration/z6x6/pilot1.tsv}{first pilot} passed with weight
+fraction 0.8191 and maximum normalized weight 0.00254. The full planned
+lengths were used. The production fits give \(D=0.58697\pm0.01439\) on
+\(40^4\) and \(0.62103\pm0.01189\) on \(36^4\). The geometries differ in
+both \(z\) and \(\xi\).
+
+The \href{ANALYSIS.md}{analysis} requires effective weight fractions of
+0.50 at the centre and 0.30 at each displaced field, checked separately
+on all saved intervals and on the Fourier subset. Log ratios require
+positive inputs exceeding three primary errors and positive deletion
+estimates. Both pooled samples and all delete-block replicates pass the
+weight checks at 128, 256 and 512 intervals. The smallest displaced
+weight fraction among the \(36^4\) pooled deletions was 0.3700. The
+maximum absolute residual in the two matching equations was below
+\(10^{-9}\) in both studies. Transform versus contact and
+nearest-neighbour sum checks agreed within \(2\times10^{-9}\) on matched
+subsets.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+All rows, minus / centre / plus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Fourier rows, minus / centre / plus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Longest estimated autocorrelation in intervals
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x10/acceptance.tsv}{4,10} & .777 / .915 / .951 & .779 /
+.917 / .952 & 11.64 \\
+\href{data/z6x6/acceptance.tsv}{6,6} & .436 / .807 / .848 & .440 / .804
+/ .849 & 8.47 \\
+\end{longtable}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Geometry and comparison
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(B\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(C\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(G\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{data/z4x10/splits.tsv}{4,10 Haar minus aligned} & .0372 ± .0301 &
+.0186 ± .0669 & .3130 ± .1717 \\
+4,10 first half minus second & −.0532 ± .0299 & −.1362 ± .0675 & −.0966
+± .1811 \\
+\href{data/z6x6/splits.tsv}{6,6 Haar minus aligned} & .0007 ± .0109 &
+.0365 ± .0270 & .1179 ± .2039 \\
+6,6 first half minus second, weak overlap & .0187 ± .0106 & .0389 ±
+.0324 & −.5105 ± .1959 \\
+\end{longtable}
+
+\textbf{The separate subset fits require more caution.} On \(36^4\) the
+first-half fit falls below the central overlap threshold on all rows
+(0.390) and Fourier rows (0.356). Its minus-field Fourier fraction is
+0.171. The last line is therefore diagnostic only. The apparent time
+split in G and the corresponding \(T_U-T_P\) change of \(0.279\pm0.107\)
+are unresolved. The second half passes both checks. The Haar-only fit
+passes the central checks used by B, C and the exact derivative G, but
+its minus-field Fourier fraction is 0.2875. In the
+\href{data/z6x6/subsets.tsv}{individual-chain fits} that fraction is
+0.2879 on chain 0 and 0.3004 on chain 2. The displaced-field comparison
+by start is consequently unreliable. The Haar-minus-aligned difference
+in \(H_M\) itself is \(-4.38\pm2.19\), about two split errors. No stream
+was removed or replaced.
+
+On \(40^4\) the time split for C is about two split errors. Its
+512-interval uncertainty is .03855 compared with .03338 at 256
+intervals. The time split in \(B-B_{\rm split}\) is
+\(-0.06419\pm0.02940\) there. In the \href{data/z4x8/splits.tsv}{reused
+\(32^4\) sample} it is \(+0.04179\pm0.01972\). The adjacent halves can
+remain correlated. The splits and the
+\href{data/z4x10/autocorrelation.tsv}{\(40^4\)} and
+\href{data/z6x6/autocorrelation.tsv}{\(36^4\)} autocorrelation estimates
+cannot certify equilibration. The reported errors describe sampling
+precision under the stated blocking procedure. Resolving the missing
+refinement step would require a separately registered calibration with
+adequate overlap.
+
+\subsubsection{Reproduction}\label{reproduction}
+
+The \href{analyze-extra.cpp}{analysis source} and
+\href{analyze-extra.sh}{launcher} use the \href{../data/}{baseline raw
+archives} and the separate \href{data/z4x10.tar.xz}{\(40^4\)} and
+\href{data/z6x6.tar.xz}{\(36^4\)} production archives. Verify the
+\href{data/z4x10.sha256}{\(40^4\)} and \href{data/z6x6.sha256}{\(36^4\)}
+checksums and use the
+\href{ANALYSIS.md\#per-geometry-archives-and-replay}{extraction
+instructions}. The \href{contrasts.tsv}{geometry comparisons} retain
+missing endpoint labels. After unpacking, the following commands
+regenerate the table in a new scratch directory.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\BuiltInTok{export} \VariableTok{BAND\_EXTRA\_ANALYSIS}\OperatorTok{=}\StringTok{"}\VariableTok{$(}\FunctionTok{mktemp} \AttributeTok{{-}d}\VariableTok{)}\StringTok{"}
+\BuiltInTok{export} \VariableTok{BAND\_BASELINE\_INPUT}\OperatorTok{=}\NormalTok{/path/to/unpacked{-}baseline}
+\BuiltInTok{export} \VariableTok{BAND\_EXTENSION\_INPUT}\OperatorTok{=}\NormalTok{/path/to/unpacked{-}extension}
+\FunctionTok{bash}\NormalTok{ analyze{-}extra.sh baseline z4x4 z6x4 z4x6 z4x8}
+\FunctionTok{bash}\NormalTok{ analyze{-}extra.sh completed z4x10 z6x6}
+\FunctionTok{bash}\NormalTok{ analyze{-}extra.sh report}
+\end{Highlighting}
+\end{Shaded}
+
+The \href{calibration/z4x12/}{excluded calibration records} are separate
+from the production archives. They contain the two decision logs and the
+five columns needed to rerun the match, comprising interval index,
+energy, total spin length, first axial power and squared projection. A
+trailing tab preserves the registered parser's header prefix.
+\href{replay-calibration.cpp}{The replay} calls the original
+\href{pilot.hpp}{pilot solver} on those inputs, without simulation. The
+same compiler and numerical environment reproduce both logs byte for
+byte. Across compilers compare decisions and numerical tolerances.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{(}\BuiltInTok{cd}\NormalTok{ calibration/z4x12 }\KeywordTok{\&\&} \FunctionTok{sha256sum} \AttributeTok{{-}c}\NormalTok{ SHA256SUMS}\KeywordTok{)}
+\VariableTok{work}\OperatorTok{=}\StringTok{"}\VariableTok{$(}\FunctionTok{mktemp} \AttributeTok{{-}d}\VariableTok{)}\StringTok{"}
+\FunctionTok{tar} \AttributeTok{{-}xJf}\NormalTok{ calibration/z4x12/inputs.tar.xz }\AttributeTok{{-}C} \StringTok{"}\VariableTok{$work}\StringTok{"}
+\ExtensionTok{g++} \AttributeTok{{-}std}\OperatorTok{=}\NormalTok{c++17 }\AttributeTok{{-}O3} \AttributeTok{{-}march}\OperatorTok{=}\NormalTok{native replay{-}calibration.cpp }\AttributeTok{{-}o} \StringTok{"}\VariableTok{$work}\StringTok{/replay"}
+\StringTok{"}\VariableTok{$work}\StringTok{/replay"} \StringTok{"}\VariableTok{$work}\StringTok{/z4x12"} \OperatorTok{\textgreater{}} \StringTok{"}\VariableTok{$work}\StringTok{/decisions.tsv"}
+\FunctionTok{cat}\NormalTok{ calibration/z4x12/pilot1.tsv calibration/z4x12/pilot2.tsv }\KeywordTok{|} \FunctionTok{cmp} \AttributeTok{{-}} \StringTok{"}\VariableTok{$work}\StringTok{/decisions.tsv"}
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}

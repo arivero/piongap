@@ -1,0 +1,4 @@
+geometry	block	replicas	central_overlap_ok	all_fields_overlap_ok	weak_center_deletions	weak_shifted_deletions	logB	logC
+z4x8	128	192	1	1	0	0	1	1
+z4x8	256	96	1	1	0	0	1	1
+z4x8	512	48	1	1	0	0	1	1

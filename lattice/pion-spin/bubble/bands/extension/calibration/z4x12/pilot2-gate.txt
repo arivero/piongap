@@ -1,0 +1,1 @@
+# gate_utc=1798442741 tag=z4x12 forecast_pilots=1 burn_us=0.22087913240731502 save_us=0.28887737532052005 future_burn_us=0.32000000000000001 future_save_us=0.36109671915065006 available_s=26299 projected_with_25pct_s=13335.322530513753 feasible_saves=4096 reserved_z4x12=0
