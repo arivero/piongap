@@ -192,6 +192,8 @@ Separately, on the [existing positive-field archive](../volume-data.npz) the thi
 
 ## 5. Scope and next test
 
+[Where does the four-pion response move under refinement?](bands/README.md) resolves the full sum into momentum bands. At $L/\xi=4$, doubling $\xi$ from 4 to 8 raises the cutoff-to-physical ratio per unit free bubble weight by $0.436\pm0.027$. Both bands lose share of the total nonzero response. [Registered plan](bands/plan.md) · [PDF](bands/bands.pdf) · [TeX source](bands/bands.tex)
+
 [Four-pion response at every momentum](mode-response.md) proves a nonnegative difference at every momentum conditional on a finite-graph Lee–Yang cone. A surviving interaction must give a signal on almost every mode in each fixed physical momentum box in the joint limit. Control across a growing logarithmic range remains open. [PDF](mode-response.pdf) · [TeX source](mode-response.tex) · [Six archived ensembles](compare-fields.md)
 
 [A local four-pion test on matched tori](local-four.md) gives a complementary measurement of the deficit using transverse fields alone. It controls the omitted part of the fourth leg uniformly in the torus size. [PDF](local-four.pdf) · [TeX source](local-four.tex)

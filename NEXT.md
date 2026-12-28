@@ -4,6 +4,8 @@ The [model comparison](models/README.md) records which observables and states ma
 
 ## Does a four-dimensional nearest-neighbour pion interaction survive?
 
+The [four registered momentum scans](lattice/pion-spin/bubble/bands/README.md) separate a fixed physical band from a cutoff band. Test how much of their difference persists on the [intermediate momentum scales](lattice/pion-spin/bubble/bands/extension/plan.md) that grow in physical units while shrinking in lattice units. Repeat the volume comparison at fixed $\xi$ before interpreting a change in the ratio as a continuum effect.
+
 [Four-pion response at every momentum](lattice/pion-spin/bubble/mode-response.md) proves a nonnegative difference at every momentum conditional on a finite-graph Lee–Yang cone. A surviving interaction must give a signal on almost every mode in each fixed physical momentum box in the joint limit. Control across a growing logarithmic range remains open. [PDF](lattice/pion-spin/bubble/mode-response.pdf) · [TeX source](lattice/pion-spin/bubble/mode-response.tex) · [Six archived ensembles](lattice/pion-spin/bubble/compare-fields.md)
 
 Use the [local four-pion test](lattice/pion-spin/bubble/local-four.md) to compare the susceptibility deficit with a connected correlation on a finite region at the same matched parameters. Keep the error from removing nearly coincident points separate from the error from truncating the fourth leg. A uniform bound on the separated measurement would test the proposed logarithmic decay as the box grows.
