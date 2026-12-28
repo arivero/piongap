@@ -18,6 +18,8 @@ With electromagnetism external, two diagonal probes and the neutral poles measur
 
 ## Neutral poles at the Dashen boundary
 
+[A positive double logarithm across the three-flavour Dashen boundary](dashen_family.md) gives a positive-mass test in three-flavour chiral perturbation theory without electromagnetism. In the original squared-mass units, tune the charged poles to $11-4\sqrt3$ and $11+4\sqrt3$ and the light diagonal pole to 4. The leading heavy poles are 20 and 24, below the three-particle threshold of 36. The one-loop calibration changes with this common shift while the projected double-log coefficient remains $845/9$. [PDF](dashen_family.pdf) · [TeX source](dashen_family.tex)
+
 With one negative quark mass, tune the light neutral pole to zero at fixed charged pion and kaon masses. The other two squared masses receive local corrections along just one direction. The orthogonal combination has a calculable one-loop shift. [Derivation](dashen_boundary.md) · [PDF](dashen_boundary.pdf) · [Symbolic check](dashen_boundary.py)
 
 **The retuned Dashen double logarithm** has coefficient $845/9$ in units $(XY)^{3/2}/(16\pi^2 F_0^2)^2$. Four scales test it without an independent decay constant. [Derivation](dashen_double_log.md) · [PDF](dashen_double_log.pdf) · [Exact calculation](dashen_double_log.py) · [Numerical retuning](dashen_displacement.py)

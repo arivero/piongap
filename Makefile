@@ -18,6 +18,7 @@ papers: papers/energy-density-gap/pion-band.pdf
 papers: papers/energy-density-gap/neutral-force.pdf
 papers: lattice/pion-spin/bubble/local-four.pdf lattice/pion-spin/bubble/mode-response.pdf
 papers: models/su3_nf3_4d_chiral/dashen_regulator.pdf
+papers: models/su3_nf3_4d_chiral/dashen_family.pdf
 papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
@@ -60,6 +61,11 @@ papers/pion-uv/shear.png: papers/pion-uv/figure.py papers/pion-uv/shear.py
 papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
+models/su3_nf3_4d_chiral/dashen_family.pdf: models/su3_nf3_4d_chiral/dashen_family.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd models/su3_nf3_4d_chiral && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" dashen_family.tex || exit 1; done && \
+	cp "$$build_dir/dashen_family.pdf" dashen_family.pdf
 models/su3_nf3_4d_chiral/dashen_regulator.pdf: models/su3_nf3_4d_chiral/dashen_regulator.tex
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd models/su3_nf3_4d_chiral && \
