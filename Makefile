@@ -18,6 +18,7 @@ papers: papers/energy-density-gap/pion-band.pdf
 papers: papers/energy-density-gap/neutral-force.pdf
 papers: lattice/pion-spin/bubble/local-four.pdf lattice/pion-spin/bubble/mode-response.pdf
 papers: lattice/pion-spin/bubble/axial.pdf
+papers: lattice/pion-spin/bubble/seam.pdf
 papers: lattice/pion-spin/bubble/bands/extension/extension.pdf
 papers: lattice/pion-spin/bubble/bands/bands.pdf
 papers: models/su3_nf3_4d_chiral/dashen_regulator.pdf
@@ -118,6 +119,11 @@ lattice/pion-spin/bubble/axial.pdf: lattice/pion-spin/bubble/axial.tex
 	cd lattice/pion-spin/bubble && \
 	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" axial.tex || exit 1; done && \
 	cp "$$build_dir/axial.pdf" axial.pdf
+lattice/pion-spin/bubble/seam.pdf: lattice/pion-spin/bubble/seam.tex
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd lattice/pion-spin/bubble && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" seam.tex || exit 1; done && \
+	cp "$$build_dir/seam.pdf" seam.pdf
 lattice/pion-spin/bubble/mode-response.pdf: lattice/pion-spin/bubble/mode-response.tex
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd lattice/pion-spin/bubble && \

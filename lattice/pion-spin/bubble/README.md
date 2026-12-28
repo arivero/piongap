@@ -194,6 +194,8 @@ Separately, on the [existing positive-field archive](../volume-data.npz) the thi
 
 [When one axial reading forces a Gaussian pion field](axial.md) derives the growth condition for recovering diagonal reflections and proves a separate finite-box lower bound from inverse-propagator measurements. The convergence of the required readings on the matched trajectories is open. [PDF](axial.pdf) · [TeX source](axial.tex)
 
+[What an ordinary thermal trace tells us about diagonal pion reflections](seam.md) controls a possible negative diagonal reflection by a partition-function ratio. If the [extra axial reading](axial.md#1-the-observables-and-the-main-theorem) tends to its free value while a positive interaction persists, the ordinary half-period purity must fall at least exponentially in $L/\xi$. This concerns the joint limit with both $L/\xi$ and $\xi$ growing. [PDF](seam.pdf) · [TeX source](seam.tex)
+
 [The independent axial and diagonal study](curvature/plan.md) registers a matched comparison at common physical momentum $|q|=\pi$, with an explicit interval for the lattice kinetic mismatch. [Run and replay](curvature/RUN.md)
 
 [Where does the four-pion response move under refinement?](bands/README.md) resolves the full sum into momentum bands. At $L/\xi=4$, doubling $\xi$ from 4 to 8 raises the cutoff-to-physical ratio per unit free bubble weight by $0.436\pm0.027$. Both bands lose share of the total nonzero response. [Registered plan](bands/plan.md) · [PDF](bands/bands.pdf) · [TeX source](bands/bands.tex)
