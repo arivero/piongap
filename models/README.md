@@ -71,7 +71,7 @@ Repulsion here means a strictly positive finite-volume shift. For the cubic two-
 
 ## Four-dimensional Dirac theories and continuum targets
 
-The following entries specify **different microscopic theories**. The fixed-spacing proofs above do not establish equivalence to a continuum chiral Lagrangian in any of these rows. The number of flavours counts dynamical Dirac fundamentals. [Lagrangians, normalizations and matching tests](../papers/gauge-to-hadrons/paper.md) · [Teaching edition](../papers/gauge-to-hadrons/teaching/paper-a4.pdf)
+The following entries specify **different microscopic theories**. The fixed-spacing proofs above do not establish equivalence to a continuum chiral Lagrangian in any of these rows. The number of flavours counts dynamical Dirac fundamentals. [Lagrangians, normalizations and matching tests](../papers/gauge-to-hadrons/teaching/paper.md) · [PDF](../papers/gauge-to-hadrons/teaching/paper-a4.pdf)
 
 | Model | What a pionic theory would have to reproduce | Gap or missing sector |
 |---|---|---|

@@ -8,6 +8,8 @@ The cutoff band gained **relative** to the physical band while both lost share o
 
 These are results on four finite tori at positive source. They distinguish two proposed descriptions of the response from the measured one. Whether the interaction survives removal of both cutoffs remains open.
 
+![Each point uses four chains at $L/\xi=4$. The split model uses the fitted zero-mode deficit at each spacing. The shaded region shows the fraction between the two momentum cuts. Lines connect measured resolutions. Tables in sections 2 and 3 give the uncertainties.](bands-figure.png)
+
 ## 1. The two bands and the physical question
 
 Use the [matched action](https://github.com/arivero/piongap/blob/6f2f951548d56b415ca36b66192796d212d8805f/lattice/pion-spin/paper.md#1-the-action-and-the-target) with unit spins $n=(\sigma,p^1,p^2,p^3)$, uniform reference measure on $S^3$, periodic side L and $V=L^4$ sites. The exponent in the weight is $\beta\sum_{\langle xy\rangle}n_x\cdot n_y+h\sum_x\sigma_x$. There are no gauge links. Let $G_T(x)=\langle p^1_0 p^1_x\rangle$ and $G_L(x)=\operatorname{Cov}(\sigma_0,\sigma_x)$, with unnormalized Fourier sums and susceptibilities $\chi_j=\widehat G_j(0)$. The transverse second-moment length $\xi$ is fixed by $\widehat G_T(k_1)/\chi_T=(1+4\xi^2\sin^2(\pi/L))^{-1}$ for the first axial frequency, averaging over axes.

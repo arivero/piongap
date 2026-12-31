@@ -712,45 +712,23 @@ On the full space the colour energy is missing from (20).
 
 ## 7. A boundary of the result at positive mass
 
-The exact proof uses the massless separation of currents. A bulk
-test of the same generator in the light-mass scaling theory is
-possible without equating a lattice insertion with a conformal
-vertex. Assume the
-[one-flavour sine-Gordon limit](https://github.com/arivero/piongap/blob/d652ddf0146bf11c2996b83d4e0ddc726a2f8ccb/lattice/staggered-hadrons/light-chain.md#the-bulk-comparator-and-the-absolute-scale).
-Let $X_L(z)X_L(w)\sim-\log(z-w)$, and likewise on the right.
-Define $V_{p,q}=\exp[i(pX_L+qX_R)/\sqrt3]$ with conformal
-normalization. In the bulk choose $G_L^+=\sqrt{2/3}\,V_{3,0}$.
-The mass perturbation is proportional to $V_{1,1}+V_{-1,-1}$.
-Its product with this current has the simple pole
-$$
- G_L^+(z)V_{-1,-1}(w,\bar w)
- \sim\frac{\sqrt{2/3}}{z-w} V_{2,-1}(w,\bar w).
-$$
-The residue has weights $(2/3,1/6)$. First-order conservation
-would require this term to be a derivative. A holomorphic primitive
-would have left weight $-1/3$ and an antiholomorphic one right
-weight $-5/6$. Unitarity excludes both. This tests deformations
-of this local current analytic in the perturbation. Independently,
-the lightest neutral particle has mass $2\sin(\pi/10)M_B<M_B$.
-It has no odd state on its mass shell to complete an unbroken
-supermultiplet with a translation anticommutator. A chemical
-potential can bring the rest energies together, but the curvatures
-of the relativistic dispersion relations still differ.
-
-The familiar supersymmetric sine-Gordon coupling illustrates
-precisely what changes this test. The doubled harmonic
-$V_{2,2}+V_{-2,-2}$ has dimension $4/3$. In the product of $G_L^+$
-with $V_{-2,-2}$ the double pole has coefficient
-$\sqrt{2/3}\,V_{1,-2}$ and the simple pole is its holomorphic
-derivative times three. This is the supersymmetric descendant
-perturbation of [Warner, Eqs. (5.1)–(5.3)](https://arxiv.org/pdf/hep-th/9506064#page=13).
-Its canonical squared frequency is $16\pi/3$, whereas the quark
-mass gives $4\pi/3$. Locality also depends on the choice of fields
-[Fendley and Intriligator, §4.1](https://arxiv.org/pdf/hep-th/9111014#page=8).
-At the physical frequency the usual sine-Gordon simple-root charges
-have spin $\pm5$ and change the unit-soliton charge by two, hence
-preserve baryon parity
+At positive quark mass, in the
+[one-flavour sine-Gordon limit](https://github.com/arivero/piongap/blob/d652ddf0146bf11c2996b83d4e0ddc726a2f8ccb/lattice/staggered-hadrons/light-chain.md#the-bulk-comparator-and-the-absolute-scale),
+this local current has no conservation repair analytic in the
+perturbation. Put $V_{p,q}=\exp[i(pX_L+qX_R)/\sqrt3]$ and
+$G_L^+=\sqrt{2/3}\,V_{3,0}$. The product of the current with the mass
+vertex $V_{1,1}+V_{-1,-1}$ has the simple pole $V_{2,-1}$, of weights
+$(2/3,1/6)$, which is no derivative in a unitary theory. The lightest
+neutral particle, of mass $2\sin(\pi/10)M_B$, has no odd state on its
+mass shell, and a chemical potential that equates the rest energies
+leaves different curvatures in the dispersion relations. The usual
+sine-Gordon simple-root charges have spin $\pm5$ and change the
+unit-soliton charge by two, so they preserve baryon parity
 [LeClair and Nemeschansky, Eqs. (2.1)–(2.7)](https://arxiv.org/pdf/hep-th/9506198#page=3).
-The massless open-box prediction (11) thus supplies a normalization
-and state-selection control for a future massive calculation. It
-does not identify a conserved massive meson–baryon charge.
+This route is closed at first order; the doubled harmonic, which is
+supersymmetric, is a different theory
+([conservation test](complementary-minors.md#a-conservation-test-and-its-limits)).
+The massless open-box prediction (11) remains a normalization and
+state-selection control for a massive calculation. It does not identify
+a conserved massive meson–baryon charge.
+[Calculation](https://github.com/arivero/piongap/blob/a75d48ebfa3819deb6f3ba5f301f2317c8dc9387/papers/fixed-box-continuum/charge-supercurrent.md?plain=1#L715-L756)

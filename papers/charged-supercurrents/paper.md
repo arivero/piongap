@@ -553,57 +553,19 @@ own thermal comparison.
 
 ### A check on free pion partners
 
-For an unbroken vector group in the broken chiral phase, a common
-positive mass can select the aligned vacuum. To apply (4) assume
-the susceptibilities in that branch have a thermodynamic limit,
-then a zero-mass limit at fixed $T$, and the asserted free leading
-$T^2$ coefficients at low temperature. This order matters.
-Differentiating a symmetric average over arbitrarily oriented
-vacua can give an additional contribution from the order parameter.
-The result below is conditional on the thermal spectrum, separately
-from the five-leg proof.
-
-A full adjoint of free hypermultiplets with the charges derived
-above contributes
-$$
- \chi_B/T^2=\tfrac53 b^2(n^2-1),\qquad
- \chi_F/T^2=2n.
-$$
-There are two Weyl fermions of charge magnitude $b$ and one
-charged complex scalar of magnitude $2b$ per adjoint direction.
-The total vector-flavour coefficient uses
-$\operatorname{tr}_{\rm adj}H^2=2n\operatorname{tr}_{\bf n}H^2$.
-For the minimal spectrum the factor violating (4) is at least
-$15(n^2-1)/2$, hence 180 and 360 at five and seven flavours.
-Even a free limit that drops the irrelevant Wess–Zumino interaction
-has to account for the response of these proposed extra massless
-particles. Equation (4) provides a quantitative budget for any
-additional light carriers, which must supply enough vector-flavour
-susceptibility to compensate.
-
-This shortfall persists upon adding free hypermultiplets and
-ordinary vector multiplets within the $a$ budget above. At seven
-flavours no additional multiplet fits. At five flavours at most
-20 hypermultiplet dimensions or four vector multiplets fit.
-A charged representation of $SU(5)$ needs at least five dimensions,
-so additional vectors must be flavour singlets. The nontrivial
-$SU(5)$ representations through dimension 20 are $5,10,15$ and
-their conjugates, of indices $1,3,7$ relative to the fundamental.
-There is no pseudoreal half-hyper in this list. Each full hyper
-adds its relative index to $\chi_F/T^2$, at most eight in total
-from $15+5$. Dropping any additional baryon response gives the
-most favourable comparison,
-$$
- \begin{array}{c|cc}
- n&9\chi_B/T^2\ \text{at least}&n\chi_F/T^2\ \text{at most}\\\hline
- 5&9000&90\\
- 7&35280&98
- \end{array}
-$$
-This eliminates the indicated free thermal realization even if
-the five-pion Ward identity is relaxed. A strongly coupled sector,
-a thermal phase with a different realization of the symmetry or
-a failure of the assumed free-particle limit requires a fresh test.
+In the aligned vacuum of the broken phase, taking the thermodynamic
+limit, then zero mass at fixed $T$, and free leading $T^2$ coefficients,
+a full adjoint of free hypermultiplets has
+$\chi_B/T^2=\tfrac53b^2(n^2-1)$ and $\chi_F/T^2=2n$. It violates (4) by a
+factor of at least $15(n^2-1)/2$, that is 180 and 360 at five and seven
+flavours. Free hypermultiplets or ordinary vector multiplets within the
+$a$ budget above still leave $9\chi_B/T^2\ge9000$ against
+$n\chi_F/T^2\le90$ at five flavours, and 35280 against 98 at seven
+(`checks.py`). This closes the free thermal realization. Equation (4) is
+the budget that any additional light carriers must meet: a strongly
+coupled sector, another thermal phase or a failure of the free-particle
+limit needs its own test.
+[Calculation](https://github.com/arivero/piongap/blob/a75d48ebfa3819deb6f3ba5f301f2317c8dc9387/papers/charged-supercurrents/paper.md?plain=1#L556-L606)
 
 ### A zero-temperature comparison and its cutoff caveat
 

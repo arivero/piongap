@@ -49,6 +49,8 @@ The missing factor $\chi$ cancels in the ratio. This model checks the effect of 
 | [4,10](data/z4x10/summary.tsv) | 0.17491 ± 0.01511 | 2.44341 ± 0.03338 | 0.09032 ± 0.01508 |
 | [6,6](data/z6x6/summary.tsv) | 0.08150 ± 0.00436 | 2.15904 ± 0.01360 | 0.03755 ± 0.00404 |
 
+On the $40^4$ lattice the zero-mode deficit is $D=0.587\pm0.014$ and the full normalized sum is $J=3.409\pm0.082$ (0.077 and 0.085 with blocks of 128 and 512 intervals), with $JD=2.0009\pm0.0023$. On $36^4$, $J=3.628\pm0.070$. The seven fits at $\xi=4,6,8$ average $3.688\pm0.015$. The reading at $\xi=10$ comes from a single sample, and its low $J$ is the same fluctuation, or the same effect, as its high $D$. [Intermediate release with all error estimates](z4x10.md)
+
 The $36^4$ moving-to-physical ratio is $1.08491\pm0.00473$. The prediction for its logarithm is $0.04395\pm0.00190$, well below the measured value. On $40^4$ the predicted logarithm is $0.08459\pm0.00441$. The excesses on these two geometries are about nine and six paired statistical errors, respectively. A check without a logarithm gives $H_M-\exp(B_{\rm split})H_P=3.244\pm0.346$ and $19.57\pm3.24$ in the same order, in the respective lattice normalizations. This tests a particular momentum dependence. A general momentum-dependent inverse splitting remains possible.
 
 | Geometry | $P$ count / $S_P$ | $M$ count / $S_M$ | $P\cap M$ count / weight | $U$ count / $S_U$ |

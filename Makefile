@@ -24,7 +24,7 @@ papers: lattice/pion-spin/bubble/bands/bands.pdf
 papers: models/su3_nf3_4d_chiral/dashen_regulator.pdf
 papers: models/su3_nf3_4d_chiral/dashen_family.pdf
 papers: models/su3_nf3_4d_chiral/dashen_single.pdf
-papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf papers/gauge-to-hadrons/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
+papers: $(EQUIVALENCE) $(PDFS) $(DENSITY_NOTES) $(CHAIN_NOTES) $(FLAVOUR_NOTES) lattice/staggered-hadrons/light-chain.pdf lattice/staggered-hadrons/susy-crossing.pdf papers/hadron-coverage/paper.pdf papers/one-link-meson-band/paper.pdf papers/reverse-link-meson/paper.pdf papers/heavy-meson-spectral-measure/paper.pdf papers/heavy-meson-band-count/paper.pdf papers/fixed-box-continuum/paper.pdf $(TEACHING)/paper-a4.pdf papers/field-matching-counterexample/paper.pdf
 papers/one-link-meson-band/paper.pdf: papers/one-link-meson-band/paper.md
 	cd papers/one-link-meson-band && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/reverse-link-meson/paper.pdf: papers/reverse-link-meson/paper.md
@@ -45,10 +45,6 @@ $(TEACHING)/paper-a4.pdf: $(TEACHING)/paper-a4.tex $(wildcard $(TEACHING)/figure
 	cd "$(TEACHING)" && \
 	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" paper-a4.tex || exit 1; done && \
 	cp "$$build_dir/paper-a4.pdf" paper-a4.pdf
-papers/gauge-to-hadrons/paper.pdf: papers/gauge-to-hadrons/paper.md papers/gauge-to-hadrons/electron-threshold.png
-	cd papers/gauge-to-hadrons && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
-papers/gauge-to-hadrons/electron-threshold.png: papers/gauge-to-hadrons/vacuum_polarization.py
-	python3 papers/gauge-to-hadrons/vacuum_polarization.py
 papers/hadron-coverage/paper.pdf: papers/hadron-coverage/paper.md papers/hadron-coverage/sector-ordering.png
 	cd papers/hadron-coverage && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/hadron-coverage/sector-ordering.png: papers/hadron-coverage/figure.py lattice/staggered-hadrons/results/crossings-10.json
@@ -66,69 +62,17 @@ papers/pion-uv/shear.png: papers/pion-uv/figure.py papers/pion-uv/shear.py
 papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
-models/su3_nf3_4d_chiral/dashen_single.pdf: models/su3_nf3_4d_chiral/dashen_single.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd models/su3_nf3_4d_chiral && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" dashen_single.tex || exit 1; done && \
-	cp "$$build_dir/dashen_single.pdf" dashen_single.pdf
-models/su3_nf3_4d_chiral/dashen_family.pdf: models/su3_nf3_4d_chiral/dashen_family.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd models/su3_nf3_4d_chiral && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" dashen_family.tex || exit 1; done && \
-	cp "$$build_dir/dashen_family.pdf" dashen_family.pdf
-models/su3_nf3_4d_chiral/dashen_regulator.pdf: models/su3_nf3_4d_chiral/dashen_regulator.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd models/su3_nf3_4d_chiral && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" dashen_regulator.tex || exit 1; done && \
-	cp "$$build_dir/dashen_regulator.pdf" dashen_regulator.pdf
-papers/energy-density-gap/neutral-force.pdf: papers/energy-density-gap/neutral-force.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd papers/energy-density-gap && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" neutral-force.tex || exit 1; done && \
-	cp "$$build_dir/neutral-force.pdf" neutral-force.pdf
-papers/energy-density-gap/pion-band.pdf: papers/energy-density-gap/pion-band.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd papers/energy-density-gap && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" pion-band.tex || exit 1; done && \
-	cp "$$build_dir/pion-band.pdf" pion-band.pdf
-papers/energy-density-gap/spin-window.pdf: papers/energy-density-gap/spin-window.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd papers/energy-density-gap && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" spin-window.tex || exit 1; done && \
-	cp "$$build_dir/spin-window.pdf" spin-window.pdf
+# Notes whose PDF comes straight from the Markdown source
+MD_PDF = cd $(@D) && $(PANDOC) $(<F) --from=markdown+tex_math_dollars+pipe_tables --pdf-engine=xelatex -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm -V colorlinks=true -V 'header-includes=\setlength{\emergencystretch}{3em}' -o $(@F)
+models/su3_nf3_4d_chiral/dashen_single.pdf models/su3_nf3_4d_chiral/dashen_family.pdf models/su3_nf3_4d_chiral/dashen_regulator.pdf papers/energy-density-gap/neutral-force.pdf papers/energy-density-gap/pion-band.pdf papers/energy-density-gap/spin-window.pdf lattice/pion-spin/bubble/local-four.pdf lattice/pion-spin/bubble/axial.pdf lattice/pion-spin/bubble/seam.pdf lattice/pion-spin/bubble/mode-response.pdf: %.pdf: %.md
+	$(MD_PDF)
+lattice/pion-spin/bubble/bands/bands.pdf: lattice/pion-spin/bubble/bands/README.md lattice/pion-spin/bubble/bands/bands-figure.png
+	$(MD_PDF)
+lattice/pion-spin/bubble/bands/extension/extension.pdf: lattice/pion-spin/bubble/bands/extension/README.md
+	$(MD_PDF)
 papers/energy-density-gap/paper.pdf: papers/energy-density-gap/support.png
 papers/energy-density-gap/support.png: papers/energy-density-gap/geometry.py
 	python3 $<
-lattice/pion-spin/bubble/bands/bands.pdf: lattice/pion-spin/bubble/bands/bands.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble/bands && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" bands.tex || exit 1; done && \
-	cp "$$build_dir/bands.pdf" bands.pdf
-lattice/pion-spin/bubble/bands/extension/extension.pdf: lattice/pion-spin/bubble/bands/extension/extension.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble/bands/extension && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" extension.tex || exit 1; done && \
-	cp "$$build_dir/extension.pdf" extension.pdf
-lattice/pion-spin/bubble/local-four.pdf: lattice/pion-spin/bubble/local-four.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" local-four.tex || exit 1; done && \
-	cp "$$build_dir/local-four.pdf" local-four.pdf
-lattice/pion-spin/bubble/axial.pdf: lattice/pion-spin/bubble/axial.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" axial.tex || exit 1; done && \
-	cp "$$build_dir/axial.pdf" axial.pdf
-lattice/pion-spin/bubble/seam.pdf: lattice/pion-spin/bubble/seam.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" seam.tex || exit 1; done && \
-	cp "$$build_dir/seam.pdf" seam.pdf
-lattice/pion-spin/bubble/mode-response.pdf: lattice/pion-spin/bubble/mode-response.tex
-	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
-	cd lattice/pion-spin/bubble && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" mode-response.tex || exit 1; done && \
-	cp "$$build_dir/mode-response.pdf" mode-response.pdf
 lattice/pion-spin/paper.pdf: lattice/pion-spin/flow.png lattice/pion-spin/volumes.png
 lattice/pion-spin/flow.png: lattice/pion-spin/flow.py lattice/pion-spin/spin-results.json lattice/pion-spin/prediction.json
 	python3 $< --figure "$@"
