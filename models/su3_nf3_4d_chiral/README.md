@@ -4,6 +4,10 @@ With $u,d,s$ sufficiently light, matching the eight axial currents gives the thr
 
 The [Kähler flag comparison](flag_matching.md) tests the two-derivative pion charge-exchange amplitude and the decay constants. A complexified two-flavour target recovers the chiral scattering slope with additional scalar directions.
 
+## Which normalization does the mass test use?
+
+A coherent isospin projection gives a squared axial residue ratio of $3/4$. The corresponding root weights $3:2:2$ fix the trace, while independent charged sectors cannot reproduce the full response with positive residues on an open set. [One-loop test and independent observable](two-source.md) · [PDF](two-source.pdf)
+
 ## Positive masses in three periodic boxes
 
 At sea-mass ratios $1:4:9$ the five squared energies give a limiting volume-difference ratio of $2.86579469$. Repeating the test at three scales cancels the order-six contribution to both differences. [Analysis and ensemble design](positive-volumes.md) · [PDF](positive-volumes.pdf) · [Independent pole calculation](positive_volumes.py) · [Covariance and tolerances](volume_precision.py)

@@ -63,7 +63,10 @@ papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
 # Recovered analyses, the unit-coupling sweep and companion notes
-DIRECT_NOTES = papers/fixed-box-continuum/unit-coupling-box-sweep.pdf \
+DIRECT_NOTES = models/su3_nf3_4d_chiral/two-source.pdf \
+               papers/charged-supercurrents/baryon-breaking.pdf \
+               papers/ym-gap/gluino-decoupling.pdf \
+               papers/fixed-box-continuum/unit-coupling-box-sweep.pdf \
                papers/fixed-box-continuum/real-time-density.pdf \
                papers/pion-range/two-cubes.pdf papers/pion-range/two-squares.pdf
 papers: $(DIRECT_NOTES) lattice/pion-spin/bubble/paper.pdf lattice/pion-spin/bubble/curvature/curvature.pdf

@@ -26,6 +26,8 @@ The [energy-density threshold theorem](papers/energy-density-gap/paper.md) makes
 
 [Exact heat baths](papers/ym-gap/paper.md#9-exact-conditional-updates-on-links-and-overlapping-blocks) provide a second generator for the same matched increment. Compare unit-rate links at threshold $c_{\rm h}a^2$ with overlapping two-cell-wide regions at a fixed threshold. First estimate the sum of conditional variances along the evolved increment in (38). Keep the exterior means in the estimate. A large variance at auxiliary time zero can hide a slow tail. Use the disjoint Gaussian interface as a negative control and the exact overlapping gap (40) as a positive one. The [research handoff](https://github.com/arivero/ym-gap/blob/main/HANDOFF.md) sets out the comparison.
 
+For the [gluino path](papers/ym-gap/gluino-decoupling.md), estimate the subtracted mixed susceptibility on the small source square before using the real-mass response. Use both time periods at the same coupling. Track the cost of the adjoint plaquette if taking the improved endpoint.
+
 ## Can renormalized pion products recover a gluonic observable?
 
 The [Wilson Hamiltonian result](papers/pion-algebra/paper.md) uses arbitrary products of local pseudoscalars, first time derivatives and on-site commutators. At fixed spacing these recover much more than pion poles. The proof gives no uniform cost for those operations under refinement. In the six-flavour theory start with the actual renormalized off-diagonal sources and their adjoints. Compare one smooth, vacuum-subtracted scalar glue operator at positive physical time with products of pion sources at separated points.
@@ -122,6 +124,8 @@ theory. The [extended-charge restrictions](papers/charged-supercurrents/paper.md
 use separate hypotheses. The zero-temperature polarization comparison
 needs control of the contact difference in a continuum-first limit.
 
+For the [baryon mass test](papers/charged-supercurrents/baryon-breaking.md), fix a UV reference and subtract the measured motion of the light quark masses. Use the nucleon to predict both strange responses with (17). Independently measure the regular current divergence before interpreting the decay bounds.
+
 For the doubled harmonic in [complementary colour minors](papers/fixed-box-continuum/complementary-minors.md),
 check the normalization of the four-fermion perturbation, marginal
 radius drift and boundary charge before interpreting the proposed
@@ -129,6 +133,8 @@ kink-to-baryon coefficient. The [microscopic quartic test](papers/fixed-box-cont
 interacting two-site insertions if possible.
 
 ## 5. Confront the three-flavour predictions with a measurement
+
+An independent test of the [two neutral source predictions](models/su3_nf3_4d_chiral/two-source.md) needs the vector and axial Ward ratios on a physical point fixed independently of either candidate. Preserve the joint covariance with $m_u/m_d$ and match the prescription for switching off electromagnetism.
 
 Measure the pilot covariance of the [two-box axial and mass contrasts](models/su3_nf3_4d_chiral/axial-volumes.md)
 before committing to the [three-volume test](models/su3_nf3_4d_chiral/positive-volumes.md).
