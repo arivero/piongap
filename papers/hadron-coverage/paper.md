@@ -1,7 +1,7 @@
 ---
 title: "Which states do hadronic operators miss?"
 subtitle: "A spectral coverage test in finite-volume lattice gauge theory"
-date: 3 December 2026
+date: "3 December 2026 · Updated 22 December 2026"
 ---
 
 ## Abstract

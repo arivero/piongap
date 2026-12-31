@@ -62,9 +62,10 @@ The zero differences drop out. Suppose $D_a\ge d>0$ and $S_a\le s$
 uniformly. Set $k_0=d/4$, $k_1=8s/d$. Cauchy–Schwarz gives
 $s\ge d^2$. The lower tail contributes at most $k_0$ to $D_a$.
 For $ak_1\le1$, $b_a(k_1)\ge k_1/2$, so the upper tail costs at
-most $2s/k_1$. Therefore
+most $2s/k_1$. At least $d/2$ of the first difference remains.
+Cauchy–Schwarz on the interval with the second difference gives
 $$
-                   \nu([k_0,k_1])\ge d^2/(16s).
+                   \nu([k_0,k_1])\ge d^2/(4s).
  \tag{2}
 $$
 This uses the original time period and no ratio of partition functions.
@@ -271,8 +272,9 @@ Let $a_f$ denote the positive value (1). If $M_0\le V$ and
 $M_2\le W$ then the contribution to $M_1$ below $a_f/(4V)$
 on the positive axis is at most $a_f/4$ and the contribution above
 $4W/a_f$ is at most $a_f/4$. Downward transitions cannot help a
-positive first moment. Thus a positive interval contains at least
-$a_f^2/(8W)$ in squared norm in the continuum. On sufficiently fine
+positive first moment. On the interval at least $a_f/2$ of the first
+moment remains, so Cauchy–Schwarz gives at least
+$a_f^2/(4W)$ in squared norm in the continuum. On sufficiently fine
 meshes the same argument gives at least $a_f^2/(16W)$ after using
 $M_1\ge3a_f/4$ and common bounds. Dividing by $V$ gives the
 corresponding fraction. This improves the high-mode-only conclusion

@@ -40,7 +40,18 @@ $$
  Z_a^\phi(V)=\int\prod_xd^4\phi_x\thinspace e^{-\frac12(\phi,\mathcal L\phi)-\sum_xv_b(\phi_x)} .
 $$
 
-The constants cancel in $Q_a$ because $N_{2U}=16N_U$. The determinants belong to a field of physical mass $(aB)^{-1/2}$, and their contribution tends to zero by the image sum given there. So $Q_a$ can be computed with $Z_a^\phi$.
+Each of the four Gaussian integrals with kernel $\mathcal L+\mu^2$ contributes $(2\pi)^{N/2}\det(\mathcal L+\mu^2)^{-1/2}$, where $\mu^2=b^{-1}+a^2m_a^2$. The prefactor above inverts their product at $m_a^2=0$. Terms proportional to the site count cancel because $N_{2U}=16N_U$.
+
+### The determinant in a volume difference
+
+For a $D$-dimensional cube let $N_U=L^D$, $L=U/a$ and $p_t(y)=\prod_i e^{-2t}I_{y_i}(2t)$ be the lattice heat kernel on the infinite lattice. In $2^D\log Z_a(U)-\log Z_a(2U)$ the determinant contributes
+$$
+ -2^{D+1} N_U\int_0^\infty \frac{dt}{t}e^{-\mu^2 t}
+ \sum_{n\in\mathbb Z^D\setminus 2\mathbb Z^D}p_t(nL).
+$$
+Indeed the log determinant is the negative heat-trace integral up to a site term. The longer cube cancels precisely the images with every coordinate even. For $t\ge1$ the exponential moment of the walk bounds each term by $\exp[-\theta L|n|_1+2Dt(\cosh\theta-1)]$. Choose $\theta=\mu/4$ for $D=2,4$. For small $\mu$ the last rate is below $\mu^2/2$. For $t\le1$ reaching any retained image takes at least $L$ jumps, so the Poisson tail is at most $(2Dt)^L/L!$. The whole cost is $O(N_U\mu^{-2} e^{-\mu L/4})$ on the two trajectories. Here $\mu^2=a/B$ and the auxiliary physical mass $(aB)^{-1/2}$ diverges. The determinant therefore drops out in the limit.
+
+### The remaining scalar integral
 
 The potential is $v_b(\phi)=v(\phi/\sqrt b)$ with $v(z)=\frac12|z|^2-\log W(2|z|)$, where $W(r)=2I_1(r)/r$ is the average over the sphere. It is smooth, even and rotation invariant, its derivatives of order two and higher are bounded, and
 

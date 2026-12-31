@@ -143,7 +143,7 @@ still need identification with the intended colour gauge
 description and dynamics.
 
 There is a useful restricted converse. In the companion study
-*What pion correlations force about free quarks*, the input is
+[*What pion correlations force about free quarks*](../pion-loops/paper.md), the input is
 the **entire** Dirac cycle form of the pion moments with one
 unspecified numerical multiplicity. For at least three flavours
 in $D\ge2$, positivity forces a nonnegative integer multiplicity
@@ -517,7 +517,7 @@ The same ratio follows for the actual fields in the limit
 $r_k\downarrow0$ by (5). By continuity a small neighbourhood
 of each separated point gives the same sign. The calculation
 is also reproduced by the independent ordered spin traces in
-the standalone pion experiment.
+the [standalone spin experiment](../four-dimensions/paper.md#keeping-a-physical-simplex-fixed).
 
 Now give a compact $SU(2)$ pion field the Euclidean weight
 $$

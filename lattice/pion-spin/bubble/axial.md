@@ -43,7 +43,7 @@ $$
 $$
 for a sufficiently large constant, then $D\to0$ and both normalized centred covariances converge to $(1+|q|^2)^{-1}$. All four limiting fields are jointly Gaussian, with independent centred components. In particular any positive lower limit of $z/(\xi^{1/3}\log\xi)$ suffices when $e\to0$. For $e=O((\log\xi)^3/\xi)$ a sufficiently large constant times $(\log\xi)^2$ suffices. Section 5 gives an alternative condition on a conditional expectation with no assumed rate of box growth.
 
-The theorem requires neither a mode sign for $A-B$ nor a radial spectral representation. The [earlier two-chord test](chords/README.md) assumes a relativistic limit and gives a quantitative curvature bound in that setting. Here the lattice interaction enters in restoring the diagonal reflections. The condition (2) does not cover refinement first at fixed $z$. Section 6 addresses that geometry separately.
+The theorem requires neither a mode sign for $A-B$ nor a radial spectral representation. The [earlier two-chord test](chords/README.md) assumes a relativistic limit and gives a quantitative curvature bound in that setting. Here the lattice interaction enters in restoring the diagonal reflections. The condition (2) does not cover refinement first at fixed $z$. Section 6 addresses that geometry separately. The [thermal trace comparison](seam.md) relaxes the growth condition using an additional observable.
 
 ## 2. Finite-lattice inputs
 

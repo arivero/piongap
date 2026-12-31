@@ -114,7 +114,12 @@ $$
  h(\phi)=\tfrac12\sum_x|\nabla\phi_x|^2+\sum_x\left[\tfrac12a^2m_a^2|\phi_x|^2+v_b(\phi_x)\right] .
 $$
 
-For small $a$ one has $1+ba^2m_a^2>0$, and $v_b(\phi)\ge|\phi|^2/2b-2|\phi|/\sqrt b$, so the onsite potential grows quadratically. The transfer operator is then positive and of trace class. The square lattice gives the symmetry between the two directions, so §1 applies at every small spacing. A factor per site cancels in (8) and (9). The determinant of the auxiliary field separates $Z_{a,\lambda}$ from $Z_a^\phi$. Its contribution to $Q_{a,\lambda}$ vanishes as $a\downarrow0$ by point 3 of the [comment of 16 December](https://github.com/arivero/piongap/issues/9).
+For small $a$ one has $1+ba^2m_a^2>0$, and $v_b(\phi)\ge|\phi|^2/2b-2|\phi|/\sqrt b$, so the onsite potential grows quadratically. The transfer operator is then positive and of trace class. The square lattice gives the symmetry between the two directions, so §1 applies at every small spacing. A factor per site cancels in (8) and (9). With $N$ lattice sites and positive lattice Laplacian $\mathcal L$, the [four-component Gaussian normalization and image estimate](two-cubes.md#the-determinant-in-a-volume-difference) give
+$$
+ Z_{a,\lambda}=(2\pi)^{-2N}\det(\mathcal L+\mu^2)^2 Z_a^\phi,\qquad
+ \mu^2=b^{-1}+a^2 m_a^2=a\sqrt{24\lambda}+O(a^2|\log a|).
+$$
+Thus $\mu/a$ diverges and the determinant costs $O((U/a)^2\mu^{-2}e^{-\mu U/(4a)})$ in the square difference at fixed $U$, which goes to zero. See the [original normalization check](https://github.com/arivero/piongap/issues/9#issuecomment-7783101492).
 
 **The limit in a fixed box.** By the proof of Theorem 3 of the paper, with its bound (14) for exponential moments, the ratio of the interacting to the free integral converges on every fixed rectangle $\Lambda$ after division by a constant per site. The logarithm of the limit is
 

@@ -795,9 +795,13 @@ and exhaust space. Since $H C(f,1)=F\int f$, this yields
 $$
        H\lim_{g\uparrow1}
             \langle P(f)P(f)P(f)P(g)\rangle_{\rm conn}
-                                      \le -3 B(f,f;f) .
+                                      = -3 B(f,f;f) .
  \tag{B7}
 $$
+Positivity alone gives the upper inequality. For nonnegative smooth
+compact smears, the [fourth-leg estimate](bubble/local-four.md)
+bounds even the raw tail uniformly on the locally convergent matched
+sequence. It gives the reverse inequality by exhaustion.
 No uniform integrability of an integrated connected
 four-point function was assumed. The raw term has a
 monotone bounded limit and the subtractions converge by

@@ -4,7 +4,7 @@ The [model comparison](models/README.md) records which observables and states ma
 
 ## Does a four-dimensional nearest-neighbour pion interaction survive?
 
-[When one axial reading forces a Gaussian pion field](lattice/pion-spin/bubble/axial.md) gives a sufficient growth condition for the physical box. Determine whether the matched axial excess vanishes on such a trajectory. At fixed physical size, use the [registered directional study](lattice/pion-spin/bubble/curvature/plan.md) to compare the second axial mode with the first body diagonal and to estimate both finite-box margins. The 28 December run log records 16 completed chains and two preliminary fits. [Recover the archives and independently replay the analysis](https://github.com/arivero/piongap/issues/17) before drawing conclusions. [PDF](lattice/pion-spin/bubble/axial.pdf)
+[When one axial reading forces a Gaussian pion field](lattice/pion-spin/bubble/axial.md) gives a sufficient growth condition for the physical box. Determine whether the matched axial excess vanishes on such a trajectory. At fixed physical size, use the [registered directional study](lattice/pion-spin/bubble/curvature/plan.md) to compare the second axial mode with the first body diagonal and to estimate both finite-box margins. The [recovered comparison](lattice/pion-spin/bubble/curvature/README.md) gives preliminary changes of $-0.00232\pm0.00485$ in $C_\pi$ and $-0.801\pm0.112$ in $g_4$ at $z=4$. The volume control and intermediate resolution still need fits. [Recover the archives and independently replay the analysis](https://github.com/arivero/piongap/issues/17) before drawing conclusions. [PDF](lattice/pion-spin/bubble/axial.pdf)
 
 [What an ordinary thermal trace tells us about diagonal pion reflections](lattice/pion-spin/bubble/seam.md) replaces the box growth condition with a thermal measurement. At unchanged bare couplings, compare the ordinary cube and the box with half its time circumference. Test whether $2\log Z_{1/2}-\log Z_L=o(L/\xi)$ along a joint limit where the [extra axial excess](lattice/pion-spin/bubble/axial.md#1-the-observables-and-the-main-theorem) vanishes. The [magnetization integral](lattice/pion-spin/bubble/seam.md#5-a-field-path-implementation-and-what-the-extra-axial-mode-misses) gives an alternative measurement. [PDF](lattice/pion-spin/bubble/seam.pdf)
 
@@ -125,7 +125,7 @@ needs control of the contact difference in a continuum-first limit.
 For the doubled harmonic in [complementary colour minors](papers/fixed-box-continuum/complementary-minors.md),
 check the normalization of the four-fermion perturbation, marginal
 radius drift and boundary charge before interpreting the proposed
-kink-to-baryon coefficient. Remove the auxiliary grade projection on
+kink-to-baryon coefficient. The [microscopic quartic test](papers/fixed-box-continuum/charge-descent.md#the-microscopic-quartic-gives-a-distinguishable-current) finds a first-order obstruction on the free ultraviolet ray. Remove the auxiliary grade projection on
 interacting two-site insertions if possible.
 
 ## 5. Confront the three-flavour predictions with a measurement

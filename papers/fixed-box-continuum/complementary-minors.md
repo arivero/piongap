@@ -733,6 +733,8 @@ A rescaling of the four-fermion source would change this number.
 The massless measurement (4) fixes the relative operator convention
 before either massive experiment.
 
+The coefficient assumes regular matching to the supersymmetric ray. For the microscopic quartic, the [free ultraviolet current calculation](charge-descent.md#the-microscopic-quartic-gives-a-distinguishable-current) finds a nonderivative term at first order. Emergence after eliminating the colour sector requires a separate match.
+
 ### A conservation test and its limits
 
 In the charge CFT write $V_{p,q}=\exp[i(pX_L+qX_R)/\sqrt3]$,

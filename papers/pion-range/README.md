@@ -2,6 +2,10 @@
 
 [Read the paper](paper.md) · [PDF](paper.pdf) · [Measured three-column arrays](mass-samples.npz) · [Compare the nearest-neighbour study](../../lattice/pion-spin/)
 
+The [four-dimensional cube comparison](two-cubes.md) counts the scalar components that contribute to the volume-subtracted free energy. [PDF](two-cubes.pdf) · [Calculation](two_cubes.py)
+
+The [interacting square comparison](two-squares.md) bounds the two-dimensional large-volume remainder from one fixed box. [PDF](two-squares.pdf) · [Calculation](two_squares.py)
+
 There is one unit spin per site. The bond kernel $J=(1+b(\mathcal L+a^2m_a^2))^{-1}$ is a massive walk kernel with range of order $a\sqrt b$ in physical units. The scalar Gaussian integral used to evaluate the spin partition function also fixes the conversion of its propagator back to the original pion observable.
 
 The [subsequent scalar reconstruction](../longitudinal-pion/paper.md) answers the density question left at the end of Section 7 for the weakly interacting plane limit with nonzero source. In that case three transverse pion fields suffice to generate all vacuum states. In the Gaussian limits the longitudinal scalar is independent.

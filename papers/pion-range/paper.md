@@ -1637,9 +1637,9 @@ For positive tests placing $v$ on the reflected side and
 $f,g$ on the positive side, this gives a strictly nonzero
 inner product between the centred scalar and a centred
 pion pair at sufficiently small coupling. The pair now
-measures at least one scalar direction. Full density
-of pion histories in the spin theory would require a
-stronger argument.
+measures at least one scalar direction. The [longitudinal reconstruction](../longitudinal-pion/paper.md)
+proves density of pion histories in the interacting plane limit
+at weak positive coupling and nonzero source.
 
 ## 8. Scope in other dimensions
 

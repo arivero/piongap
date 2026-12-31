@@ -62,8 +62,16 @@ papers/pion-uv/shear.png: papers/pion-uv/figure.py papers/pion-uv/shear.py
 papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
-papers: papers/fixed-box-continuum/unit-coupling-box-sweep.pdf
-papers/fixed-box-continuum/unit-coupling-box-sweep.pdf: papers/fixed-box-continuum/unit-coupling-box-sweep.md
+# Recovered analyses, the unit-coupling sweep and companion notes
+DIRECT_NOTES = papers/fixed-box-continuum/unit-coupling-box-sweep.pdf \
+               papers/fixed-box-continuum/real-time-density.pdf \
+               papers/pion-range/two-cubes.pdf papers/pion-range/two-squares.pdf
+papers: $(DIRECT_NOTES) lattice/pion-spin/bubble/paper.pdf lattice/pion-spin/bubble/curvature/curvature.pdf
+$(DIRECT_NOTES): %.pdf: %.md
+	$(MD_PDF)
+lattice/pion-spin/bubble/paper.pdf: lattice/pion-spin/bubble/README.md
+	$(MD_PDF)
+lattice/pion-spin/bubble/curvature/curvature.pdf: lattice/pion-spin/bubble/curvature/README.md
 	$(MD_PDF)
 
 # Notes whose PDF comes straight from the Markdown source

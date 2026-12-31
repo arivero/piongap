@@ -128,7 +128,7 @@ $$
 In particular $r=Vh^2\chi(0)/Y$ only needs the zero-field susceptibility once the tuning is known. A zero-field scalar Binder normalization used here is
 $$
  B_0=-\frac{\kappa_{4,0}(S_1)}{(V\chi(0))^2}
-     =3\frac{\sum q_j^2}{S^2},
+     =3\frac{\sum q_j^2}{S^2},                                      \tag{2}
 $$
 where $S_1$ is the total spin along one axis and $\kappa_{4,0}$ denotes its fourth cumulant. The common Binder deficit $1-\langle S_1^4\rangle_0/(3\langle S_1^2\rangle_0^2)$ is $B_0/3$.
 

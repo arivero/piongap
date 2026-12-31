@@ -11,7 +11,7 @@ mkdir -p /tmp/closures-cont-band-run
 bash run.sh production >> /tmp/closures-cont-band-run/production.log 2>&1
 ~~~
 
-Each batch starts four serial workers at niceness at least 12 on distinct physical cores. The next geometry waits for all four workers of the previous geometry. The fixed order is `z4x4`, `z4x8`, `z6x4`, `z4x6`. The output lock prevents a second supervisor sharing that directory. The worker count, seeds and geometry list are fixed. There is no extension batch.
+Each batch starts four serial workers at niceness at least 12 on distinct physical cores. The next geometry waits for all four workers of the previous geometry. The fixed order is `z4x4`, `z4x8`, `z6x4`, `z4x6`. The output lock prevents a second supervisor sharing that directory. The worker count, seeds and geometry list are fixed. The [extension](extension/RUN.md) uses its own launcher and registration.
 
 Run in a persistent foreground session. A TERM, HUP or INT requests a checkpoint and pause. From another session one can also create the stop file.
 

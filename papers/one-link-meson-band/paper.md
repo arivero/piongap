@@ -105,7 +105,7 @@ The centered sources are exactly orthogonal to the moving vacuum. Their upper-co
 $$
  1-\alpha_N(t)= t^2/64+O_N(t^4). \tag{4}
 $$
-Using $F_i-(t/16)F_i^2$ on the same link cancels the entire first-order leakage. After centering these corrected columns have worst squared loss $O_N(t^4)$. Their finite-volume expansion uses the same interacting vacuum and retains the original spatial radius.
+Using $F_i-(t/16)F_i^2$ on the same link cancels the entire first-order leakage. After centering these corrected columns have worst squared loss $O_N(t^4)$. Their finite-volume expansion uses the same interacting vacuum and retains the original spatial radius. The [reverse-link proof, §3](../reverse-link-meson/paper.md) makes both remainders uniform in volume at the stated single-band parameters.
 
 For a numerical comparison, direct diagonalization in the full eight-site neutral colour-singlet representation gives $(E_{\min}-E_0-16/3)/t^2=0.12502264,0.12500569$ at $t=1/16,1/32$. Equation (3) predicts $0.125$ in the limit. The respective bare losses divided by $t^2$ are $0.01565297,0.01563197$, approaching $1/64=0.015625$. These numbers compare two independent calculations. The uniform inequality of Section 3 and the coefficients in (3)–(4) follow analytically. [Colour-singlet Hamiltonian](https://github.com/arivero/piongap/blob/97d93c4/lattice/staggered-hadrons/gauss_chain.py) · [Physical source implementation](https://github.com/arivero/piongap/blob/97d93c4/lattice/staggered-hadrons/probes.py)
 

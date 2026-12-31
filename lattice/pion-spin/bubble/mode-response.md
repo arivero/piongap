@@ -218,7 +218,7 @@ $$
  H(y)=\int_{[0,\infty]}\frac{d\nu(v)}{1+v y^2}\quad(y>0),\qquad
  \nu\ge0,\qquad \nu([0,\infty])=H(0)\le1 .                   \tag{6}
 $$
-Here $H(0)$ denotes the full zero-frequency reading. The atom at infinity contributes to $H(0)$ only. For a real spatial sine or cosine profile on the other axes, resolve the positive periodic transfer on both sides of the slice insertion. The pair of eigenvalues with ratio $w<1$ contributes $w^j+w^{L-j}$ times a nonnegative coefficient, hence the factor in (4) with $v=w/[\xi^2(1-w)^2]$. Degenerate levels give the static term. Add the sine and cosine readings to obtain the Fourier mode by transverse reflection. Centre the longitudinal insertion before the spectral sum. Both zero-frequency bounds follow from the common transverse normalization and the displacement inequalities. This step uses the positive nearest-neighbour transfer in all four axes.
+Here $H(0)$ denotes the full zero-frequency reading. The atom at infinity contributes to $H(0)$ only. For a real spatial sine or cosine profile on the other axes, resolve the positive periodic transfer on both sides of the slice insertion. The pair of eigenvalues with ratio $w<1$ contributes $w^j+w^{L-j}$ times a nonnegative coefficient, hence the factor in (6) with $v=w/[\xi^2(1-w)^2]$. Degenerate levels give the static term. Add the sine and cosine readings to obtain the Fourier mode by transverse reflection. Centre the longitudinal insertion before the spectral sum. Both zero-frequency bounds follow from the common transverse normalization and the displacement inequalities. This step uses the positive nearest-neighbour transfer in all four axes.
 
 ### Sharp one-coordinate replacement at positive nodes
 

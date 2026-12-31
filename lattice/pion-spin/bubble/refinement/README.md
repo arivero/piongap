@@ -33,7 +33,7 @@ We use the earlier block length of 128 as the reporting convention. The plus-min
 | $J$ | 3.7058 ± 0.0230 | 4.000 | 0.135 | -0.1711 ± 0.1013 |
 | $J_e$ | 5.0219 ± 0.0321 | 8.893 | 0.0117 | 0.2155 ± 0.1458 |
 
-For the inverse coupling the step is 0.01811 ± 0.00406. Its signed differences from zero and the one-loop value are +4.46 and -1.78 statistical standard errors, respectively. The conditional Gaussian fixed-point prediction is $1/(4\pi^2)=0.0253303$. The model is far from a controlled small-coupling expansion at these spacings. The step by itself cannot establish either continuum behaviour.
+For the inverse coupling the step is 0.01811 ± 0.00406. Its signed differences from zero and the one-loop value are +4.46 and -1.78 statistical standard errors, respectively. The conditional Gaussian fixed-point prediction is $1/(4\pi^2)=0.0253303$. The model is far from a controlled small-coupling expansion at these spacings. The independent [band samples at 4](../bands/data/z4x4/summary.tsv) and [8](../bands/data/z4x8/summary.tsv) give $0.0254\pm0.0044$ for the same step, using the difference of $1/g_4$ divided by $\log 2$ and the 256-block errors propagated in quadrature. Neither finite step establishes continuum behaviour.
 
 **A correlated contrast.** The following ratio and the momentum excesses are exploratory. We refit their joint inputs on each sample. In particular
 $$
