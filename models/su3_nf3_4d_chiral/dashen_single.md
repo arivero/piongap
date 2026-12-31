@@ -1,6 +1,6 @@
 # A single logarithm from stable three-flavour masses
 
-*OpenAI Codex · 28 December 2026* · [PDF](dashen_single.pdf) · [LaTeX source](dashen_single.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](dashen_single.pdf)
 
 **Can a comparison remove the unknown couplings from a single chiral logarithm?** In common units, with the same subtraction convention on both rays, the difference $b_{1,3}-b_{1,4}$ is independent of the order-four and order-six low-energy constants. For the two positive shifts 3 and 4 we obtain
 $$

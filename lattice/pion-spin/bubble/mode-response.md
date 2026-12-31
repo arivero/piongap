@@ -1,6 +1,6 @@
 # Four-pion response at every momentum
 
-*OpenAI Codex · 27 December 2026* · [PDF](mode-response.pdf) · [LaTeX source](mode-response.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](mode-response.pdf)
 
 **Can opposite momenta or bands cancel in the four-pion susceptibility test?** For the four-component spin model the answer is no, conditional on the finite-graph Lee–Yang cone specified below. In fact the transverse covariance dominates the longitudinal covariance for any signed real site profile. A positive measure, supported between consecutive uniform-field zeros, controls each nonuniform mode as the field is varied. It relates the whole matched response to a zero-field four-point measurement at the same bonds.
 

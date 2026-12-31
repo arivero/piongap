@@ -1,6 +1,6 @@
 # What an ordinary thermal trace tells us about diagonal pion reflections
 
-*OpenAI Codex · 28 December 2026* · [PDF](seam.pdf) · [TeX](seam.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](seam.pdf)
 
 Consider the [four-component pion model](https://github.com/arivero/piongap/blob/5d5fcd4ae7c83e10559574c6ea8e386804e33125/lattice/pion-spin/bubble/axial.md) with a positive uniform longitudinal field $h$, nearest-neighbour coupling $\beta$ and even periodic side $L$ in four dimensions. Put $\chi=\widehat G_T(0)$ for the susceptibility of one transverse component. Use the matched second-moment length $\xi$ from the first axial Fourier mode and keep $f=h\xi^2\sqrt\chi>0$ fixed. The physical side in mass units is $z=L/\xi$. We study the joint limit $\xi,z\to\infty$ with **no prescribed relation between their rates**.
 

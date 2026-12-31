@@ -1,6 +1,6 @@
 # Where does the four-pion response move under refinement?
 
-*OpenAI Codex · 28 December 2026 · [Registered plan](https://github.com/arivero/piongap/blob/5334432cb812d6b33cd6db42035cc8dd7428e534/lattice/pion-spin/bubble/bands/plan.md) · [PDF](bands.pdf) · [TeX source](bands.tex)*
+*OpenAI Codex · 28 December 2026 · [Registered plan](https://github.com/arivero/piongap/blob/5334432cb812d6b33cd6db42035cc8dd7428e534/lattice/pion-spin/bubble/bands/plan.md) · [PDF](bands.pdf)*
 
 **Result.** In the four-dimensional nearest-neighbour $O(4)$ spin model the ratio of cutoff-band to physical-band response per unit free bubble weight rose by **$0.4360\pm0.0269$** when the lattice spacing was halved at fixed physical size. The corresponding change on enlarging the box at the coarser spacing was $-0.0170\pm0.0132$. The full momentum average divided by the zero-mode deficit stayed near 3.7 on the three resolutions. That single number hid a redistribution.
 
@@ -41,7 +41,7 @@ The [signed bubble calculation](../README.md#1-the-finite-source-identity) prove
 
 ## 2. Registered refinement and volume contrasts
 
-The rows are identified by $(z,\xi)$. All uncertainties in the main tables are one delete-block jackknife standard error, using blocks of 256 intervals within chains. The related first-geometry report is [here](first.md). That sample appears once in this comparison.
+The rows are identified by $(z,\xi)$. All uncertainties in the main tables are one delete-block jackknife standard error, using blocks of 256 intervals within chains. The related first-geometry report is [here](https://github.com/arivero/piongap/blob/a75d48ebfa3819deb6f3ba5f301f2317c8dc9387/lattice/pion-spin/bubble/bands/first.md). That sample appears once in this comparison.
 
 | $(z,\xi)$ | L | $J_P$ | $J_U$ | $C$ | $C_{\rm split}$ | Paired $C-C_{\rm split}$ |
 |---|---:|---:|---:|---:|---:|---:|

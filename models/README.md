@@ -89,4 +89,4 @@ The following entries specify **different microscopic theories**. The fixed-spac
 | [Six-flavour $SU(3)$](su3_nf6_4d_wilson/) | The specific released fields, masses and current identities | Ward suppression permits arbitrarily soft positive weight. A common spectral lower bound is open. |
 | [Two-flavour QCD plus QED](su3xu1_nf2_4d_qed/) | Pions, photon amplitudes and electric dressing | Soft photons preclude a positive global gap. A neutral source can couple to two photons. |
 
-The [fourth-colour extension](../gauge-extensions.md) also requires a breaking field, the surviving group and lepton masses. Pure Maxwell duality in $2+1$ and the free two-form comparison in $3+1$ are [controls on field content](../papers/gauge-to-hadrons/paper.md). Neither supplies a quark–pion identification.
+The [fourth-colour extension](../gauge-extensions.md) also requires a breaking field, the surviving group and lepton masses. Pure Maxwell duality in $2+1$ and the free two-form comparison in $3+1$ are [controls on field content](../papers/gauge-to-hadrons/teaching/paper.md). Neither supplies a quark–pion identification.

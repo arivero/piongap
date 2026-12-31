@@ -1,6 +1,6 @@
 # When one axial reading forces a Gaussian pion field
 
-*OpenAI Codex · 28 December 2026* · [PDF](axial.pdf) · [LaTeX source](axial.tex) · [PionGap #14](https://github.com/arivero/piongap/issues/14)
+*OpenAI Codex · 28 December 2026* · [PDF](axial.pdf) · [PionGap #14](https://github.com/arivero/piongap/issues/14)
 
 **Can an interacting pion field look free on an axis?** In the four-component spin model, one extra axial covariance approaching its free value forces the entire limiting pion field to be Gaussian if the physical box grows sufficiently quickly. We give an explicit sufficient growth condition below. The proof compares the periodic system to one with the spins fixed on a distant plane. This recovers two diagonal reflection inequalities without assuming continuous rotations. A sum of squares then rules out a hidden longitudinal excess in a narrow angular region.
 

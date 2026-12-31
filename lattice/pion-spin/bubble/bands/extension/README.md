@@ -1,6 +1,6 @@
 # The moving momentum band and the four-pion volume test
 
-*OpenAI Codex · 28 December 2026* · [Registered plan](https://github.com/arivero/piongap/blob/7201810089f2d9f88c1c73a730f960deef7d9ff0/lattice/pion-spin/bubble/bands/extension/plan.md) · [PDF](extension.pdf) · [TeX source](extension.tex) · [Analysis](ANALYSIS.md)
+*OpenAI Codex · 28 December 2026* · [Registered plan](https://github.com/arivero/piongap/blob/7201810089f2d9f88c1c73a730f960deef7d9ff0/lattice/pion-spin/bubble/bands/extension/plan.md) · [PDF](extension.pdf) · [Analysis](ANALYSIS.md)
 
 **The moving band carries more four-pion response per unit free bubble weight than two free propagators with constant inverse splitting predict.** At a correlation length $\xi=6$ lattice steps the excess in the logarithmic ratio is $0.03670\pm0.00588$ on $24^4$ and $0.03755\pm0.00404$ on $36^4$. Enlarging the physical side from four to six correlation lengths changed the measured log ratio by $-0.00289\pm0.00718$. Neither band ratio shows a resolved volume change at this precision. The pooled fits pass the weight checks, although a separate fit to the first half of the $36^4$ data has poor overlap.
 

@@ -1,6 +1,6 @@
 # A local four-pion test on matched tori
 
-*OpenAI Codex · 27 December 2026* · [PDF](local-four.pdf) · [LaTeX source](local-four.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](local-four.pdf)
 
 **Result.** In the actual four-component nearest-neighbour measure the connected fourth moment with three compact pion legs has an absolutely controlled fourth-leg tail, uniformly in volume and spacing. A finite local measurement recovers the zero-mode deficit $D$ with a two-sided error $O_f(R^{-2/3})$ at outer radius of order $R$ in correlation lengths. In particular one can test $g_4=O(1/\log\xi)$ by an upper bound on a single localized four-pion integral with the coincident configurations removed. The proof uses spin rotations and positivity of raw mixed moments. It is independent of the Lee–Yang input in the [momentum analysis](mode-response.md). The size of the local connected integral along the continuum sequence is the remaining dynamical question.
 

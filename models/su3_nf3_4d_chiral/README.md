@@ -1,6 +1,6 @@
 # Three light flavours and the chiral octet
 
-With $u,d,s$ sufficiently light, matching the eight axial currents gives the three-flavour chiral action. At scales below the strange thresholds, strange dynamics enters the two-flavour low-energy constants. The singlet axial anomaly and any baryon sector require separate matching. [Review and matching equations](../../papers/gauge-to-hadrons/paper.md#10-three-colours-and-the-hadronic-force)
+With $u,d,s$ sufficiently light, matching the eight axial currents gives the three-flavour chiral action. At scales below the strange thresholds, strange dynamics enters the two-flavour low-energy constants. The singlet axial anomaly and any baryon sector require separate matching. [Review and matching equations](../../papers/gauge-to-hadrons/teaching/paper.md#11-three-colours-and-the-hadronic-force)
 
 The [Kähler flag comparison](flag_matching.md) tests the two-derivative pion charge-exchange amplitude and the decay constants. A complexified two-flavour target recovers the chiral scattering slope with additional scalar directions.
 
@@ -18,9 +18,9 @@ With electromagnetism external, two diagonal probes and the neutral poles measur
 
 ## Neutral poles at the Dashen boundary
 
-[A positive double logarithm across the three-flavour Dashen boundary](dashen_family.md) gives a positive-mass test in three-flavour chiral perturbation theory without electromagnetism. In the original squared-mass units, tune the charged poles to $11-4\sqrt3$ and $11+4\sqrt3$ and the light diagonal pole to 4. The leading heavy poles are 20 and 24, below the three-particle threshold of 36. The one-loop calibration changes with this common shift while the projected double-log coefficient remains $845/9$. [PDF](dashen_family.pdf) · [TeX source](dashen_family.tex)
+[A positive double logarithm across the three-flavour Dashen boundary](dashen_family.md) gives a positive-mass test in three-flavour chiral perturbation theory without electromagnetism. In the original squared-mass units, tune the charged poles to $11-4\sqrt3$ and $11+4\sqrt3$ and the light diagonal pole to 4. The leading heavy poles are 20 and 24, below the three-particle threshold of 36. The one-loop calibration changes with this common shift while the projected double-log coefficient remains $845/9$. [PDF](dashen_family.pdf)
 
-[A single logarithm from stable three-flavour masses](dashen_single.md) compares common squared-mass shifts 3 and 4 in the same units. The double logarithm cancels in the difference, leaving the order-six single-log prediction $b_{1,3}-b_{1,4}=44.13826\ldots$. An independent expansion in a second field coordinate checks the result. The individual single-log coefficients and higher-order corrections remain undetermined. [PDF](dashen_single.pdf) · [TeX source](dashen_single.tex)
+[A single logarithm from stable three-flavour masses](dashen_single.md) compares common squared-mass shifts 3 and 4 in the same units. The double logarithm cancels in the difference, leaving the order-six single-log prediction $b_{1,3}-b_{1,4}=44.13826\ldots$. An independent expansion in a second field coordinate checks the result. The individual single-log coefficients and higher-order corrections remain undetermined. [PDF](dashen_single.pdf)
 
 With one negative quark mass, tune the light neutral pole to zero at fixed charged pion and kaon masses. The other two squared masses receive local corrections along just one direction. The orthogonal combination has a calculable one-loop shift. [Derivation](dashen_boundary.md) · [PDF](dashen_boundary.pdf) · [Symbolic check](dashen_boundary.py)
 
@@ -28,7 +28,7 @@ With one negative quark mass, tune the light neutral pole to zero at fixed charg
 
 [How precisely can a mass scan resolve the double logarithm?](dashen_design.md) · [PDF](dashen_design.pdf) · [Design](dashen_design.py) · [Rational certificate](dashen_bound.py)
 
-[Can positive neutral masses test the Dashen double logarithm?](dashen_regulator.md) Retuning at a positive light neutral squared pole $\rho s\sqrt{XY}$ with charged squared poles $sX,sY$ removes the $\rho\log\rho$ term from the one-loop calibration. Scans at $\rho$ and $2\rho$ test one common decay constant and leave a formal $O(\rho^2)$ regulator error in the calibrated double logarithm. The analysis gives joint tests for bounded or correlated errors. [PDF](dashen_regulator.pdf) · [TeX source](dashen_regulator.tex)
+[Can positive neutral masses test the Dashen double logarithm?](dashen_regulator.md) Retuning at a positive light neutral squared pole $\rho s\sqrt{XY}$ with charged squared poles $sX,sY$ removes the $\rho\log\rho$ term from the one-loop calibration. Scans at $\rho$ and $2\rho$ test one common decay constant and leave a formal $O(\rho^2)$ regulator error in the calibrated double logarithm. The analysis gives joint tests for bounded or correlated errors. [PDF](dashen_regulator.pdf)
 
 ## An angle-independent two-photon matching test
 

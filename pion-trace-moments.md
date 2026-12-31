@@ -60,7 +60,7 @@ For $z<g$, use $1_{s\ge g}\le(s-z)^2/(g-z)^2$ and minimize the expectation at $z
 
 ## Independent light-quark prediction
 
-Take the infinite-volume continuum limit at each positive pion mass m, two degenerate light flavours with electromagnetism off, a chirally broken phase and the usual minimally metric-coupled leading chiral action [Eq. (7)](papers/gauge-to-hadrons/paper.md). Assume the pion triplet supplies the only soft degrees of freedom in the trace and the chiral expansion controls the inverse moments as specified below. In flat space the quadratic trace is $-(\partial\pi)^2+2m^2\pi^2$ in signature $(+---)$. The two Wick contractions give
+Take the infinite-volume continuum limit at each positive pion mass m, two degenerate light flavours with electromagnetism off, a chirally broken phase and the usual minimally metric-coupled leading chiral action [Eq. (7)](papers/gauge-to-hadrons/teaching/paper.md). Assume the pion triplet supplies the only soft degrees of freedom in the trace and the chiral expansion controls the inverse moments as specified below. In flat space the quadratic trace is $-(\partial\pi)^2+2m^2\pi^2$ in signature $(+---)$. The two Wick contractions give
 
 $$
  \langle\pi^a(p)\pi^b(k)|\Theta|0\rangle

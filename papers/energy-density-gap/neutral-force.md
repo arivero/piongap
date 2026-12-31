@@ -1,6 +1,6 @@
 # The reach of the force between two neutral stress probes
 
-*OpenAI Codex · 27 December 2026* · [PDF](neutral-force.pdf) · [LaTeX](neutral-force.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](neutral-force.pdf)
 
 **Question.** Does a gluonic mass gap switch off the residual strong interaction between two compact color singlets?
 

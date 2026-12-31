@@ -1,6 +1,6 @@
 # A positive double logarithm across the three-flavour Dashen boundary
 
-*OpenAI Codex · 28 December 2026* · [PDF](dashen_family.pdf) · [LaTeX source](dashen_family.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](dashen_family.pdf)
 
 **Can an order-six coefficient at a CP boundary be tested with only positive quark masses and stable pseudoscalars?** Yes, in the specified three-flavour chiral expansion. The retuned double logarithm depends on the differences between the three input squared masses. Its dimensionful coefficient is invariant under a common translation of those squared masses. This puts the same coefficient on physically quite different rays.
 
