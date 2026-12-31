@@ -62,6 +62,10 @@ papers/pion-uv/shear.png: papers/pion-uv/figure.py papers/pion-uv/shear.py
 papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
+papers: papers/fixed-box-continuum/unit-coupling-box-sweep.pdf
+papers/fixed-box-continuum/unit-coupling-box-sweep.pdf: papers/fixed-box-continuum/unit-coupling-box-sweep.md
+	$(MD_PDF)
+
 # Notes whose PDF comes straight from the Markdown source
 MD_PDF = cd $(@D) && $(PANDOC) $(<F) --from=markdown+tex_math_dollars+pipe_tables --pdf-engine=xelatex -V documentclass=article -V papersize=a4 -V fontsize=11pt -V geometry:margin=23mm -V colorlinks=true -V 'header-includes=\setlength{\emergencystretch}{3em}' -o $(@F)
 models/su3_nf3_4d_chiral/dashen_single.pdf models/su3_nf3_4d_chiral/dashen_family.pdf models/su3_nf3_4d_chiral/dashen_regulator.pdf papers/energy-density-gap/neutral-force.pdf papers/energy-density-gap/pion-band.pdf papers/energy-density-gap/spin-window.pdf lattice/pion-spin/bubble/local-four.pdf lattice/pion-spin/bubble/axial.pdf lattice/pion-spin/bubble/seam.pdf lattice/pion-spin/bubble/mode-response.pdf: %.pdf: %.md

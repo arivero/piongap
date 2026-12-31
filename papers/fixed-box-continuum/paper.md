@@ -193,7 +193,7 @@ $$
                     +O_{mL}\!\left(\frac{(gL)^4}{L}\right).
  \tag{16}
 $$
-The angles in the cosine transform in this calculation are spatial mode phases. The model contains one quark flavour. CKM angles require charged weak currents between two three-generation mass bases and have no parameter in (15) or (16).
+In the $L=8$, $m=2$ box the [finite-coupling comparison](unit-coupling-box-sweep.md#how-soon-does-the-weak-coupling-slope-change) bounds the secant slope from zero by $2.045$ at $g^2=0.01$ and $1.533$ at $g^2=0.05$. Thus even at the former point the change falls short of the tangent prediction by more than three percent of that prediction.
 
 For the previously simulated box $L=8$, $m=2$, the free gap is $4.0192303453$, and the bracket on the coefficient of $g^2$ is
 $$
@@ -223,4 +223,4 @@ At two, four and six sites the verifier also diagonalizes the free Hamiltonian i
 OPENBLAS_NUM_THREADS=1 python3 papers/fixed-box-continuum/check_meson.py
 ~~~
 
-The compact-resolvent limit establishes convergence of excitation energies in one fixed box. The high-mode estimate supplies a physical energy window for a local density and the weak-coupling slope identifies a particular low meson. At the benchmark coupling $g=1$, the numerical value of the first continuum meson energy and the overlap of short sources with *every* state below $7.4$ remain open. Passing to growing physical volumes would require new estimates uniform in $L$.
+The compact-resolvent limit establishes convergence of excitation energies in one fixed box. The high-mode estimate supplies a physical energy window for a local density and the weak-coupling slope identifies a particular low meson. At $g=1$, $L=8$ and $m=2$, the [box sweep](unit-coupling-box-sweep.md) bounds the first neutral gap between $0.907$ and $4.725$ and certifies at least 47 positive neutral excitations below $7.4$. The exact gap and the overlap of short sources with *every* such state remain open. Passing to growing physical volumes would require new estimates uniform in $L$.

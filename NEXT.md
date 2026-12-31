@@ -65,6 +65,13 @@ density response against the two vacuum readings before assigning
 a spectral line. Quantify the mesh error when the third column is
 normalized by a factor growing as $1/|m|$.
 
+The [unit-coupling sweep](papers/fixed-box-continuum/unit-coupling-box-sweep.md)
+now gives $0.907<\Delta_1<4.725$ and at least 47 positive excitations
+below $7.4$ at $L=8$, $m=2$. Bound the opposite side of the count
+and match a source Gram matrix on the same interacting band. The
+finite-coupling secant already falls below $2.045$ at $g^2=0.01$.
+A lower bound on the secant would help delimit the useful range of (16).
+
 For the bulk comparison, retain the [registered masses, wall controls
 and momentum budget](lattice/staggered-hadrons/light-chain.md#a-registered-test-for-the-bulk-regime).
 A compressed ground-state lower bound and an independent excited-level

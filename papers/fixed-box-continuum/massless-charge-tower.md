@@ -1,6 +1,6 @@
 # Massless charge tower and an exact density-coverage control
 
-This is a comparator for the [unit-coupling box sweep](https://github.com/arivero/piongap/blob/42fbaa700463d3dc439de6face3965b6e8377e05/papers/fixed-box-continuum/unit-coupling-box-sweep.md), not a new estimate at m=1/4. Use the same open, one-flavour SU(3) fixed-box continuum form, in the colour-singlet sector of baryon number zero, with m=0 and any fixed g. [Standard massless colour/charge separation](https://arxiv.org/abs/hep-th/0011043) motivates the argument; the result here uses the actual folded half-integer box modes and the same cosine densities as the sweep.
+This is a comparator for the [unit-coupling box sweep](unit-coupling-box-sweep.md), not a new estimate at m=1/4. Use the same open, one-flavour SU(3) fixed-box continuum form, in the colour-singlet sector of baryon number zero, with m=0 and any fixed g. [Standard massless colour/charge separation](https://arxiv.org/abs/hep-th/0011043) motivates the argument; the result here uses the actual folded half-integer box modes and the same cosine densities as the sweep.
 
 ![Certified gap bounds at m=2 and m=1/4, with the exact massless charge line](./massless-gap-by-length.svg)
 

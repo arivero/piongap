@@ -232,6 +232,8 @@ Choose a gauge group, number of dynamical flavours and dimension in the [model d
 
 **The fixed-box continuum limit of the open staggered colour chain** controls the vacuum-subtracted ultraviolet electric energy uniformly as the spacing shrinks at fixed quark mass and coupling. Every finite-box excitation energy converges. A cosine-weighted sum of the on-site quark numbers has inelastic strength at arbitrary coupling, and its first mode sees the lightest neutral meson at weak coupling. At length eight and mass two the initial slope of that meson's energy in $g^2$ is $2.11202627$. [Manuscript](papers/fixed-box-continuum/paper.md) · [PDF](papers/fixed-box-continuum/paper.pdf) · [Independent finite-chain check and continuum enclosure](papers/fixed-box-continuum/check_meson.py)
 
+**Fourteen neutral spectra at unit coupling.** At $L=8$, $m=2$, the improved enclosure is $0.907<\Delta_1<4.725$ with at least 47 positive excitations below $7.4$. A separate finite-coupling bound shows that the initial slope already overstates the shift by more than 3% of the linear prediction at $g^2=0.01$. [Sweep and derivation](papers/fixed-box-continuum/unit-coupling-box-sweep.md) · [PDF](papers/fixed-box-continuum/unit-coupling-box-sweep.pdf) · [Integer verifier](papers/fixed-box-continuum/unit-coupling.js)
+
 **Real-time density correlations in the fixed colour box** converge uniformly on compact time intervals, including for a degenerate ground space. A triangular observation window gives an error bound on the residue matrix at an isolated excitation and a sufficient test for the rank of the projected sources. [Proof](papers/fixed-box-continuum/real-time-density.md) · [PDF](papers/fixed-box-continuum/real-time-density.pdf)
 
 ## Light quarks and baryons
