@@ -1,12 +1,12 @@
 ---
 title: "Counting the complete heavy meson band at every volume"
 subtitle: "Vacuum subtraction and a local relative bound in the open staggered SU(3) chain"
-date: 3 December 2026
+date: "3 December 2026 · Quadratic comparison added 1 January 2027"
 ---
 
 ## Abstract
 
-The open staggered $SU(3)$ chain has a regime in which a heavy quark–hole pair moves with kinetic coefficient $t^2/(2m)$ while the electric potential fixes its length bands. We prove that these bands exhaust the low physical spectrum, including states invisible to particular sources. In electric units put $\mu=m/K$ and $\lambda=t^2/(mK)$. For every fixed $\lambda<2/3$, every fixed odd length cutoff, and all sufficiently large $\mu$, the band of length $d$ contains exactly $N-d$ levels in each even $N$-site box admitting that length. All the levels are neutral. The threshold on $\mu$ is independent of $N$. An exact rotation diagonalizes the matter term, then an exponentially local creation-operator expansion subtracts the interacting vacuum energy exactly. In the resulting excitation coordinates the remaining operator is bounded by $O(|t|/m)$ times the sum of the defect number and the electric Casimir. The estimate applies to every vector in the spectral comparison and keeps both zero-pair and multipair states under control. A separate unitary transport of the vacuum gives an operator-norm comparison of the physical Wilson-string Gram matrix with the effective band projection. For $\lambda=1/3$ the limiting worst squared overlap over all volumes is at least $8/9$. Every ordered band energy agrees with its two-body counterpart up to $O(K|t|/m)$.
+The open staggered $SU(3)$ chain has a regime in which a heavy quark–hole pair moves with kinetic coefficient $t^2/(2m)$ while the electric potential fixes its length bands. We prove that these bands exhaust the low physical spectrum, including states invisible to particular sources. In electric units put $\mu=m/K$ and $\lambda=t^2/(mK)$. For every fixed $\lambda<2/3$, every fixed odd length cutoff, and all sufficiently large $\mu$, the band of length $d$ contains exactly $N-d$ levels in each even $N$-site box admitting that length. All the levels are neutral. The threshold on $\mu$ is independent of $N$. An exact rotation diagonalizes the matter term, then an exponentially local creation-operator expansion subtracts the interacting vacuum energy exactly. In the resulting excitation coordinates the remaining operator is bounded by $O(|t|/m)$ times the sum of the defect number and the electric Casimir. The estimate applies to every vector in the spectral comparison and keeps both zero-pair and multipair states under control. A separate unitary transport of the vacuum gives an operator-norm comparison of the physical Wilson-string Gram matrix with the effective band projection. For $\lambda=1/3$ the limiting worst squared overlap over all volumes is at least $8/9$. At fixed positive $\lambda$ the first correction lowers every ordered energy in a fixed band. Its size in electric units is between $(2-O(r))r^2$ and $(10/3+4\lambda+O(r))r^2$, with $r=|t|/m$. Section 9 gives the correction matrix and a uniform cubic remainder.
 
 ## 1. Statement and excitation scales
 
@@ -177,7 +177,7 @@ $$
  \alpha_{N,d}=\inf_{u\in\operatorname{ran}P,\ \|u\|=1}\|P_Yu\|^2
     \ge 1-\left(\frac{\lambda}{4/3-\lambda}\right)^2-C' r .        \tag{11}
 $$
-The same sources compare every ordered excitation in this band with its two-body energy to $O(r)$ in electric units, as proved in Section 8. The constants are independent of the number and spacing of individual levels.
+Section 8 first gives the $O(r)$ estimate for every ordered energy. Section 9 improves all the errors in (10), (11), (15) and (16) to $O_\lambda(r^2)$ and computes the leading corrections for fixed $\lambda>0$. The constants are independent of the number and spacing of individual levels.
 
 Let $U$ implement the matter rotation of Section 2. On the full tensor product its skew-adjoint generator is the second quantization of $\arctan((t/m)A(U_{\rm links}))J/2$ and has bounded exponentially weighted interaction strength $O(r)$ by the path argument of (2)–(3). Write $\Omega_S=e^S\Omega_0/\|e^S\Omega_0\|$. From Section 3 and the mass cost on nonempty neutral invariant components,
 $$
@@ -286,3 +286,109 @@ $$
  \max_{1\le k\le N-d}\left|\frac{E_{N,d,k}-E_0-2m}{K}-g_{N,d,k}\right|\le C r .                         \tag{16}
 $$
 This comparison includes closely spaced levels without assuming a lower bound on their individual spacings. In particular it applies if the volume is taken large before the mass is increased. The physical source radius is exactly $d$ lattice links. At fixed $m$ the isotropic continuum refinement has $\lambda=1/(2ma^3)$ outside the heavy regime used here.
+
+## 9. The first correction lowers every energy in the band
+
+Fix $0<\lambda<2/3$, the length cutoff and the separation margin of Section 1. We now take $\mu=\lambda/r^2$ with $r=|t|/m\downarrow0$. The constants can depend on these fixed parameters. At $\lambda=0$ the static answer is exact. The key distinction is between a signed change of a vector and a change of its component in the physical band. The linear electric perturbation changes the number of defects. Its virtual return has a large denominator.
+
+In the one-pair space use the orthonormal coordinates $(o,e)$ of Section 5 with sites numbered $1,\ldots,N$. Let $b(o,e)$ count the endpoints of the pair lying on either wall, sites $1,N$. Let $L_1$ have unit entries between consecutive **length-one strings** and zero elsewhere. It is the adjacency matrix of the open path of $N-1$ bonds, extended by zero to all other strings. With left and right multiplication on the two coordinates define
+$$
+ \begin{split}
+ B_{\rm el}&=\kappa\left[-2I+\tfrac14\operatorname{diag} b-\tfrac14 L_1\right],\\
+ Bf&=B_{\rm el} f-\tfrac{\lambda}{8}
+       \left[(A^4)_{\rm odd} f+ f(A^4)_{\rm even}\right],\qquad
+ G_r=G+r^2 B .
+ \end{split}                                                     \tag{17}
+$$
+
+**Quadratic comparison.** Let $g_{N,d,k}(r)$ be the ordered levels of $G_r$ in the length-$d$ island. For all sufficiently small $r$, uniformly in the even box,
+$$
+ \max_k\left|\frac{E_{N,d,k}-E_0-2m}{K}-g_{N,d,k}(r)\right|
+ \le C_\lambda r^3 .                                              \tag{18}
+$$
+In particular, writing $g_{N,d,k}=g_{N,d,k}(0)$,
+$$
+ (2-C_\lambda r)r^2
+ \le g_{N,d,k}-\frac{E_{N,d,k}-E_0-2m}{K}
+ \le (10/3+4\lambda+C_\lambda r)r^2 .                             \tag{19}
+$$
+Indeed, the sum of the boundary count and the degree in $L_1$ is at most two on every row, including $N=2$. Thus the electric term lies between $-5\kappa I/2$ and $-3\kappa I/2$. The kinetic term lies between $-4\lambda I$ and zero. Apply min–max to the ordered spectrum using the fixed gaps between islands. At fixed $N$ the individual quadratic coefficients are the eigenvalues of $B$ compressed to each eigenspace of $G$, sorted within each degeneracy. Formula (18) retains the full matrix near crossings. It makes no uniform Taylor expansion in inverse level spacings.
+
+### Deriving the coefficient
+
+Let $P_2$ project onto the whole one-pair space. The sign of $s=t/m$ is reversed by odd-site occupation parity, which acts by $-1$ on this space. In the rotated frame $T$ is even. Its one-pair term has the expansion in (8) with fourth-power correction from (17) and remainder $O_\lambda(r^4)$ by the square-root series. For the electric operator put
+$$
+ X=d\Gamma(AJ/2),\qquad
+ V=s V_1+s^2 V_2+O(r^3),\quad
+ V_1=[C,X],\qquad V_2=\tfrac12[[C,X],X].
+$$
+Here $A$ includes parallel transport before axial gauge fixing. The rotation generator has no quadratic term. The remainder is in the coefficient norms of (3), by the same differentiated path majorants. In particular $V_1$ changes $D$ by exactly two up or down. We first compute
+$$
+ P_2 V_2 P_2-\langle\Omega_0,V_2\Omega_0\rangle P_2=B_{\rm el}.    \tag{20}
+$$
+
+In axial gauge the electric energy on cut $l$ is the square summed over colours of the charge on its left. Write $p_i=1_{i\le l}$ and $M=R^*\operatorname{diag}(p)R$ on sites. Let $D_o,D_e$ denote its diagonal sublattice blocks and $F$ its odd-even block. Rotating the charge and subtracting the sea scalar, the one-pair compression on this cut divided by $C_F=\kappa$ is
+$$
+ (D_o-2FF^*)f+f(D_e-2F^*F)-2D_o fD_e .                           \tag{21}
+$$
+To see this, the number-preserving square gives $D_o^2 f+f D_e^2-2D_o fD_e$ on a singlet since the hole has the opposite transposed generator. Pair annihilation on the singlet vanishes by tracelessness. Commuting the pair annihilator through the creator subtracts $FF^* f+f F^*F$ from the vacuum scalar contribution. Use $M^2=M$ and real symmetric site matrices. Compare the [pair compression in the fixed-box sweep](../fixed-box-continuum/unit-coupling-box-sweep.md#trial-energies). Subtraction on each cut matters. The uncompressed quadratic sea coefficient is $3\kappa(N-1)/4$.
+
+The coefficient of $s$ in $F$ is supported on the bond through the cut with modulus $1/2$. For sites $i,j$ on the same sublattice the quadratic coefficient in the diagonal block is
+$$
+ \frac18\sum_{v\sim i,\,v\sim j}(2p_v-p_i-p_j).
+$$
+This follows by expanding the two rotations of the step projection. For $i=j$ and the other endpoint $k$, the bond toward $k$ contributes $-1/4$ after multiplying by $1-2p_k$, and a bond away contributes $+1/4$. The $F$ products further subtract $1/2$ per incident bond. Hence one endpoint contributes $-1$ in the interior and $-3/4$ on a wall. For $|i-j|=2$, the two intervening cuts give opposite eighths before multiplication by $1-2p_k$. They cancel unless $k$ is the intermediate site, when the sum is $-1/4$. No other off-diagonal entry occurs. This proves (20) and explains the nearest-bond mixing in (17).
+
+### Separating odd and even paths in the resolvent
+
+Write $\mathcal W_j u_I=[V_j,\widehat u_I]\Omega_0$, extended by summing components. In any sufficiently weak anchored norm of Section 6, (6) improves to
+$$
+ W=s\mathcal W_1+s^2\mathcal W_2+\mathcal R,\qquad
+ \|\mathcal R v\|_{i,a}\le C_\lambda r^3\|(D+C)v\|_{i,a}.          \tag{22}
+$$
+Here are the additional estimates. Ordinary vacuum labels on an interaction support cost $\sigma=O_\lambda(r/\mu)=O_\lambda(r^3)$. This handles even the $T$ commutator in (6). A differentiated label has a weaker but sufficient estimate. Since $H_0\ge 2\mu+C$ on each nonempty neutral invariant component,
+$$
+ \sum_{l\in I,b}\|E_l^b s_I\|
+ \le\sqrt{8|I|}\,\|C^{1/2}s_I\|
+ \le c\sqrt{|I|/\mu}\,\|H_0s_I\|.
+$$
+Use $|I|\le1+\operatorname{diam} I$ and reserve part of the exponential in $g(s)$ for this square root. In the anchored sums this label costs $O(r/\sqrt\mu)=O_\lambda(r^2)$ and is always multiplied by a derivative coefficient of order $r$. The higher bare paths already carry $r^3$. All other sums have the majorants of Sections 3, 4 and 6. This proves (22) without a volume bound on the similarity.
+
+The $P_2$ compression of $\mathcal W_1$ is zero, and $\mathcal W_1 P_2$ lands in $D=0,4$. A creation for a one-pair input raises $D$ by two whenever its product is nonzero. Thus in $P_2\widehat u_I V_2\Omega_0$ only the sea component survives, giving (20) for $P_2\mathcal W_2 P_2$ as well.
+
+Use $R_z=(z-H_{\rm ref})^{-1}$ and $Q=1-P_2$ on the contour of Section 6. Besides the bounds there, $\|Q R_z\|_{i,a}\le c/\mu$ by the large rest-energy denominators, including the vacuum. Moving to a smaller exponent $0<a'<a$, on the sectors $D=0,4$,
+$$
+ \|(D+C)v\|_{i,a'}\le c_{d,a-a'}\|v\|_{i,a}.
+$$
+Indeed a cut representation in an open physical chain with at most four defects lies in a product of at most four fundamental or conjugate representations, by Gauss's law from the trivial end. Its Casimir is bounded. The number of active links of a component is at most $1+\operatorname{diam} X_i+2h_i(I)$. The exponential reserve absorbs this linear factor. This is the step needed before applying a second unbounded electric perturbation.
+
+Expand the resolvent of $H^\sharp$ on $u_i$ to two insertions using (22). The tail from three or more insertions costs $O_\lambda(r^3)$ by (7) in the anchored norm. The linear term $s R_z\mathcal W_1 R_z u_i$ costs $O(r/\mu)$ because the left resolvent acts on $Q$. The double linear term costs $O(r^2/\mu)$ by the preceding loss of exponent at the middle resolvent. For the single quadratic term the left $Q$ output costs $O(r^2/\mu)$ and the surviving compression is $B_{\rm el}$. The one-pair resolvent with this insertion and the kinetic expansion therefore agrees with $(z-2\mu-G_r)^{-1}$ up to $O_\lambda(r^3)$ on each anchored column. All comparisons use the same fixed contour. The bounded finite-range matrix in (17) preserves the weighted resolvent estimates. Integration, also with the bounded factor $z-2\mu$, proves the improved version of (12) with target the band of $G_r$. The argument applies to any fixed finite shift of the initial endpoints inside a bounded neighbourhood.
+
+### The source correction and the physical spectrum
+
+Set $J_r=J_d+r^2J_2$ with
+$$
+ J_2 c=-\tfrac18\big[(A^2)_{\rm odd}(J_dc)+(J_dc)(A^2)_{\rm even}\big].
+$$
+For an oriented hop from the filled to the empty sublattice, the pair-creation block of $U^*F_i U$ has a diagonal rotation block on each endpoint. Each such block is $I-s^2 A^2/8+O(r^4)$. On $\Omega_0$ all remaining blocks vanish or are a vacuum scalar. In particular the linear change is killed by centering. The path expansion gives localized tails at the stated orders. The auxiliary unitary $V$ costs only $O_\lambda(r^3)$ in the local estimates of Sections 7–8. By the connected Gram bound these statements hold in coefficient-to-Hilbert operator norm.
+
+Use the columns of $J_r$ in place of $u_i$ in the comparison creation of (14). They differ from the pulled-back physical source by $O_\lambda(r^3)$ by the preceding argument. Let $\Pi_r$ be the band projection of $G_r$. Applying the improved contour comparison in (14) and then the connected Gram bound gives, in the same norm,
+$$
+ \begin{split}
+ (UV)^*Y&=J_r+O_\lambda(r^3),\\
+ (UV)^*PY&=\Pi_rJ_r+O_\lambda(r^3),\\
+ (UV)^*LPY&=G_r\Pi_rJ_r+O_\lambda(r^3).
+ \end{split}                                                     \tag{23}
+$$
+For the last replacement use the uniform bound on $LP$. This proves the claimed quadratic improvement of (15) even for the pulled-back columns. The three Grams $Y^*Y,Y^*PY,Y^*LPY$ have corresponding approximants $J_r^*J_r,J_r^*\Pi_rJ_r,J_r^*G_r\Pi_rJ_r$. Hence (10)–(11) hold with errors $O_\lambda(r^2)$. The quadratic coefficient of the band Gram is
+$$
+ J_2^*\Pi J_d+J_d^*\Pi J_2+
+ J_d^*\left(\frac1{2\pi i}\oint (z-G)^{-1} B(z-G)^{-1}dz\right)J_d ,
+$$
+where $\Pi=P_d^{\rm eff}$ and the positive contour surrounds the unshifted band. For the normalized Gram subtract half the anticommutator of $J_d^*J_2+J_2^*J_d$ with $J_d^*\Pi J_d$. The smallest projection can be taken directly from the corrected matrix without resolving individual singular vectors. The Gram lower bound in Section 8 persists for small $r$. Its inverse-square-root comparison therefore applies with remainder $O_\lambda(r^3)$ in (23), proving (18).
+
+As a normalization check take $N=2$. The single bond has two wall endpoints and no neighbour in $L_1$, and $A^2=I$. Formula (17) gives $-2-\lambda/4$. Directly, the singlet chain of pair occupations $k=0,1,2,3$ has electric values $0,\kappa,\kappa,0$ and hop matrix elements $\sqrt{(3-k)(k+1)}$. In the quadratic rotation the vacuum gains $3\kappa/4$ and the one-pair state loses $3\kappa/4$ because its two-pair neighbour has the same electric energy. The kinetic expansion supplies $-\lambda/4$. The same coefficient follows without the volume estimates.
+
+### Independent check in the unrotated Fock basis
+
+Run `node papers/heavy-meson-band-count/check-quadratic.js` from the repository root. The [integer test](check-quadratic.js) uses fermionic bit states without imposing the two-body matrix rule. It acts with $2X$ and the left colour charge square $6C$ on the unnormalized singlets and the vacuum. It checks every matrix element of the vacuum-subtracted double commutator and the source rotation at $N=2,4,6,8$. The four boxes give 354 entries of each type. These finite checks test the coefficients, while the anchored estimates control the volume dependence.

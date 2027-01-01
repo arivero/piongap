@@ -74,6 +74,8 @@ and match a source Gram matrix on the same interacting band. The
 finite-coupling secant already falls below $2.045$ at $g^2=0.01$.
 A lower bound on the secant would help delimit the useful range of (16).
 
+The [quadratic band correction](papers/heavy-meson-band-count/paper.md#9-the-first-correction-lowers-every-energy-in-the-band) predicts a downward shift uniformly in volume at fixed $0<t^2/(mK)<2/3$. Measure the splitting of the nearest-bond mixing term separately from the wall term. The fixed-mass continuum refinement leaves this regime.
+
 For the bulk comparison, retain the [registered masses, wall controls
 and momentum budget](lattice/staggered-hadrons/light-chain.md#a-registered-test-for-the-bulk-regime).
 A compressed ground-state lower bound and an independent excited-level
