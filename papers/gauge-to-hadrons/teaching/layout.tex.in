@@ -51,7 +51,7 @@
 \newcommand{\tocrow}[3]{\hyperref[#1]{\textsf{#2}}\hspace{.4em}\dotfill\hspace{.4em}\hyperref[#1]{\pageref*{#1}}\par}
 \begin{document}
 \thispagestyle{first}
-{\sffamily\small\color{accent}2 December 2026\par}
+{\sffamily\small\color{accent}2 December 2026 · Section 8 revised 1 January 2027\par}
 \vspace{2.3mm}
 {\fontsize{28}{31.5}\selectfont\bfseries\color{ink}From Dirac gauge theories\\ to mesons and baryons\par}
 \vspace{2mm}

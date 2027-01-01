@@ -1,7 +1,7 @@
 ---
 title: "From Dirac gauge theories to mesons and baryons"
 subtitle: "Ultraviolet completion, confinement and the physical mass gap"
-date: 2 December 2026
+date: "2 December 2026 · Section 8 revised 1 January 2027"
 ---
 
 ## Abstract
@@ -368,7 +368,37 @@ Include the photon kinetic term $-F^2/4$. The leading electromagnetic potential 
 $$
  \mathcal L_{e^2}=e^2 C_\Sigma\,\mathrm{tr}(\mathcal Q\Sigma\mathcal Q^T\Sigma^\dagger)
 $$
-with its sign absorbed in $C_\Sigma$. Further local couplings are required at higher chiral order. Match charge-normalized vector-current form factors and mass differences in addition to the current residues and mass slopes of the ungauged theory. Charge counting is exact. Mass shifts are observable matching data. The coefficient $C_\Sigma$ parametrizes them in the specified convention and to the stated order.
+in Minkowski signature. **In the vectorlike chiral theory $C_\Sigma<0$.** Within the $SU(4)\to Sp(4)$ phase of Section 7 weak electromagnetic gauging selects a charge-preserving condensate at order $e^2$. We assume zero chemical potential, zero strong vacuum angle, no other explicit breaking, and infinite volume before the common quark mass goes to zero.
+
+### The sign from a current correlator
+
+Take the ordinary meson submanifold $\Sigma=\left(\begin{smallmatrix}0&U\\-U^T&0\end{smallmatrix}\right)$, $U\in SU(2)$. Equation (5) restricts to $F_\Sigma^2\,\mathrm{tr}(\partial U\,\partial U^\dagger)/4$. The four-flavour trace above is $-2\,\mathrm{tr}(Q U Q U^\dagger)$. Thus the **potential energy**, minus the static Lagrangian, contains $+2e^2 C_\Sigma\,\mathrm{tr}(Q U Q U^\dagger)$.
+
+Use $V_\mu^a=\bar q\gamma_\mu(\tau^a/2)q$ and $A_\mu^a=\bar q\gamma_\mu\gamma_5(\tau^a/2)q$ in the ungauged theory. For one nonsinglet index, define the Euclidean $VV-AA$ correlator as $(k^2\delta_{\mu\nu}-k_\mu k_\nu)\Pi_{V-A}(k^2)$ including the Ward contact term. Put $W(k^2)=-k^2\Pi_{V-A}(k^2)$. The [vectorlike current inequality of Witten](https://doi.org/10.1103/PhysRevLett.51.2351) gives $W\ge0$. Pseudoreality preserves the argument. With a common regulator mass $m>0$ the two-flavour weight is positive. For the anti-Hermitian massless Dirac operator $\mathcal D$ anticommuting with $\gamma_5$, the chirality-preserving blocks of the massive inverse are
+$$
+ B_\pm=P_\pm(\mathcal D+m)^{-1}P_\pm=m P_\pm(m^2-\mathcal D^2)^{-1}P_\pm\ge0 .
+$$
+Use off-diagonal flavour currents so there are no disconnected loops. Contract a left current and a right current at conjugate test profiles. The result is proportional to $-\mathrm{Tr}(B_+ X B_- X^\dagger)$ with the spin matrix and profile in $X$. This is minus a squared norm. Averaging preserves the inequality. The transverse massless limit with Ward-preserving subtractions gives the stated sign. See [Golterman and Shamir, Appendix A](https://arxiv.org/pdf/1401.0356#page=16) for the corresponding matching argument.
+
+The axial Goldstone residue implies $W(0^+)=F_\Sigma^2>0$. In the chiral limit the usual dimension-six short-distance falloff of $\Pi_{V-A}$ makes $I=\int_0^\infty W(k^2)\,d k^2$ finite. Thus $I>0$, without a resonance model. See [Knecht and de Rafael, Eqs. (1)–(7)](https://arxiv.org/pdf/hep-ph/9712457#page=3) for the equivalent charged-current convention. At order $e^2$ a photon connects the two currents. Only the left-right cross term depends on $U$. In the reference vacuum their generators are $Q$ and $U^\dagger Q U$. The trace part is orientation independent. The cross correlator for one Cartesian generator is $(VV-AA)/4$. The two orderings cancel the expansion factor $1/2$, the flavour contraction gives twice the fundamental trace, and the transverse photon trace is three. Using $d^4k/(2\pi)^4=k^2 d k^2/(16\pi^2)$ after angular averaging gives
+$$
+ V_{\rm em}(U)=-\frac{3e^2 I}{32\pi^2}\,\mathrm{tr}(Q U Q U^\dagger)+\mathrm{const},
+ \qquad C_\Sigma=-\frac{3 I}{64\pi^2}.
+$$
+The coefficient applies throughout the coset. At quadratic order in a traceless charge spurion the unbroken $Sp(4)$ splits the currents into an adjoint and a five, each irreducible. Their two squared norms sum to a constant, leaving one orientation coefficient. A nontrivial isovector $Q$ fixes it. Compare [Preskill, §§5.2 and 6(a)](https://preskill.caltech.edu/pubs/preskill-1981-subgroup.pdf#page=19) and the [pseudoreal sign in Golterman and Shamir, Eq. (3.74)](https://arxiv.org/pdf/1707.06033#page=26).
+
+### The minimum and the mass shifts
+
+Since $\Sigma$ is unitary,
+$$
+ V_{\rm em}(\Sigma)-V_{\rm em}(J)
+ =-\frac{e^2 C_\Sigma}{2}\|\mathcal Q\Sigma+\Sigma\mathcal Q^T\|_{\rm F}^2\ge0 .
+$$
+Equality characterizes **all** aligned vacua. The matrix $J$ is one of them. For $\Sigma=\exp(itX/F_\Sigma)J$ with $\mathrm{tr}X^2=4$, the linear variation inside the norm is $it[\mathcal Q,X]J/F_\Sigma$. A real direction in a charged pair of charge magnitude $|Q_X|$ has $\|[\mathcal Q,X]\|_{\rm F}^2=4Q_X^2$. Comparing the quadratic potential to $m_X^2 t^2/2$ gives the leading local mass parameter
+$$
+ \boxed{m_X^2=-4e^2 C_\Sigma Q_X^2/F_\Sigma^2 .}
+$$
+Charged correlators with a massless photon require a specified infrared prescription. The curvature does not establish an isolated charged pole. The strong condensate and the value of $I$ remain physical inputs.
 
 With $\pi_{ud}=\bar d i\gamma_5 u$ and $D_{ud}=u^T C\gamma_5\epsilon_c d$, the operator charges are given below. The neutrality column lists additional useful examples without claiming to exhaust the neutral operators.
 
@@ -382,7 +412,7 @@ The charge unit in the last row can equivalently be $e/3$ with integer labels. T
 
 For the neutral flavour difference the electromagnetic axial anomaly carries the factor $N_c(q_u^2-q_d^2)$. It vanishes for equal magnitudes of electric charge. Exact global quantum numbers can then protect particular channels from pure photons; this cancellation by itself gives no lower bound for all other states with those quantum numbers. The global infinite-volume gap of the whole Coulomb theory is zero throughout this comparison. With only one electrically charged colour doublet, the meson density remains neutral while the allowed vector diquark has charge $2q$. It is an instructive boundary case of the same test. [Project charge assignments and sectors](https://github.com/arivero/piongap/blob/e605f87/models/su2xu1_nf2_4d_charged/README.md)
 
-There is a more specific prediction for the proposed *opposite-charge* theory at zero quark mass. In the basis above the electric generator has two eigenvalues $+q$ and two $-q$ for $q\ne0$. Its commutant inside $SU(4)$ is $S(U(2)_+\times U(2)_-)$. The vector $U(1)$ along the charge generator is gauged. The remaining two independent $SU(2)$ rotations act on the two charge eigenspaces. The condensate $J$ pairs these spaces nondegenerately, locking the rotations to one diagonal $SU(2)$, up to complex conjugation and discrete quotients. The traceless generators in each block have zero colour and two-photon axial anomaly trace. **If that aligned condensate persists at weak electromagnetic coupling**, there are three symmetry-protected neutral Goldstone directions: the diagonal isovector meson and the real and imaginary parts of the neutral diquark. The other two directions have charges $\pm 2q$. For equal rather than opposite charges the same group count selects the *three ordinary pions* as neutral. The charge assignment thus decides which hadrons survive in the light symmetry multiplet. This deduction uses the ungauged symmetry pattern plus vacuum alignment, not an extrapolation of the finite Wilson-box measurements.
+There is a more specific prediction for the proposed *opposite-charge* theory at zero quark mass. In the basis above the electric generator has two eigenvalues $+q$ and two $-q$ for $q\ne0$. Its commutant inside $SU(4)$ is $S(U(2)_+\times U(2)_-)$. The vector $U(1)$ along the charge generator is gauged. The remaining two independent $SU(2)$ rotations act on the two charge eigenspaces. The condensate $J$ pairs these spaces nondegenerately, locking the rotations to one diagonal $SU(2)$, up to complex conjugation and discrete quotients. The traceless generators in each block have zero colour and two-photon axial anomaly trace. At the aligned minimum the three symmetry-protected neutral Goldstone directions are the diagonal isovector meson and the real and imaginary parts of the neutral diquark. The other two directions have charges $\pm 2q$ and acquire $m_X^2=-16e^2 C_\Sigma q^2/F_\Sigma^2$ to this order. For equal rather than opposite charges the same group count selects the *three ordinary pions* as neutral. The charge assignment thus decides which hadrons survive in the light symmetry multiplet. The finite Wilson-box measurements alone cannot establish the symmetry-breaking pattern.
 
 ### Solved exercises
 
@@ -390,9 +420,9 @@ There is a more specific prediction for the proposed *opposite-charge* theory at
 
 *Solution.* The charges are $q_u-q_d$ and $q_u+q_d$. For equal charges the off-diagonal pion is neutral but carries relative flavour. For opposite charges the diquark is neutral but carries baryon number. With the flavour numbers conserved in these vectorlike models, both assignments forbid annihilation of the respective state into photons alone.
 
-**8.2 • Why three neutral Goldstones can survive.** For opposite charges and zero masses use the continuous commutant of $\mathcal Q$ in $SU(4)$. Count broken global generators under the aligned-condensate hypothesis.
+**8.2 • Why three neutral Goldstones can survive.** For opposite charges and zero masses use the continuous commutant of $\mathcal Q$ in $SU(4)$. Count broken global generators at the minimum of the leading gauge potential.
 
-*Solution.* Each charge has multiplicity two, giving $S(U(2)\times U(2))$ of dimension seven. Remove the gauged $U(1)$ to get six global generators. The condensate leaves a diagonal $SU(2)$ of dimension three. The three broken neutral directions are the diagonal isovector pion and the two real components of the neutral diquark. Alignment and spontaneous breaking are physical hypotheses in this count.
+*Solution.* Each charge has multiplicity two, giving $S(U(2)\times U(2))$ of dimension seven. Remove the gauged $U(1)$ to get six global generators. The condensate leaves a diagonal $SU(2)$ of dimension three. The three broken neutral directions are the diagonal isovector pion and the two real components of the neutral diquark. The order-$e^2$ sign fixes alignment within the assumed spontaneously broken phase.
 
 ## 9. One flavour at general colour rank
 
@@ -652,7 +682,7 @@ For each case, the first sentence states what is established or controlled, and 
 - **Massive one- and two-lepton QED.** Low-energy photon matching below pair thresholds and a perturbatively matched bound-state pole or width near an isolated resonance are controlled, and exact relative flavour number protects off-diagonal muonium from pure annihilation. Radiative amplitudes need massless photons, and charged or higher bound-state channels enter as their thresholds are approached.
 - **Massless QED.** Gapless charged fields belong in the weak-coupling Dirac theory, and a Coulomb photon gives zero global gap. A proposed massive pion-only phase needs evidence for different dynamics.
 - **Two colours, one flavour.** Colour and Pauli selection of operators is exact, and the usual $SU(2)\to Sp(2)$ condensate breaks no generator. Spectral data must establish which channels have isolated stable shells or resonance poles and the energy window for its interactions.
-- **Two colours, two flavours, with or without charge.** The assumed broken, aligned phase fixes the form of the chiral and electromagnetic expansions. The neutral diquark assignment for opposite charges is exact. The phase assumptions must be proved, the low-energy constants measured and other light states bounded.
+- **Two colours, two flavours, with or without charge.** In the broken phase the vectorlike current inequality fixes the sign that selects an aligned vacuum at order $e^2$. The neutral diquark assignment for opposite charges is exact. The phase assumptions must be proved, the low-energy constants measured and other light states bounded.
 - **General and three colours, massive or massless quarks.** The colour interaction is asymptotically free in the stated flavour range, chiral amplitudes follow in the broken phase at light masses, and heavy-quark decoupling yields a different effective action. A finite meson-only description of the entire four-dimensional theory is unestablished; thresholds, anomalies and high-energy correlators constrain any such equivalence.
 - **Infinite colour.** Planar widths vanish at leading order, and a finite pole ansatz fails the short-distance vector-current test. A complete planar dual would need the entire tower, its residues and a consistent definition of the limit.
 - **Three colours plus a photon.** The anomaly and the normalized pion decay constant give the leading two-photon amplitude in the broken phase, and long-range photons make the full gap zero. A sector-specific lower bound still needs control of every accessible state, including soft radiation.

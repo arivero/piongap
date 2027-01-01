@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import re
 import subprocess
+import sys
 
 root=Path(__file__).resolve().parent
 def pandoc(*args, data=None):
@@ -75,4 +76,5 @@ body=body.replace(r"\begin{figure}",r"\begin{figure}[htbp]")
 body=body.replace(r"width=0.96\textwidth,height=\textheight",r"width=0.96\linewidth,keepaspectratio")
 body=body.replace(r"\boldsymbol",r"\symbfit")
 template=(root/"layout.tex.in").read_text()
-(root/"paper-a4.tex").write_text(template.replace("@@BODY@@",body))
+output = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "paper-a4.tex"
+output.write_text(template.replace("@@BODY@@",body))

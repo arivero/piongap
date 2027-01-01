@@ -40,11 +40,19 @@ papers/field-matching-counterexample/paper.pdf: papers/field-matching-counterexa
 	cd papers/field-matching-counterexample && \
 	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" paper.tex || exit 1; done && \
 	cp "$$build_dir/paper.pdf" paper.pdf
-$(TEACHING)/paper-a4.pdf: $(TEACHING)/paper-a4.tex $(wildcard $(TEACHING)/figures/*.pdf)
+TEACHING_INPUTS = $(addprefix $(TEACHING)/,paper.md layout.tex.in build_tex.py) $(wildcard $(TEACHING)/figures/*.pdf)
+papers: $(TEACHING)/paper-a4-source.zip
+$(TEACHING)/paper-a4.pdf: $(TEACHING_INPUTS)
 	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
 	cd "$(TEACHING)" && \
-	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" paper-a4.tex || exit 1; done && \
+	python3 build_tex.py "$$build_dir/paper-a4.tex" && \
+	for pass in 1 2; do xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -output-directory="$$build_dir" "$$build_dir/paper-a4.tex" || exit 1; done && \
 	cp "$$build_dir/paper-a4.pdf" paper-a4.pdf
+$(TEACHING)/paper-a4-source.zip: $(TEACHING_INPUTS) $(TEACHING)/README.md $(TEACHING)/make_figures.py $(wildcard $(TEACHING)/figures/*.png)
+	@build_dir=$$(mktemp -d) && trap 'rm -rf -- "$$build_dir"' EXIT && \
+	cd "$(TEACHING)" && \
+	zip -Xq "$$build_dir/$(@F)" README.md paper.md build_tex.py layout.tex.in make_figures.py figures/*.pdf figures/*.png && \
+	cp "$$build_dir/$(@F)" "$(@F)"
 papers/hadron-coverage/paper.pdf: papers/hadron-coverage/paper.md papers/hadron-coverage/sector-ordering.png
 	cd papers/hadron-coverage && $(PANDOC) --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V geometry:margin=1in -V colorlinks=true -o paper.pdf paper.md
 papers/hadron-coverage/sector-ordering.png: papers/hadron-coverage/figure.py lattice/staggered-hadrons/results/crossings-10.json
