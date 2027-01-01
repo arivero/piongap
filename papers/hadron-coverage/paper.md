@@ -192,6 +192,8 @@ miss at least three, five, five and seven dimensions, respectively.
 The additional orientation recovers every dimension at those same
 endpoints.
 
+On the [six next meshes](../../lattice/staggered-hadrons/radius-moments.md#six-finer-meshes-require-both-more-states-and-more-columns), the bidirectional one-link projection has a kernel of dimension at least $14,18,22,26,30,32$, respectively, for $N=14,16,\ldots,24$. These are lower counts. At fixed physical length compact resolvent and spectral convergence eventually remove the dimension obstruction, leaving the size of the least overlap open.
+
 At twelve sites the forty raw columns include weak, nearly dependent directions.
 Only 27 independent combinations are needed. Their mixing matrix has
 certified norm below 38. The vacuum residual computed on its full

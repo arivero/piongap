@@ -76,6 +76,8 @@ A lower bound on the secant would help delimit the useful range of (16).
 
 The [quadratic band correction](papers/heavy-meson-band-count/paper.md#9-the-first-correction-lowers-every-energy-in-the-band) predicts a downward shift uniformly in volume at fixed $0<t^2/(mK)<2/3$. Measure the splitting of the nearest-bond mixing term separately from the wall term. The fixed-mass continuum refinement leaves this regime.
 
+At length eight the [new trial bound](lattice/staggered-hadrons/radius-moments.md#six-finer-meshes-require-both-more-states-and-more-columns) gives at least 40 positive levels at fourteen sites and 78 at twenty-four. At fourteen sites prove the opposite count and test the three-bond span. At twenty-four sites the one-link deficit is still at least 32. The dimension argument alone cannot persist under unlimited refinement.
+
 For the bulk comparison, retain the [registered masses, wall controls
 and momentum budget](lattice/staggered-hadrons/light-chain.md#a-registered-test-for-the-bulk-regime).
 A compressed ground-state lower bound and an independent excited-level

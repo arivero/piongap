@@ -2,6 +2,47 @@
 
 On the five open staggered chains with $L=8$, $a=8/N$, $m=2$, $K=a/2$ and $t=1/(2a)$, include meson bilinears with both endpoint orientations, acting on the interacting vacuum and centered after insertion. For the entire neutral excited band below $s=7.4$, the minimum physical radii are $2,4/3,1,12/5,2$ at $N=4,6,8,10,12$. The independently counted band dimensions are $3,8,12,21,27$. Odd bond distances through $2q-1$ provide $2q(N-q)$ columns. The first $q$ allowed by that dimension count suffices on every tested mesh. Thus $12/5$ is the sharp common radius, and the least squared projection exceeds 0.09 at that radius throughout the five-box series. At twelve sites the forward-only sources miss at least seven dimensions at exactly the endpoints where the two orientations certify the whole band. The certificate uses the full Hamiltonian action on a vacuum witness and two moments of the sources. [Verifier](radius_moments.py) · [Recorded bounds](results/radius-moments.json) · [Counts through ten sites](refinement_count.py) · [Twelve-site count](free-comparison.md)
 
+### Six finer meshes require both more states and more columns
+
+The [integer interval calculation](pair-window.js) extends the **lower count** beyond the five meshes. It uses $N^2/4+1$ trial vectors, so it avoids any diagonalization in the full colour-singlet basis. At $N=14$ at least 40 positive neutral levels lie below 7.4. A single bond in both orientations can supply at most 26 directions. At $N=24$ at least 32 directions still escape the 46 columns. Thus the worst squared projection of this band onto the centered bidirectional one-link span is **exactly zero on each of the six new meshes**. This statement concerns the span of the specified operators, with no separate time translations in the span.
+
+| $N$ | Sea scalar $c$ at most | Vacuum loss at most | Negative pivots | Positive levels at least | Missing at least | Radius at least |
+|---:|---:|---:|---:|---:|---:|---:|
+| 14 | 0.49899 | 0.04582 | 41 | 40 | 14 | $12/7$ |
+| 16 | 0.60520 | 0.04847 | 49 | 48 | 18 | $3/2$ |
+| 18 | 0.70874 | 0.05039 | 57 | 56 | 22 | $4/3$ |
+| 20 | 0.80825 | 0.05174 | 65 | 64 | 26 | $6/5$ |
+| 22 | 0.90303 | 0.05266 | 73 | 72 | 30 | $12/11$ |
+| 24 | 0.99279 | 0.05328 | 79 | 78 | 32 | $1$ |
+
+**Energy origin and interacting vacuum.** Subtract only the free sea energy $E_f$. In the massive free orbitals let $P_l$ project onto the sites to the left of the cut $l$. Denote its particle-to-particle and filled-to-filled blocks by $P_l^{++}, P_l^{--}$, its $+-$ block by $C_l$ and set $A_l=P_l\operatorname{diag}(-I_-,I_+)P_l$ in filled-then-empty order. The electric energy is positive, with coefficient $K=4/N$. On the neutral singlet sea its scalar and bounds for the one-pair and two-pair components of its image are
+$$
+ \begin{split}
+ c&=4K\sum_l\|C_l\|_{\rm HS}^2,\qquad
+ Z_1=\sqrt3\, C_F K\sum_l (A_l)_{+-},\\
+ \|Z_2\|^2&\le8K^2\sum_{l,j}|\operatorname{tr}(C_l^\dagger C_j)|^2,
+ \qquad C_F=4/3.
+ \end{split}
+$$
+The charge-square contraction is the [one-pair compression](../../papers/heavy-meson-band-count/paper.md#deriving-the-coefficient) in the exact massive frame. For two pairs, the ordered tensor is the sum of $(C_l\otimes T^a)^{\otimes2}$ with coefficient $K$. Its squared norm has the factor $8/4$ from the colour trace. Antisymmetrization on particles and holes costs at most two in norm. The cut blocks need not be orthogonal, so the double sum is retained.
+
+On the sea complement drop the electric form in the diagonal block only. The free floor is 4 for one pair and 8 for two pairs. The Schur complement at $c-0.06$ is positive since $c<1$ and
+$$
+ \frac{\|Z_1\|_{\rm HS}^2}{4-c}+\frac{\|Z_2\|^2}{8-c}<0.06 .
+$$
+Thus $c-0.06<E_0-E_f\le c$. The free floor on the complement also gives simplicity. No trial estimate of the excited levels was used for the vacuum lower bound.
+
+**Counting.** In the sea and all one-pair singlets subtract the additional scalar $c$. The matrix has zero vacuum diagonal and vacuum column $Z_1$. On a pair matrix $f$ its excited block is
+$$
+ (E_i+E_j) f_{ij}
+ +C_F K\sum_l\big[(A_l)_{++} f-f (A_l)_{--}-2P_l^{++}fP_l^{--}\big]_{ij}.
+$$
+We use real standing waves. For $1\le j\le N/2$ put $\theta_j=j\pi/(N+1)$, $p_j=(N/8)\cos\theta_j$, $E_j=\sqrt{4+p_j^2}$. The wave on each sublattice is $2\sin(x\theta_j)/\sqrt{N+1}$, mixed by the normalized two-component eigenvectors of the matrix with diagonal $(-2,2)$ and off-diagonal $p_j$. Shifting the site origin or reversing the even box merely interchanges sublattices. Each negative pivot at 7.31 gives by min–max a level below $E_f+c+7.31<E_0+7.4$. Subtract one for the unique vacuum.
+
+Run `node pair-window.js` here. All decisions use interval endpoints on the grid $2^{-384}$, directed integer division and integer square roots. The alternating Machin and reduced sine series include the first omitted term. Each symmetric diagonal elimination admits a pivot only when its interval excludes zero. The interval signs determine the negative inertia without conditioning an eigenvector basis. Decimal output rounds bounds up.
+
+At fixed length the continuum Hamiltonian has compact resolvent and the [spectral convergence theorem](../../papers/fixed-box-continuum/paper.md#4-the-limiting-hamiltonian-and-its-spectrum) bounds the number below a fixed finite energy on all sufficiently fine meshes. Use a slightly larger cutoff off the limiting spectrum if necessary. The number of one-link columns therefore eventually exceeds the required dimension. This removes the **counting** obstruction only. The bounds $3a$ in the table tend to zero when continued as lengths, so they give no uniform positive physical radius. A matching upper count and a source-angle certificate at fourteen sites remain open, as does a uniform overlap estimate after the counting obstruction disappears.
+
 ## Why a variational energy gives an angle
 
 Subtract the vacuum energy and restrict to its orthogonal complement. Let $S$ project onto the energies below $s$, and suppose its independently known dimension is $d>0$. Let $b<s$ bound the excitation energies from below. For a matrix of centered columns $Y$, choose a $d$-dimensional trial subspace $M\subset\mathrm{ran}\,Y$ on which the Rayleigh quotients are at most $r<s$. The operator inequality $H-E_0\ge b S+s(I-S)$ gives $\|Sx\|^2\ge (s-r)/(s-b)$ for every unit vector $x\in M$. The projection from $M$ to $S$ and its adjoint have the same least singular value because these spaces have equal finite dimension. Enlarging $M$ to the full trial span gives the same lower bound for $\|P_Yu\|^2$ for every unit $u\in\mathrm{ran}\,S$.
