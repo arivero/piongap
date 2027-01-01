@@ -22,6 +22,8 @@ With electromagnetism external, two diagonal probes and the neutral poles measur
 
 ## Neutral poles at the Dashen boundary
 
+An [independent check of the two-loop logarithms](dashen_single.md#7-a-check-from-the-published-order-six-counterterms) obtains $845/9$ from the published order-six double poles and the iterated tree masses. A separate four-wave calculation gives $44.138259853017$ for the single-log difference. [Exact coefficient calculation](pole-running.rb) · [PDF](dashen_single.pdf)
+
 [A positive double logarithm across the three-flavour Dashen boundary](dashen_family.md) gives a positive-mass test in three-flavour chiral perturbation theory without electromagnetism. In the original squared-mass units, tune the charged poles to $11-4\sqrt3$ and $11+4\sqrt3$ and the light diagonal pole to 4. The leading heavy poles are 20 and 24, below the three-particle threshold of 36. The one-loop calibration changes with this common shift while the projected double-log coefficient remains $845/9$. [PDF](dashen_family.pdf)
 
 [A single logarithm from stable three-flavour masses](dashen_single.md) compares common squared-mass shifts 3 and 4 in the same units. The double logarithm cancels in the difference, leaving the order-six single-log prediction $b_{1,3}-b_{1,4}=44.13826\ldots$. An independent expansion in a second field coordinate checks the result. The individual single-log coefficients and higher-order corrections remain undetermined. [PDF](dashen_single.pdf)

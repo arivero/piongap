@@ -278,6 +278,97 @@ $$
 $$
 Equivalently the ratio $Y_{34}/Y_{46}$ is strictly between $0.65853679126\ldots$ and $0.67966771436\ldots$. The interval alone is a necessary test. The square identity is the full consistency condition for these two contrasts. The coefficients of the two terms in $D$ are quite close across shifts; the small denominator about $0.5295$ amplifies correlated subtraction errors, particularly for a signal of order $\tau^2$. The positivity is an order-by-order statement and does not ensure a statistically positive result. Use the full covariance of the two signed rows, including the repeated shift four. These six pole settings complement the six-setting three-scale design. There is no assumption of independence between tests on overlapping data.
 
-## 7. Scope of the deduction
+## 7. A check from the published order-six counterterms
 
-The result assumes the usual three-flavour local effective action and mass-independent renormalization at fixed physical input ratios. Two-loop finite functions, including products of one-loop logarithms, cannot be discarded in a calculation of the individual pole values. Here the RG equation constrains their **shift difference in the common single-log coefficient** using the differentiated one-loop finite terms. The derivation does not establish a uniform error at finite mass, nor any new physical measurement. An independent check against the full renormalized pole formulas and control of the finite-scale errors remain valuable.
+**Added 1 January 2027.** The [independent calculation](pole-running.rb) gives $845/9$ at both shifts from tree Hessians and the published double-pole residues alone. It also recovers the single-log difference by running the renormalized pole equation to a mass-dependent scale. It does not import the weight tables, vertex formulas or projection derivatives in Sections 1–3.
+
+We use the neutral determinant of [Amorós, Bijnens and Talavera (ABT), Eqs. (6)–(10)](https://arxiv.org/pdf/hep-ph/0101127#page=4). The expanded unequal-mass expressions are explicitly omitted on [page 2](https://arxiv.org/pdf/hep-ph/0101127#page=2). The check is therefore an evaluation of the **scale-dependent part** of the pole formula. We do not claim a comparison with an unpublished implementation, the finite sunsets or the complete numerical pole values.
+
+### The running tree functional
+
+In ABT's $p-D+\Pi$ convention, with $p$ a squared momentum and $d_i$ a leading squared mass, the order-six pole displacement is
+$$
+ -\Pi^{(6)}_{ii}(d_i)
+ +\Pi^{(4)}_{ii}(d_i)\partial_p\Pi^{(4)}_{ii}(d_i)
+ +\frac{\Pi^{(4)}_{ij}(d_i)^2}{d_i-d_j}.
+$$
+This follows by expanding the two by two determinant. It fixes the order of the first self-energy in the last line of ABT (10) even where its printed superscript reads four. Below we reverse the overall inverse-propagator sign. Both pole iteration and the off-diagonal term are kept.
+
+Use the Minkowski operator convention of Bijnens, Colangelo and Ecker (BCE). Write $c_i$ for their dimensionless order-six couplings divided by $\kappa^2$, with the overall $1/F_0^2$ outside. Put $s=\tfrac12\log(H/\mu_0^2)$ and evaluate at $\mu=\sqrt H$. The [BCE running equations (4.5)–(4.9)](https://arxiv.org/pdf/hep-ph/9907333#page=20) integrate to
+$$
+ g(s)=g-\Gamma s,\qquad
+ c_i(s)=c_i+D_i(g)s-\Gamma_i^{(2)}s^2,\qquad
+ D_i(g)=\left.\frac{dc_i}{d\log\mu}\right|_{\mu_0}.
+$$
+Indeed $dD_i/d\log\mu=-2\Gamma_i^{(2)}$. At this scale all leading mass ratios and on-shell momentum ratios are fixed. In the dimensionless order-six coefficient the only terms able to generate a scale log are
+$$
+ P_6(c(s))+P_{44}(g(s),g(s))+B_\Delta(g(s)).
+$$
+The first functional is linear and local, the second is the symmetric tree iteration including retuning, and the third is linear in an order-four direction and includes a single loop. Contributions containing only leading vertices can have nontrivial functions of the ratios but are constant along each ray at this scale. This follows by rescaling both loop momenta by $\sqrt H$ in the subtracted integrals. Changing an argument of a genuine order-six function by the order-four displacement would first contribute at order eight. Hence
+$$
+ 4d=P_{44}(\Gamma,\Gamma)-P_6(\Gamma^{(2)}),\qquad
+ 2c_\Delta^{\log}=P_6(D(g))-2P_{44}(g,\Gamma)-B_\Delta(\Gamma).
+$$
+Here $c_\Delta^{\log}$ multiplies $\log(H/\mu_0^2)$. Converting to the common $\log x$ adds the same term at both shifts. The tree functionals are identical on the two rays, as checked below. The difference thus probes only $B_3(\Gamma)-B_4(\Gamma)$.
+
+### Independent retuning and local coefficients
+
+Take $H=F_0=1$, $x_q$ as before, and keep the three inputs fixed. For one real field direction $A$ put $n_A=\operatorname{tr}A^2/2$, $m_A=\operatorname{tr}(x_q A^2)$. Use the pencil
+$$
+ \begin{split}
+ Q_2&=m_A-pn_A,\\
+ Q_4(g)&=32g_6 Tm_A+32g_7(\operatorname{tr}x_qA)^2
+ +16g_8\operatorname{tr}(x_qAx_qA+x_q^2 A^2)\\
+ &\quad-p(16g_4 Tn_A+8g_5m_A).
+ \end{split}
+$$
+Solve the five pole equations for the three quark entries and the two free squared poles $Z,N$. Let $J$ be the five by five Jacobian of $Q_2$ in these variables on the leading modes. Along the local deformation $Q_2+tQ_4$ the linear solution is $v_1=-J^{-1}Q_4$. On a neutral mode $i$ let $W_i=Q_2[v_1]+Q_4$ at its unperturbed squared momentum, with the bracket denoting the linear displacement. Add $t a_i A_j$ to its generator, where $a_i=-W_i(A_i,A_j)/Q_2(A_j,p_i)$ by polarization. At the second step the inhomogeneous row is $\partial_{v_1}Q_4(A_i)+a_i W_i(A_i,A_j)$, with the last term only on the neutral block. The same inverse $-J^{-1}$ gives $v_2$. Project both vectors by $v_N-11v_Z/4$. For $g=\Gamma$ the first output pair is $(96,264)$ at both shifts. The second pairs are $(12320,7096/3)$ and $(12416,7888/3)$, giving $P_{44}(\Gamma,\Gamma)=-94544/3$ twice. Testing the five unit directions $g_4,\ldots,g_8$ and their ten pairwise sums verifies equality of this quadratic form for arbitrary couplings. The other three have no tree Hessian.
+
+For the order-six part use [BCE, operator Table 2](https://arxiv.org/pdf/hep-ph/9902437v2#page=19) and [renormalization Table 1](https://arxiv.org/pdf/hep-ph/9907333#page=28). In $U=\exp(i\phi A)$ use
+$$
+ \chi_+=4x_q-\phi^2(\{x_q,A^2\}/2+Ax_q A)+O(\phi^4),
+ \quad\chi_-=-2i\phi\{x_q,A\}+O(\phi^3).
+$$
+At the leading pole replace $pA$ by $mA$ as defined in Section 1. The derivative spurions in BCE (2.6) contain $D_\mu\chi$, which vanishes here. The determinant contact has no meson fields. For each surviving monomial insert minus twice its quadratic Lagrangian coefficient in the same retuning solve. The result is the following complete projected response.
+
+| SU(3) index | $\Gamma_i^{(2)}$ | $P_6(e_i)$ at both shifts |
+|---:|---:|---:|
+| 12 | $19/64$ | $-30976$ |
+| 13 | $67/192$ | $0$ |
+| 14 | $-29/288$ | $-30976$ |
+| 15 | $5/72$ | $0$ |
+| 16 | $73/576$ | $0$ |
+| 17 | $25/576$ | $-123904$ |
+| 18 | $-31/576$ | $-185856$ |
+| 19 | $11/1944$ | $278784$ |
+| 20 | $13/1296$ | $0$ |
+| 21 | $59/3888$ | $0$ |
+| 31 | $1025/2592$ | $278784$ |
+| 32 | $569/2592$ | $0$ |
+| 33 | $-31/81$ | $371712$ |
+
+Thus $P_6(\Gamma^{(2)})=-287012/9$ and
+$$
+ d=\frac14\left(-\frac{94544}{3}+\frac{287012}{9}\right)=\frac{845}{9}.
+$$
+This check of the double logarithm needs no order-four quartic vertex. It also tests the cancellation of the order-six tree response in the shift difference without assigning values to any $C_i^r$.
+
+### Single logarithm from labelled external waves
+
+To evaluate $B_\Delta(\Gamma)$, generate the vertices from the Lagrangian on four distinct plane waves with generators $A,A,B,B$ and momenta $k,-k,l,-l$. For each subset $S$ of labels, the coefficient in $U$ is $i^{|S|}U_S$, with $U_\varnothing=I$ and
+$$
+ U_S=|S|^{-1}\sum_{a\in S} A_a U_{S\setminus\{a\}}.
+$$
+For the adjoint reverse the sign of $i$. A derivative on a subset carries $i$ times its total momentum. Multiply by disjoint-subset convolution. Use $k^2=p$, $l^2=q$, $\langle k\cdot l\rangle=0$ and $\langle(k\cdot l)^2\rangle=pq/4$. The evanescent difference from $1/D_{\rm spacetime}$ is a local cubic here and cancels in the shifted comparison. The four-labelled coefficient $L$ gives $-q L/(2K_B)$ in the inverse pole times $\log q$, where $K_B$ is the internal kinetic norm. The half is the tadpole symmetry factor. For the imaginary charged direction the code uses a real antisymmetric matrix, reversing both the numerator and its kinetic norm.
+
+Differentiate the five-equation solve at $t=0$ with moving generators, masses, $K_B$ and Jacobian. Explicitly, with right side $b$ and solution $v=J^{-1}b$, the derivative is $J^{-1}(\dot b-\dot J v)$. The displaced leading vertex has degree at most five in a linear displacement, so symmetric interpolation at $\pm1,\pm2,\pm3$ is exact. Only the order-four vertex at zero displacement is needed. The derivative of the logarithm arguments contributes $-1056$ at both shifts. The five derivatives of the log weights sum to $-3380/9=-4d$ separately on each ray. Including their distinct mass-ratio logarithms gives
+$$
+ -\tfrac12[B_3(\Gamma)-B_4(\Gamma)]
+   =44.138259853017002468378361740132\ldots .
+$$
+
+Run `ruby pole-running.rb` from this directory. The script uses Ruby's Matrix and BigDecimal libraries. The algebra through the log weights is exact in $\mathbb Q(\sqrt3)$. The last decimal is a numerical evaluation of logarithms, without an interval claim. The two coefficients agree with the previously obtained values. This leaves the finite terms and the accuracy of the expansion at a proposed measuring scale open.
+
+## 8. Scope of the deduction
+
+The result assumes the usual three-flavour local effective action and mass-independent renormalization at fixed physical input ratios. Two-loop finite functions, including products of one-loop logarithms, cannot be discarded in a calculation of the individual pole values. Here the RG equation constrains their **shift difference in the common single-log coefficient** using the differentiated one-loop finite terms. The derivation does not establish a uniform error at finite mass, nor any new physical measurement. A comparison of the full numerical poles, including the scale-independent pieces, would go beyond the logarithm check in Section 7.
