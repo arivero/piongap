@@ -139,6 +139,7 @@ function verify(N, expected) {
   const z2=mul(mul(I(8),sq(K)),sum(N-1,l=>sum(N-1,k=>
     sq(sum(m,i=>sum(m,j=>mul(cuts[k][i][j],cuts[l][i][j])))))));
   assert.ok(c[1]<I(1)[0]);
+  if (N===14) upper14(orbit,c);
   const loss=plus(mul(z1,inv(sub(I(4),c))),mul(z2,inv(sub(I(8),c))));
   assert.ok(loss[1]<I(6,100)[0]);
   const levels=inertia(h,I(731,100));
@@ -148,4 +149,46 @@ function verify(N, expected) {
   console.log(N,'c <=',up(c),'loss <=',up(loss),'negative pivots',levels,
               'excitations >=',levels-1,'one-link deficit >=',levels-1-2*(N-1));
 }
+// An upper count using one colour-singlet direction on the free-pair block.
+function upper14(orbit,c) {
+  const N=14,m=7, states=1<<N;
+  assert.ok(c[1]<I(1,2)[0]); // interacting threshold < 7.9 above the free sea
+  const det=[I(1)], dist=[], moved=Array(N).fill(zero), sea=Array(N).fill(zero);
+  const abs=([a,b])=>[0n,-a>b?-a:b];
+  for(let mask=1;mask<states;mask++) {
+    let count=0, bad=0;
+    for(let i=0;i<N;i++) {
+      count+=(mask>>i)&1;
+      if(i<N-1 && count!==1+(i>>1)) bad++;
+    }
+    if(count>m) continue;
+    let val=zero,r=0;
+    for(let i=0;i<N;i++)if(mask&(1<<i)) {
+      const term=mul(orbit[i][count-1],det[mask^(1<<i)]);
+      val=(r++ + count-1)%2?sub(val,term):plus(val,term);
+    }
+    det[mask]=val;
+    if(count===m) {
+      dist.push(mask);
+      sea[bad]=plus(sea[bad],sq(val));
+      if((mask&1) && !(mask>>(N-1))) moved[bad]=plus(moved[bad],sq(val));
+    }
+  }
+  assert.equal(dist.length,3432);
+  const total=sea.reduce(plus), norm=moved.reduce(plus);
+  assert.ok(total[0]<=S && S<=total[1]);
+  const overlap=dist.reduce((s,j)=> ((j&1) && !(j>>(N-1)))?
+    plus(s,abs(mul(det[j],det[j^1^(1<<(N-1))]))):s,zero);
+  const direct=sum(N,i=>sum(N,j=>sum(N,k=>{
+    const floor=plus(I(1,10),I(8*Math.max(0,13-i-j-k),21));
+    return mul(mul(mul(sea[i],sea[j]),moved[k]),inv(floor));
+  })));
+  const upper=plus(direct,mul(I(20),sq(overlap)));
+  const lower=mul(I(1,4),sub(norm,sq(overlap)));
+  assert.ok(upper[1]<lower[0]);
+  const show=z=>Number(z)/Number(S);
+  console.log('N=14: moved norm squared >=',show(norm[0]),'absolute overlap <=',show(overlap[1]),
+    'direct <=',show(direct[1]),'inverse <=',show(upper[1]),'vs >=',show(lower[0]));
+}
+
 for(const [n,b] of [[14,40],[16,48],[18,56],[20,64],[22,72],[24,78]])verify(n,b);

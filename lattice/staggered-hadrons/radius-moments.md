@@ -41,7 +41,32 @@ We use real standing waves. For $1\le j\le N/2$ put $\theta_j=j\pi/(N+1)$, $p_j=
 
 Run `node pair-window.js` here. All decisions use interval endpoints on the grid $2^{-384}$, directed integer division and integer square roots. The alternating Machin and reduced sine series include the first omitted term. Each symmetric diagonal elimination admits a pivot only when its interval excludes zero. The interval signs determine the negative inertia without conditioning an eigenvector basis. Decimal output rounds bounds up.
 
-At fixed length the continuum Hamiltonian has compact resolvent and the [spectral convergence theorem](../../papers/fixed-box-continuum/paper.md#4-the-limiting-hamiltonian-and-its-spectrum) bounds the number below a fixed finite energy on all sufficiently fine meshes. Use a slightly larger cutoff off the limiting spectrum if necessary. The number of one-link columns therefore eventually exceeds the required dimension. This removes the **counting** obstruction only. The bounds $3a$ in the table tend to zero when continued as lengths, so they give no uniform positive physical radius. A matching upper count and a source-angle certificate at fourteen sites remain open, as does a uniform overlap estimate after the counting obstruction disappears.
+At fixed length the continuum Hamiltonian has compact resolvent and the [spectral convergence theorem](../../papers/fixed-box-continuum/paper.md#4-the-limiting-hamiltonian-and-its-spectrum) bounds the number below a fixed finite energy on all sufficiently fine meshes. Use a slightly larger cutoff off the limiting spectrum if necessary. The number of one-link columns therefore eventually exceeds the required dimension. This removes the **counting** obstruction only. The bounds $3a$ in the table tend to zero when continued as lengths, so they give no uniform positive physical radius. The next estimate bounds the fourteen-site count by 48. A matching upper count of 40 and a source-angle certificate remain open, as does a uniform overlap estimate after the counting obstruction disappears.
+
+### An upper count from triality at fourteen sites
+
+At $N=14$ there are **40 through 48** positive neutral levels below $7.4$. Thus the two orientations on bonds of lengths one and three provide enough columns by dimension. The angle of their span still needs a witness. This upper count uses only one-colour Slater minors and a positive test on one vector.
+
+Work relative to $E_f$. Let $F$ embed the sea and all 49 free singlet pairs, $L_f$ be the free energy on this space and $D_f=8I-L_f>0$. On its complement the free energy is at least eight. Since $E_0-E_f\le c<1/2$, the desired band lies below $7.9$. With $V$ the electric term the [two Schur complements](free-comparison.md#reduction-to-37-free-states) give the upper count by the negative index of
+$$
+ D_f^{-1}-F^*(0.1+V)^{-1}F.
+$$
+One strictly positive direction in this matrix leaves at most 49 levels including the unique ground state.
+
+Let $d(S)$ be the real sea Slater minor for a seven-site subset $S$ of one colour, with $\sum d(S)^2=1$. A move is allowed if site 1 is filled and 14 empty. Denote by $S'$ the set after that move. Act on the free sea with $\sum_a c_{14,a}^\dagger c_{1,a}/\sqrt3$ to obtain $\phi$ in the image of $F$. Put
+$$
+ z=\sum_{\rm allowed}d(S)^2,\qquad
+ b=\sum_{\rm allowed}|d(S)d(S')|.
+$$
+The three colours give norm squared $z+2|\langle c_{14,1}^\dagger c_{1,1}\rangle|^2$ and vacuum weight $3|\langle c_{14,1}^\dagger c_{1,1}\rangle|^2$. The pair part of $D_f^{-1}$ is at least $1/4$. Thus its quadratic form on $F^*\phi$ is at least $(z-b^2)/4$.
+
+Call a cut bad for $S$ if its prefix occupancy differs from that of the alternating one-colour sea. Let $p_j$ sum $d(S)^2$ over sets with $j$ bad cuts, and $q_j$ the sum restricted to allowed sets **before** moving. For three such sets with $i,j,k$ bad cuts, every common good cut after moving one colour has total triality $-1$ modulo three. On this occupation sector each such cut costs at least $C_F K=8/21$. The electric term commutes with site occupations. Consequently its shifted inverse is bounded above by a diagonal function of the number of cuts with nonzero triality. The three diagonal colour contributions are bounded together by
+$$
+ B=\sum_{i,j,k}\frac{p_i p_j q_k}{0.1+(8/21)\max(0,13-i-j-k)} .
+$$
+For each cross term of this diagonal majorant use the absolute overlap on the two changed colours and the global bound $10$ on the inverse. The six terms, including the factor $1/3$, cost at most $20 b^2$.
+
+The verifier uses the same enclosed orbitals and expands each minor in its last column, reusing minors of the preceding columns. Summing all 3,432 subsets gives $z>0.92566$, $b<3.77\times10^{-7}$, $B+20b^2<0.20468$ and $(z-b^2)/4>0.23141$. These strict inequalities give the required positive direction. The end-to-end hop is only an upper-count witness. It is not among the proposed short interpolators.
 
 ## Why a variational energy gives an angle
 
