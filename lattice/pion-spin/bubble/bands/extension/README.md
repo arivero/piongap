@@ -146,6 +146,23 @@ The [analysis](ANALYSIS.md) requires effective weight fractions of 0.50 at the c
 
 On $40^4$ the time split for C is about two split errors. Its 512-interval uncertainty is .03855 compared with .03338 at 256 intervals. The time split in $B-B_{\rm split}$ is $-0.06419\pm0.02940$ there. In the [reused $32^4$ sample](data/z4x8/splits.tsv) it is $+0.04179\pm0.01972$. The adjacent halves can remain correlated. The splits and the [$40^4$](data/z4x10/autocorrelation.tsv) and [$36^4$](data/z6x6/autocorrelation.tsv) autocorrelation estimates cannot certify equilibration. The reported errors describe sampling precision under the stated blocking procedure. Resolving the missing refinement step would require a separately registered calibration with adequate overlap.
 
+### A ratio-free check of the finer reading
+
+The question about the $40^4$ value of $J$ arose after the measurement. The following comparison is exploratory. The [calculation](plateau.js) uses the rounded $\xi=4$ contact result from the [first study](../../README.md), the three [refinement fits](../../refinement/results.json) with their original 128-interval errors and three [band fits](../data/) with 256-interval errors. Reprocessed copies of the latter two finer samples in this folder are not additional observations. Treating the seven runs as independent and the estimated variances as fixed gives $j_0=3.68805\pm0.01542$, $\chi^2=5.159$ for six degrees of freedom. Adding the first $\xi=10$ sample gives $\chi^2=16.298$ for seven.
+
+Define $U=JD-j_0D$ so the new observation enters without a division by its fluctuating deficit. The [paired fit](data/z4x10/covariance.tsv) gives correlations $-0.99903$ for $(D,J)$ and $+0.33046$ for $(D,JD)$. For the independent reference, the variance is $s_{JD}^2+j_0^2s_D^2-2j_0\operatorname{Cov}(JD,D)+s_{j_0}^2(D^2+s_D^2)$. The table gives signed deviations in estimated errors. The last two columns test the same data.
+
+| Reference | Reference $J$ | Ratio difference | $U$ |
+|---|---:|---:|---:|
+| Seven earlier runs | 3.68805 | −3.34 | −3.08 |
+| Omit the rounded input | 3.68910 | −3.35 | −3.09 |
+| Two $\xi=8$ estimates only | 3.63004 | −2.32 | −2.21 |
+| Band samples only | 3.67373 | −3.11 | −2.89 |
+
+For the first row $U=-0.16384\pm0.05313$. The reference choice therefore matters at a three-error threshold. The [start and time splits](data/z4x10/splits.tsv) in $J$ are $+0.57$ and $-1.11$ split errors. Neither supplies another independent finer sample.
+
+The [prospective replication](replication/plan.md) fixes the contrast and seeds. Four times the original statistics would project the 256-block $D$ error to 0.00719 and the 512-block error to 0.00745, both above the goal of 0.007. Five times gives 0.00643 and 0.00666 under inverse-square-root scaling. Using the slowest archived burn and save times separately projects about 5.4 hours with four concurrent workers, before contingency or fitting. No new measurement enters this comparison. Run `node plateau.js` in this directory.
+
 ### Reproduction
 
 The [analysis source](analyze-extra.cpp) and [launcher](analyze-extra.sh) use the [baseline raw archives](../data/) and the separate [$40^4$](data/z4x10.tar.xz) and [$36^4$](data/z6x6.tar.xz) production archives. Verify the [$40^4$](data/z4x10.sha256) and [$36^4$](data/z6x6.sha256) checksums and use the [extraction instructions](ANALYSIS.md#per-geometry-archives-and-replay). The [geometry comparisons](contrasts.tsv) retain missing endpoint labels. After unpacking, the following commands regenerate the table in a new scratch directory.
