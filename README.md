@@ -367,3 +367,13 @@ The [open staggered colour chain](lattice/staggered-hadrons/README.md) counts th
 - [Static strings with dynamical staggered quarks](https://github.com/arivero/qcdstring/blob/8604a8c/outputs/2025-where-the-flux-lives/staggered-string-mixing.md) give a controlled comparison of Hamiltonians. In one finite box the static-source avoided-crossing gap is about a millionth of the electric unit while the source-free neutral gap exceeds five such units.
 - [Fourth-colour exchange on a chiral interval](https://github.com/arivero/conneskk/blob/bcd8cce/results/111_fourth_colour_current_on_the_chiral_interval.md) computes the relative electron and neutrino transfer strengths in a geometric model. Lifting its photon requires an additional scalar boundary mode and an expectation value; the original electroweak roots retain electromagnetism.
 - [Conditional variance on four-dimensional Wilson rows](https://github.com/arivero/navstokgap/blob/64bd47d/notes/dobrushin-uniqueness-wilson.md#all-spatial-momenta-reduce-to-one-homogeneous-susceptibility) gives a positive loss for each fixed-support spatial plaquette sum in pure gauge theory. Extending the matched upper bound to all spatial plaquette coefficients reduces to one homogeneous susceptibility. The dynamical fermion determinant changes these conditional laws. For pure-gauge operators on one sharp time slice, increasing the trial list while keeping every word's diameter and link representations fixed in lattice units still leaves a polynomial lower bound on its equal-time variance. On histories satisfying the source-matching estimates, the normalized span loses bounded thermal energy-difference weight at fixed physical separation. Trial words with growing microscopic support or nonzero time extent require their own calculation. [Fixed microscopic words and the scope of the estimate](https://github.com/arivero/navstokgap/blob/223bc9f/notes/dobrushin-uniqueness-wilson.md#fixed-microscopic-wilson-words-on-a-slice)
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
