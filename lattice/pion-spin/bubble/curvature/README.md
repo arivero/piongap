@@ -15,7 +15,7 @@ The [production excerpt](results/completion.txt) records successful completion a
 | $(4,4)$ | 16 | 32,768 | 131,072 | [Regenerated reference](replay/z4x4/summary.tsv) |
 | $(4,8)$ | 32 | 12,288 | 49,152 | Primary fit excerpt |
 | $(8,4)$ | 32 | 8,192 | 32,768 | Volume control awaits fit |
-| $(4,6)$ | 24 | 16,384 | 65,536 | Intermediate resolution awaits fit |
+| $(4,6)$ | 24 | 16,384 | 65,536 | [Regenerated intermediate fit](replay/z4x6/summary.tsv) |
 
 For one transverse component let $A(k)=\widehat G_T(k)/\chi$ and $a(k)=(1/A(k)-1)/s(k)$ in terms of the nearest-neighbour eigenvalue $s(k)$ in mass units. At $z=4$, the second axis and first body diagonal have the same continuum momentum norm. The two lattice eigenvalues differ. The plan compares the diagonal slope with the interval allowed by the neighbouring axial slopes for a common positive Stieltjes mixture.
 
@@ -61,6 +61,31 @@ If the original streams reappear, verify their manifests, refit every completed 
 On 1 January 2027 the [replay schedule](replay-2027-01-01.md) was [committed before regeneration](https://github.com/arivero/piongap/commit/375e0d63325bf565a02b523d582a156b4e262784). The [driver](regenerate.cpp) calls the frozen production kernel at the archived actions. It uses no pilot events or retuning of the sampling action. The reanalysis uses the original nonlinear fit including all deletions. The files are regenerated samples of the same streams, with new timing records. They add zero independent draws. Matching summaries cannot certify the absent December bytes.
 
 **Reference $(4,4)$.** The four chains reproduced all 25 surviving reference values, every reported block error and bias, and the available start, gate and metadata rows within the registered tolerance. All 36 [gates](replay/z4x4/gates.tsv) pass. No [time or start split](replay/z4x4/splits.tsv) reaches two errors, the largest being 1.91 for the first longitudinal split by start. The largest [autocorrelation estimate](replay/z4x4/autocorrelation.tsv) is 4.74 intervals. The [paired correlation](replay/z4x4/covariance.tsv) of the two growth margins is 0.656. [Production archive](replay/z4x4.tar.xz) · [Checksums](replay/z4x4.sha256) · [Individual chain fits](replay/z4x4/subsets.tsv) · [Replicas](replay/z4x4/replicas.tsv)
+
+### The intermediate resolution at fixed volume
+
+All four $(4,6)$ chains finished at the full scheduled lengths in the first recovery window. The [reserve window](replay-continuation-2027-01-01.md) was unused. These are the first reported fits for this geometry, from regenerated rows. The comparison is descriptive by design. Its changes share the $(4,4)$ reference with the primary contrast and cannot be treated as independent of it.
+
+| Reading | $(4,6)$ | Change from $(4,4)$ |
+|---|---:|---:|
+| $C_\pi$ | $0.00490\pm0.00326$ | $+0.00283\pm0.00378$ |
+| $e_\pi$ | $0.000419\pm0.000280$ | $+0.000238\pm0.000326$ |
+| Diagonal loss | $0.00432\pm0.00303$ | $+0.00305\pm0.00350$ |
+| Diagonal minus axis | $0.00059\pm0.00192$ | $-0.00022\pm0.00226$ |
+| Diagonal minus upper chord | $0.00056\pm0.00190$ | $-0.00025\pm0.00223$ |
+| Lower chord minus diagonal | $-0.00070\pm0.00195$ | $+0.00022\pm0.00232$ |
+| $H_A$ | $1.08534\pm0.03433$ | $+0.17966\pm0.04040$ |
+| $H_B$ | $1.27391\pm0.03949$ | $-0.04705\pm0.04698$ |
+| $D$ | $0.59646\pm0.00509$ | $-0.03822\pm0.00578$ |
+| $g_4$ | $7.15751\pm0.06108$ | $-0.45869\pm0.06935$ |
+
+In the [full contrast](replay/z4x6-minus-z4x4.tsv) the coupling decreases and $H_A$ increases by more than three errors. The changes in $H_B$ and the axial loss are unresolved. Using 512-interval blocks leaves these classifications unchanged. The correlation of the margins is [0.679](replay/z4x6/covariance.tsv).
+
+**Sensitivity to starting conditions.** Haar minus aligned starts gives $+0.00817\pm0.00382$ for the diagonal minus axis, $+0.00802\pm0.00378$ for the upper residual and $-0.00822\pm0.00389$ for the lower residual. Each exceeds the two-error warning threshold. These contrasts are closely related. The pooled fit cannot certify equilibration of the directional signal. The [time split](replay/z4x6/splits.tsv) also flags the constrained $Y$ and solver residual in units of their very small resampling errors. Both half fits miss $Y=64$ by less than $3\times10^{-10}$. No other endpoint reaches two split errors.
+
+The pooled Kish fraction is 0.9901 and the largest normalized weight is $2.28\times10^{-5}$. All 36 [gates](replay/z4x6/gates.tsv) pass. The longest [autocorrelation estimate](replay/z4x6/autocorrelation.tsv) is 8.10 intervals. Re-extraction and a separate refit of the [production archive](replay/z4x6.tar.xz) reproduce all eight analysis tables. [Checksums](replay/z4x6.sha256) · [Fits by chain](replay/z4x6/subsets.tsv) · [Replicas](replay/z4x6/replicas.tsv)
+
+**Outstanding recovery.** The two published regenerations account for 196,608 of the original 278,528 saves. The $(8,4)$ replay was checkpointed for time with 5,199, 4,773, 4,692 and 5,169 of 8,192 planned saves on its four chains. No partial stream enters an estimate. The $(4,8)$ raw replay has not begun. No original timing pilots were reconstructed.
 
 ### Refit a replay package
 
