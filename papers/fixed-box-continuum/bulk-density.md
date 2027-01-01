@@ -1,7 +1,7 @@
 ---
 title: "A positive energy band for a local quark density at any mass"
 subtitle: "Uniform ground-state kinetic control in the open one-flavour SU(3) chain"
-date: 12 December 2026
+date: "12 December 2026 · Static strength added 1 January 2027"
 ---
 
 ## Results
@@ -86,6 +86,8 @@ The earlier fixed-box estimate allowed the required physical momentum
 to grow with $L$. Here the new step is to bound a whole range of
 lowering modes and to compare the ground state to a trial sea which
 changes only a finite physical range of momenta.
+
+Section 10 gives a positive-time current integral for the inelastic strength and a consequence of the exact first moment. In a common translation-averaged bulk limit every nonzero compact smooth density sees the same positive energy support. A specific divergence of this strength for widening profiles would therefore imply low-energy weight for one fixed profile.
 
 ## 1. Currents in a common excitation space
 
@@ -836,3 +838,77 @@ The small parameter for (2) is the inverse physical
 momentum relative to $m,g$. Resolution of a low meson or control
 of a joint continuum and thermodynamic limit would require further
 estimates.
+
+## 10. Static inelastic strength and a single fixed probe
+
+We use the exact first moment to answer two questions raised in [PionGap 16](https://github.com/arivero/piongap/issues/16). How can one remove an entire interacting ground space from a one-time measurement? If widening profiles reveal arbitrarily small positive energies, can one fixed profile also see them? For the second question we specify a translation-averaged bulk limit and an order of limits. A low-energy signal occurring only at a moving wall need not survive it.
+
+### The fixed-box identity and its independent proof
+
+Let $P_g$ project onto the whole ground space, choose any unit ground vector $\Omega$, and put $H'=H-e$. For a real spatial test $f$, let $\mu_{L,f}$ be the positive-energy spectral measure of $R(f)\Omega$ and put
+$$
+ W_{L,f}=\|(1-P_g)R(f)\Omega\|^2,\qquad
+ A_f=\frac3{2\pi}\int |f'|^2 .
+$$
+The exact first moment is $A_f$ by the [one-time sum rule](single-slice-density.md#3-a-sum-rule-independent-of-the-state). The independent issue proof uses the sine index $j/(N+1)$ for the mesh cosine. For each fixed harmonic $k$ it gives shifts by $\pm k$ with reflections within the same side of the sea for $N>2k$. In the massless basis the hopping is diagonal, so the pair block of its commutator with the cosine has rank $O(k)$ per colour. The bond row sum is bounded at fixed $k,L$. Replacing the projectors by the massive ones adds at most twice that bound times the Hilbert–Schmidt projector difference. These facts give the stated uniform second moment on a converging ground cluster. The small norm difference between the two spatial samplings controls the *density* on a free-form ball. It need not control a commutator multiplied by the inverse spacing. The sine-index argument estimates the latter directly. The second moment makes the first-moment tail above $M$ at most $M_2/M$, justifying passage to the limit at fixed $L$. This verifies the two delicate steps of the alternative proof, with the same coefficient for all ground vectors.
+
+Use the current vector $j_f=[H,R(f)]\Omega$ of [equations (3)–(4)](single-slice-density.md) and $C_j(t)=\langle j_f,e^{-tH'}j_f\rangle$. On a mesh $j_f$ is a linear combination of opposite orientations on single bonds. Then
+$$
+ \begin{split}
+ I_{L,f}(T)&=\int_0^T t C_j(t)\,dt
+   =\int_{\omega>0}[1-(1+T\omega)e^{-T\omega}]d\mu_{L,f}(\omega),\\
+ I_{L,f}(T)&\uparrow W_{L,f}.
+ \end{split}                                                     \tag{21}
+$$
+This follows by integrating the measure $\omega^2d\mu_{L,f}$. It removes every zero-energy matrix element, even when centering by a single expectation would leave a degenerate partner. If the neutral gap is at least $b>0$, the unmeasured part is at most $(1+bT)e^{-bT} A_f/b$. For example, the [unit-coupling bound](unit-coupling-box-sweep.md) allows $b=0.907$ at $L=8,m=2$. There is no such certified number from that table at $m=1/4$.
+
+### Two mass choices as the walls recede
+
+Normalize a nonnegative smooth window $w$ supported in $(0,1)$ by $\int w=1$. At each $L$ average over $y$ with weight $w(y/L)/L$, denoting this by a bar. Write $f_y(x)=f(x-y)$ and first keep $f(x)=\chi(Qx)$ fixed with $Q>0$. For large $L$ the profile lies inside the interval throughout the window. Put $a_\chi=3\|\chi'\|_2^2/(2\pi)$ so $A_f=Q a_\chi$. With $C=\|w\|_\infty C_\chi$ from (17), define
+$$
+ B_2=C(1+9/Q^2),\qquad B_{1/4}=C\left(1+\frac{25}{16Q^2}\right).
+$$
+At $g=1$, for **each** of $m=2,1/4$ we obtain
+$$
+ \frac{a_\chi^2}{B_m}\le\overline W_{L,f}\le B_m,\qquad
+ 0\le \overline W_{L,f}-\overline I_{L,f}(T)
+ \le B_m .
+ \tag{22}
+$$
+Indeed $A_f^2\le\overline W_{L,f}\,\overline M_2$ by Cauchy–Schwarz after removing the full ground space, and $\overline M_2\le Q^2 B_m$. The upper bound follows from (17). These are length-uniform for each fixed profile scale. They allow more than one limit as the volume grows. The lower bound weakens for widening probes.
+
+There is also a one-link consequence. At a centre with $M_0\le v,M_2\le s$ as in (18), set $I=[A_f/(4v),4s/A_f]$. At least $A_f/2$ of the first moment lies in $I$. Thus
+$$
+ \frac{\|\mathbf1_I(H')j_f\|^2}{\|j_f\|^2}
+       \ge\frac{A_f^2}{4vs}.
+$$
+Use Cauchy–Schwarz on $I$ and divide by $M_2$. With open endpoints slightly enlarged and a strict decrease of the bound, the [commutator convergence](single-slice-density.md#passing-the-commutator-to-the-continuum) transfers this to sufficiently fine meshes at fixed $L$ by the compactness argument of Section 9. This certifies a visible direction, without specifying the interval $[0,7.4)$ or proving a worst overlap for the full band.
+
+### Every compact density sees the same positive energy support in a bulk limit
+
+Take increasing $L$ *after* the continuum limit in each box. The next assertion concerns the positively weighted energy law in this average. We do not assume boosts, an infinite-volume vacuum construction, or a gap. There is a common subsequence and a measurable family of probability measures $\rho_p$ on $(0,\infty)$ such that for every compact smooth real $f$, with $\widehat f(p)=\int e^{-ipx} f(x)\,dx$,
+$$
+ \lim_L \int h(\omega)\,\omega\, d\overline\mu_{L,f}(\omega)
+ =\frac3{2\pi}\int
+       p^2|\widehat f(p)|^2
+       \left[\int h(\omega)d\rho_p(\omega)\right]\frac{dp}{2\pi}
+ \tag{23}
+$$
+for continuous $h$ vanishing at zero and infinity, and also for $h=1$. The subsequence, and possibly the measures, may depend on the ground vectors, mass and averaging window.
+
+To prove this, polarize the real quadratic forms on the left and complexify the resulting real symmetric forms. For $0\le h\le1$ they lie between zero and $3\|f'\|_2^2/(2\pi)$. The upper form is attained by $h=1$. Each finite list of profiles fits in the box for all sufficiently large $L$. Use a countable dense family of compact smooth profiles in derivative norm and of tests in $C_0((0,\infty))$ in supremum norm, and take a diagonal subsequence. The bound extends the limits uniquely to both completions. Derivatives of compact smooth functions are dense in $L^2(\mathbb R)$ since an orthogonal vector would be constant.
+
+A common fixed translation of the profiles changes the averaging window by a shift of order $1/L$ in its argument. Both supports lie inside the box for large $L$. The unaveraged first moment is exactly $A_f$ at every such centre, so the difference of the quadratic forms is at most $\|h\|_\infty A_f$ times the $L^1$ distance of the two rescaled windows. This goes to zero. On the derivative space the limiting positive operators therefore commute with all translations. Fourier transformation makes them multiplication by functions $b_h(p)$ with $0\le b_h\le1$ for $0\le h\le1$. Use a countable dense rational lattice of tests to choose representatives simultaneously off one null set. Positivity, linearity and the norm bound then give by Riesz representation $b_h(p)=\int h\,d\rho_p$ with $\rho_p$ a subprobability. The real polarization chooses the symmetric momentum representation.
+
+The first-moment weight below $\epsilon$ is at most $\epsilon B_m$, and above $M$ at most $Q^2 B_m/M$, for each fixed test profile. Continuous interior cutoffs increasing to one thus recover the full first moment, so the subprobabilities have unit mass almost everywhere. This proves (23). The lower and upper bounds in (22) persist for the positive-energy bulk strength
+$$
+ W_f^+=\lim_{T\to\infty}\lim_L\overline I_{L,f}(T)
+   =\frac3{2\pi}\int p^2|\widehat f(p)|^2
+                  \int\frac{d\rho_p(\omega)}{\omega}\,\frac{dp}{2\pi}.
+ \tag{24}
+$$
+Use (23) with $h=[1-(1+T\omega)e^{-T\omega}]/\omega$, then monotone convergence. For the lower bound apply Cauchy–Schwarz in the limiting measure, whose second moment is bounded by the same upper bound by truncation. An atom arriving at zero from positive energies in the volume limit would be absent from (24). Consequently the reversed limits in (24) are not assumed equal.
+
+For a nonzero compact $f$, its Fourier transform is entire and its real zeros have Lebesgue measure zero. On every positive energy interval (23) therefore gives zero weight for this $f$ exactly when the interval has zero $\rho_p$ weight for almost every $p$. Thus **every nonzero smooth compact density has the same positive energy support** in that limit. The current has the same support since the multiplier $\omega^2$ is strictly positive there. This is a statement about support, not comparable residues.
+
+In particular, take a fixed nonzero $\chi$ and $f_R(x)=\chi(x/R)$. If $\sup_{R\ge1} R W_{f_R}^+=\infty$ in one such limit, no positive density threshold $b$ is possible since it would imply $R W_{f_R}^+\le a_\chi/b$. By (23), **one fixed compact profile**, with support chosen before increasing $R$, would then see arbitrarily low positive energy. A divergence along a simultaneous sequence of moving finite-box probes does not suffice. Neither divergence for the two massive theories nor a lower bound on their full neutral gap is established. The massless charge tower supplies the control with dispersion $\omega=|p|$, for which $W_{f_R}^+$ is independent of $R$.

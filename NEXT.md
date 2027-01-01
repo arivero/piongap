@@ -89,6 +89,8 @@ first two breathers lie below the limiting two-meson threshold.
 
 ## 2. Carry one-time measurements to lower energies
 
+For [the static inelastic strength](papers/fixed-box-continuum/bulk-density.md#10-static-inelastic-strength-and-a-single-fixed-probe), take the box limit at each fixed profile before increasing the time integral. At $g=1$ test separately at $m=2$ and $1/4$ whether $R W^+_{f_R}$ is unbounded as $R$ grows. Such a divergence forces a common density edge of zero, observable with a single fixed compact probe. Boundedness alone does not give a gap.
+
 The [bulk estimate](papers/fixed-box-continuum/bulk-density.md) controls
 a positive band and many directions at fixed physical support. The
 next discriminating result would be a lower bound for a **specified
