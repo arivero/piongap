@@ -71,7 +71,7 @@ papers/pion-range/paper.pdf: papers/pion-range/mass.png
 papers/pion-range/mass.png: papers/pion-range/figure.py papers/pion-range/mass.py papers/pion-range/mass-samples.npz
 	python3 $<
 # Recovered analyses, the unit-coupling sweep and companion notes
-DIRECT_NOTES = models/su3_nf3_4d_chiral/two-source.pdf \
+DIRECT_NOTES = models/su3_nf3_4d_chiral/two-source.pdf models/su3_nf3_4d_chiral/photon-norm.pdf \
                papers/charged-supercurrents/baryon-breaking.pdf \
                papers/ym-gap/gluino-decoupling.pdf \
                papers/fixed-box-continuum/unit-coupling-box-sweep.pdf \

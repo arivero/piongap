@@ -36,9 +36,4 @@ With one negative quark mass, tune the light neutral pole to zero at fixed charg
 
 ## An angle-independent two-photon matching test
 
-The archived Sakurai calculation supplies an observable for the singlet–octet extension. Let $r_P=g_{P\gamma\gamma}/g_{\pi^0\gamma\gamma}$ with the amplitudes obtained from $\Gamma(P\to\gamma\gamma)/m_P^3$. Under one-angle quark-flavour mixing and the anomaly normalization, with no additional two-photon contact term, the two-component amplitude vector is an orthogonal rotation of $(5 f_\pi/(3 f_q),\sqrt{2} f_\pi/(3 f_s))$. This gives
-$$
- |r_\eta|^2+|r_{\eta'}|^2=
- \frac{25 f_\pi^2}{9 f_q^2}+\frac{2 f_\pi^2}{9 f_s^2}.
-$$
-The archived widths give $2.576\pm0.073$ on the left. The archived decay constants give $2.553\pm0.092$ on the right. Varying the mixing angle cannot change either norm. The next calculation is to use decay constants determined independently of those two widths, propagate the shared pion normalization and covariance, and predict the two-photon norm before comparing with the measured widths. This tests matching of anomalous matrix elements. A proof about all low-energy states in the band requires separate observables. [Feldmann, Kroll and Stech, quark-flavour mixing](https://arxiv.org/abs/hep-ph/9802409)
+Using lattice decay-constant ratios determined without two-photon widths gives $2.59359$ for the squared amplitude norm. The PDG 2026 fit gives $2.57235$. Their difference is below 0.49 linearized standard errors for every joint covariance with the stated marginal errors. The one-angle and leading anomaly assumptions still matter. [Derivation, inputs and covariance bounds](photon-norm.md) · [PDF](photon-norm.pdf) · [Calculation](photon-norm.js)

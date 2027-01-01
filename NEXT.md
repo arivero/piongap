@@ -136,6 +136,8 @@ interacting two-site insertions if possible.
 
 ## 5. Confront the three-flavour predictions with a measurement
 
+The [eta two-photon norm](models/su3_nf3_4d_chiral/photon-norm.md) gives $2.59359$ from an independent lattice calibration and $2.57235$ from fitted widths. The covariance range settles compatibility at current precision. A stronger test needs improved $f_\ell/f_\pi$ and control of the two-angle and isospin corrections.
+
 An independent test of the [two neutral source predictions](models/su3_nf3_4d_chiral/two-source.md) needs the vector and axial Ward ratios on a physical point fixed independently of either candidate. Preserve the joint covariance with $m_u/m_d$ and match the prescription for switching off electromagnetism.
 
 Measure the pilot covariance of the [two-box axial and mass contrasts](models/su3_nf3_4d_chiral/axial-volumes.md)
