@@ -139,7 +139,7 @@ function verify(N, expected) {
   const z2=mul(mul(I(8),sq(K)),sum(N-1,l=>sum(N-1,k=>
     sq(sum(m,i=>sum(m,j=>mul(cuts[k][i][j],cuts[l][i][j])))))));
   assert.ok(c[1]<I(1)[0]);
-  if (N===14) upper14(orbit,c);
+  if (N===14) upper14(orbit,c,energy);
   const loss=plus(mul(z1,inv(sub(I(4),c))),mul(z2,inv(sub(I(8),c))));
   assert.ok(loss[1]<I(6,100)[0]);
   const levels=inertia(h,I(731,100));
@@ -150,7 +150,7 @@ function verify(N, expected) {
               'excitations >=',levels-1,'one-link deficit >=',levels-1-2*(N-1));
 }
 // An upper count using one colour-singlet direction on the free-pair block.
-function upper14(orbit,c) {
+function upper14(orbit,c,energy) {
   const N=14,m=7, states=1<<N;
   assert.ok(c[1]<I(1,2)[0]); // interacting threshold < 7.9 above the free sea
   const det=[I(1)], dist=[], moved=Array(N).fill(zero), sea=Array(N).fill(zero);
@@ -186,6 +186,46 @@ function upper14(orbit,c) {
   const upper=plus(direct,mul(I(20),sq(overlap)));
   const lower=mul(I(1,4),sub(norm,sq(overlap)));
   assert.ok(upper[1]<lower[0]);
+
+  // Four physical end moves, with the common identity part treated exactly.
+  const actions=[[0,13],[0,11],[2,13],[12,1]];
+  const center=inv(plus(I(1,10),I(8*13,21)));
+  const weight=Array.from({length:14},(_,q)=>sum(N,j=>sum(N,k=>
+    mul(mul(sea[j],sea[k]),sub(inv(plus(I(1,10),I(8*Math.max(0,q-j-k),21))),center)))));
+  const images=actions.map(([hole,part])=>{
+    const f=Array(states).fill(zero);
+    for(const i of dist)if((i&(1<<hole))&&!(i&(1<<part))) f[i^(1<<hole)^(1<<part)]=det[i];
+    const overlap=dist.reduce((s,j)=>plus(s,abs(mul(f[j],det[j]))),zero);
+    const amp=[mul(sqrt(I(3)),sum(7,j=>mul(orbit[part][j],orbit[hole][j])))];
+    const laws=[inv(I(8))];
+    for(let i=0;i<7;++i)for(let j=0;j<7;++j) {
+      amp.push(mul(orbit[part][7+i],orbit[hole][j]));
+      laws.push(inv(sub(I(8),plus(energy[i],energy[j]))));
+    }
+    return {f,overlap,amp,laws};
+  });
+  const num=dist.map(j=>{
+    let q=0,r=0;
+    for(let i=0;i<N-1;++i) {
+      r+=(j>>i)&1;
+      if((r-1-(i>>1))%3!==0)q++;
+    }
+    return q;
+  });
+  const margin=mat(images.length,images.length,(i,j)=>{
+    const a=images[i],b=images[j];
+    const direct=sum(dist.length,l=>mul(weight[num[l]],abs(mul(a.f[dist[l]],b.f[dist[l]]))));
+    const charge=mul(mul(I(2),sub(I(10),center)),mul(a.overlap,b.overlap));
+    const lhs=sum(50,l=>mul(sub(a.laws[l],center),mul(a.amp[l],b.amp[l])));
+    const penalty=plus(direct,charge);
+    return i===j?sub(lhs,penalty):neg(plus(abs(lhs),penalty));
+  });
+  // Sum lower endpoints of diagonal minus all off-diagonal penalties.
+  for (const [i,row] of margin.entries()) {
+    const lo=row.reduce((s,t)=>s+t[0],0n);
+    assert.ok(lo>I(13,1000)[1]);
+    console.log('triality direction',i+1,'margin >=',Number(floor(lo*100000n,S))/1e5);
+  }
   const show=z=>Number(z)/Number(S);
   console.log('N=14: moved norm squared >=',show(norm[0]),'absolute overlap <=',show(overlap[1]),
     'direct <=',show(direct[1]),'inverse <=',show(upper[1]),'vs >=',show(lower[0]));

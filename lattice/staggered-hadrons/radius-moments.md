@@ -41,11 +41,11 @@ We use real standing waves. For $1\le j\le N/2$ put $\theta_j=j\pi/(N+1)$, $p_j=
 
 Run `node pair-window.js` here. All decisions use interval endpoints on the grid $2^{-384}$, directed integer division and integer square roots. The alternating Machin and reduced sine series include the first omitted term. Each symmetric diagonal elimination admits a pivot only when its interval excludes zero. The interval signs determine the negative inertia without conditioning an eigenvector basis. Decimal output rounds bounds up.
 
-At fixed length the continuum Hamiltonian has compact resolvent and the [spectral convergence theorem](../../papers/fixed-box-continuum/paper.md#4-the-limiting-hamiltonian-and-its-spectrum) bounds the number below a fixed finite energy on all sufficiently fine meshes. Use a slightly larger cutoff off the limiting spectrum if necessary. The number of one-link columns therefore eventually exceeds the required dimension. This removes the **counting** obstruction only. The bounds $3a$ in the table tend to zero when continued as lengths, so they give no uniform positive physical radius. The next estimate bounds the fourteen-site count by 48. A matching upper count of 40 and a source-angle certificate remain open, as does a uniform overlap estimate after the counting obstruction disappears.
+At fixed length the continuum Hamiltonian has compact resolvent and the [spectral convergence theorem](../../papers/fixed-box-continuum/paper.md#4-the-limiting-hamiltonian-and-its-spectrum) bounds the number below a fixed finite energy on all sufficiently fine meshes. Use a slightly larger cutoff off the limiting spectrum if necessary. The number of one-link columns therefore eventually exceeds the required dimension. This removes the **counting** obstruction only. The bounds $3a$ in the table tend to zero when continued as lengths, so they give no uniform positive physical radius. The next estimate bounds the fourteen-site count by 45. A matching upper count of 40 and a source-angle certificate remain open, as does a uniform overlap estimate after the counting obstruction disappears.
 
 ### An upper count from triality at fourteen sites
 
-At $N=14$ there are **40 through 48** positive neutral levels below $7.4$. Thus the two orientations on bonds of lengths one and three provide enough columns by dimension. The angle of their span still needs a witness. This upper count uses only one-colour Slater minors and a positive test on one vector.
+At $N=14$ there are **40 through 45** positive neutral levels below $7.4$. Thus the two orientations on bonds of lengths one and three provide enough columns by dimension. The angle of their span still needs a witness. First use one vector to obtain 48, then four directions to obtain 45.
 
 Work relative to $E_f$. Let $F$ embed the sea and all 49 free singlet pairs, $L_f$ be the free energy on this space and $D_f=8I-L_f>0$. On its complement the free energy is at least eight. Since $E_0-E_f\le c<1/2$, the desired band lies below $7.9$. With $V$ the electric term the [two Schur complements](free-comparison.md#reduction-to-37-free-states) give the upper count by the negative index of
 $$
@@ -67,6 +67,23 @@ $$
 For each cross term of this diagonal majorant use the absolute overlap on the two changed colours and the global bound $10$ on the inverse. The six terms, including the factor $1/3$, cost at most $20 b^2$.
 
 The verifier uses the same enclosed orbitals and expands each minor in its last column, reusing minors of the preceding columns. Summing all 3,432 subsets gives $z>0.92566$, $b<3.77\times10^{-7}$, $B+20b^2<0.20468$ and $(z-b^2)/4>0.23141$. These strict inequalities give the required positive direction. The end-to-end hop is only an upper-count witness. It is not among the proposed short interpolators.
+
+**Four simultaneous directions.** Improve the upper count to 45 by using the four directed site moves $1\to14$, $1\to12$, $3\to14$ and $13\to2$ in the same normalization as $\phi$. Number sites from one here and from zero in the verifier.
+
+Let $\phi_i$ denote the four free-sea images, $v_i=F^*\phi_i$, and $\theta=(0.1+13\cdot8/21)^{-1}$. On an occupation pattern with $u$ cuts of nonzero total triality the diagonal inverse majorant is $r(u)=(0.1+8u/21)^{-1}$. Subtract the common scalar $\theta$ from both terms of the small comparison. The first term now has matrix
+$$
+ L_{ij}=v_i^*(D_f^{-1}-\theta I)v_j .
+$$
+For a move $h\to a$ its coordinates are $\sqrt3\sum_{b\ {\rm filled}}\psi_b(a)\psi_b(h)$ on the vacuum and $\psi_p(a)\psi_b(h)$ on a particle–hole singlet $(p,b)$. This uses the real free orbitals above. Thus $L$ involves only one-body data.
+
+For each possible final one-colour set $S$, write $d_i(S)$ for the absolute initial minor if the move $i$ leads to $S$, and zero otherwise. Let $n(S)$ count cuts where the prefix charge of $S$ differs from its alternating reference modulo three, and set $b_i=\sum_S d_i(S)|d(S)|$. For two spectator colours with $j,k$ bad cuts, at least $\max(0,n(S)-j-k)$ cuts have nonzero total triality. The absolute entries of the compression of the **diagonal majorant minus $\theta$** are therefore bounded by
+$$
+ T_{il}=\sum_S d_i(S)d_l(S)\sum_{j,k}p_jp_k
+ [r(\max(0,n(S)-j-k))-\theta]+2(10-\theta)b_i b_l .
+$$
+The sum treats moves on the same colour. The second term handles different colours by absolute overlaps. One first bounds the inverse in operator order by the diagonal majorant, then bounds entries of the latter. An entrywise inequality for the original inverse is not needed.
+
+The outward lower bounds on $L_{ii}-T_{ii}-\sum_{j\ne i}(|L_{ij}|+T_{ij})$ are $0.03079,0.01371,0.01371,0.03643$. Strict diagonal dominance gives four positive directions, so at most $50-4=46$ levels including the vacuum can lie in the window. This still leaves the upper count five above the lower certificate.
 
 ## Why a variational energy gives an angle
 
