@@ -204,7 +204,7 @@ The [refinement study](refinement/README.md) compares matched lattices. The [two
 
 [The moving momentum band and the four-pion volume test](bands/extension/README.md) finds an excess over the two-free-propagator model at a common kinetic eigenvalue on $40^4$ and $36^4$. At $\xi=6$ the volume comparison resolves no change in either band ratio. The $48^4$ calibration failed the registered overlap requirement. The registered slope and intermediate prediction require that missing endpoint. [PDF](bands/extension/extension.pdf)
 
-[Four-pion response at every momentum](mode-response.md) proves a nonnegative difference at every momentum conditional on a finite-graph Lee–Yang cone. A surviving interaction must give a signal on almost every mode in each fixed physical momentum box in the joint limit. Unconditional control across a growing logarithmic range remains open. [PDF](mode-response.pdf) · [Six archived ensembles](compare-fields.md)
+[Four-pion response at every momentum](mode-response.md) derives a nonnegative difference at every momentum from the replayed four-component Lee–Yang theorem. A surviving interaction must give a signal on almost every mode in each fixed physical momentum box in the joint limit. Unconditional control across a growing logarithmic range remains open. [PDF](mode-response.pdf) · [Six archived ensembles](compare-fields.md)
 
 [A local four-pion test on matched tori](local-four.md) gives a complementary measurement of the deficit using transverse fields alone. It controls the omitted part of the fourth leg uniformly in the torus size. [PDF](local-four.pdf)
 

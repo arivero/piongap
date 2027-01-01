@@ -334,7 +334,7 @@ $$
  c=\frac{\min\{F_{\rm ax}(X),G_{\rm ax}(X)\}-1}{X},\qquad
  p(x)=\prod_i(1-x_i/X),\qquad P=(1-u/X)^4.
 $$
-By the first axial chord and monotonicity $0\le c\le1$. If $A_{\rm ax}(X)\ge B_{\rm ax}(X)$ one can compute $c$ using just $F_{\rm ax}(X)$. This one sign follows from the [signed-profile argument](mode-response.md#1-the-matched-tori-and-the-cone) conditional on [D’Ambrosio's unreviewed finite-graph cone theorem](https://hexagonmath.org/pdf/2612.05780v2#page=2). Retaining the measured minimum avoids that assumption.
+By the first axial chord and monotonicity $0\le c\le1$. If $A_{\rm ax}(X)\ge B_{\rm ax}(X)$ one can compute $c$ using just $F_{\rm ax}(X)$. This sign follows from the [signed-profile argument](mode-response.md#1-the-matched-tori-and-the-cone) using [D’Ambrosio’s four-component cone](mode-response.md#replaying-the-four-component-cone). The measured minimum also works without invoking that theorem.
 
 Let $F_{\rm diag}(u)$ denote the inverse at four equal squared coordinates $u$. Put
 $$

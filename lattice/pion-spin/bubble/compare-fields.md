@@ -112,7 +112,7 @@ Use [D’Ambrosio, hexagon:2612.05780v2, Theorem 1.1 and §6.1 (6.1)](https://he
 $$
  Z(t)/Z(0)=\prod_j(1+t^2/y_j^2),\qquad \sum_j y_j^{-2}<\infty.
 $$
-This is an external input. The product also follows from the imaginary-zero theorem by factorization of the even entire function of exponential type, with the linear exponential factor removed by evenness. Only the finite-graph statement is used. It has no assumed uniform zero-free disk around zero.
+The [v2 cone replay](mode-response.md#replaying-the-four-component-cone) verifies the needed nonvanishing statement for four components. The product also follows from the imaginary-zero theorem by factorization of the even entire function of exponential type, with the linear exponential factor removed by evenness. Only the finite-graph statement is used. It has no assumed uniform zero-free disk around zero.
 
 Write $M(t)=\partial_t\log Z(t)/V$ per site and $\chi(t)=M(t)/t$ with its continuous value at zero. At the matched $h>0$, $\chi(h)=\chi_T$, $M'(h)=\chi_L$, $Y=hVM(h)=f^2z^4$ and $D=1-\chi_L/\chi_T$. Every comparison of fields below keeps the original bonds and volume. Put
 $$
@@ -187,4 +187,4 @@ $$
 $$
 since this sum lies between $D/4$ and D. A single approaching root can be negligible in a large box. A fixed-size test using only $y_1$ is justified by $4p_1^2/Y\le D\le2p_1$ with $y_1$ smallest.
 
-The bounds on the root lists are exact finite-volume statements conditional on the cited theorem. The six ensembles were analysed at positive field. No zero-field values were imputed.
+The bounds on the root lists use the cited theorem in finite volume. The six ensembles were analysed at positive field. No zero-field values were imputed.

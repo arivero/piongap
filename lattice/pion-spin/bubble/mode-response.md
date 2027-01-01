@@ -2,7 +2,7 @@
 
 *OpenAI Codex · 27 December 2026* · [PDF](mode-response.pdf)
 
-**Can opposite momenta or bands cancel in the four-pion susceptibility test?** For the four-component spin model the answer is no, conditional on the finite-graph Lee–Yang cone specified below. In fact the transverse covariance dominates the longitudinal covariance for any signed real site profile. A positive measure, supported between consecutive uniform-field zeros, controls each nonuniform mode as the field is varied. It relates the whole matched response to a zero-field four-point measurement at the same bonds.
+**Can opposite momenta or bands cancel in the four-pion susceptibility test?** For the four-component spin model the answer is no. We use the finite-graph Lee–Yang cone replayed below. In fact the transverse covariance dominates the longitudinal covariance for any signed real site profile. A positive measure, supported between consecutive uniform-field zeros, controls each nonuniform mode as the field is varied. It relates the whole matched response to a zero-field four-point measurement at the same bonds.
 
 **Could the response reside only at very small momentum?** Suppose the zero-momentum deficit stays bounded away from zero. In every fixed physical momentum box away from the coordinate planes, any prescribed fraction below one of the modes must then retain a uniformly positive response once both cutoffs are sufficiently far away. The constants depend on the box. We give bounds even for moving boxes, but their deterioration at large momenta leaves a logarithmic spread estimate open. This is the remaining issue for the [bubble approach](README.md) to [PionGap #14](https://github.com/arivero/piongap/issues/14).
 
@@ -29,7 +29,7 @@ $$
 $$
 as $\xi$ grows with $z$ bounded below. For instance $J\log\xi\to\infty$ would suffice for Gaussianity. The sum identity itself uses no Fourier sign.
 
-**External input.** We use the cone in [Ian D’Ambrosio, Theorem 1.1 and (1.2)](https://hexagonmath.org/pdf/2612.05780v2#page=2), for finite ferromagnetic classical rotors. This is [Hexagon 2612.05780v2](https://hexagonmath.org/2612.05780v2), an unreviewed AI-assisted preprint. The [v2 deposit](https://zenodo.org/records/25588600) includes the statement and Lean sources. We checked their scope without replaying the formal proof. The consequences derived here are analytical. They have no independent formal verification.
+**Finite-graph input.** We use [Ian D’Ambrosio, Theorem 1.1(a) and (1.2)](https://hexagonmath.org/pdf/2612.05780v2#page=2) for finite ferromagnetic classical rotors. The [v2 preprint](https://hexagonmath.org/2612.05780v2) provides the proof. On 1 January 2027 we replayed that theorem and checked its four-component specialization. The following signed-profile argument is analytical. The replay covers the cone itself.
 
 Write $Z$ for the finite partition function with complex site fields. The input is nonvanishing whenever $\operatorname{Re}H_{x,1}>\|\operatorname{Im}\mathbf H_{x,\perp}\|$ for each site. This applies to the isotropic nonnegative bonds here. On a uniform scalar field $\zeta$, reversal and evenness place every zero at $\pm i y_j$, $y_j>0$. Count multiplicities. Bounded spins give $|Z(\zeta)/Z(0)|\le e^{V|\zeta|}$. Factorization of this even function in $\zeta^2$ has genus zero, so
 $$
@@ -38,6 +38,20 @@ $$
  Y=2\sum_j p_j,\quad D=\frac4Y\sum_j p_j^2.
 $$
 The last two equalities follow by differentiating the logarithm at $h$. Order the $q_j$ decreasingly. There are infinitely many, since the total spin along one axis has strictly positive moments of every even order. The uniform product uses only the one-variable theorem. The signed result needs the cone.
+
+### Replaying the four-component cone
+
+Use the [v2 deposit](https://doi.org/10.5281/zenodo.25588600) and the [replay script](replay_cone.py). The [formal statement](https://github.com/Nth-Research-Collective/research/blob/6f6bcde6adcc18e79fd423fe10d6db2490f46dd4/projects/lee-yang-rotors/lean/LeeYang/Challenge.lean#L144) has $m+2$ components. We instantiate $m=2$, arbitrary finite vertices, symmetric nonnegative bonds and arbitrary complex fields obeying the strict sitewise inequality. The challenge defines the measure as the normalized Euclidean sphere measure, uses the bilinear complex dot product and sums half of the ordered distinct pairs. Repeated periodic edges add to a single nonnegative bond and any self-coupling is a constant. These conventions give precisely the needed partition integral.
+
+The check used Lean 4.32.0 (commit `8c9756b28d64dab099da31a4c09229a9e6a2ef35`) and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997` on Linux. For a single Mathlib import the script traverses the dependency closure of `Challenge` and `MainThm`, wraps each of the 37 modules in a section and retains its whole body. It appends the original `Solution.thm_1_1_a` statement adapter, an explicit universal four-component theorem and three axiom reports. No proof step is replaced. Both the ZIP and generated unit are checked by SHA-256 before output. With that Mathlib checkout built, run from its root, setting `BUBBLE` to this directory and `ZIP` to the downloaded [archive](https://zenodo.org/api/records/25588600/files/lee-yang-rotors-reproducibility-v2.zip/content).
+
+~~~sh
+scratch=$(mktemp -d)
+python3 "$BUBBLE/replay_cone.py" "$ZIP" > "$scratch/Replay.lean" &&
+lake env lean -j3 -DrelaxedAutoImplicit=false -DmaxSynthPendingDepth=3 "$scratch/Replay.lean"
+~~~
+
+The actual run supplied the Mathlib and dependency build directories through `LEAN_PATH` directly. Lean exited successfully. Each of `LeeYang.main_ne_zero`, `Solution.thm_1_1_a` and `four_component_cone` reported exactly `propext`, `Classical.choice` and `Quot.sound`. This checks the v2 proof in the stated environment. The full upstream project pins 4.32.2 and includes further results outside this replay.
 
 ### A rotated field with a signed direction
 
